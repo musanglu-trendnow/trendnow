@@ -17,7 +17,7 @@ const ADS_TAG = ADSENSE ? `<script async src="https://pagead2.googlesyndication.
 // 모든 HTML <head>에 애드센스 코드가 없으면 넣기 (사이트 확인·자동광고용, 이미 있으면 건너뜀)
 function ensureAdsenseTag() {
   if (!ADS_TAG) return;
-  const dirs = [".", "tools", "k"];
+  const dirs = [".", "tools", "k", "guide"];
   for (const d of dirs) {
     let files = [];
     try { files = fs.readdirSync(P(d)).filter((f) => f.endsWith(".html")); } catch { continue; }
@@ -210,7 +210,8 @@ async function main() {
 
   // sitemap
   if (SITE_URL && !SITE_URL.includes("YOUR-ID")) {
-    const fixed = ["index.html", "history.html", "about.html", "tools/count.html", "tools/combine.html", "tools/density.html", "tools/title.html"];
+    const fixed = ["index.html", "history.html", "about.html", "tools/count.html", "tools/combine.html", "tools/density.html", "tools/title.html",
+      "guide/index.html", ...fs.readdirSync(P("guide")).filter((f) => f.endsWith(".html") && f !== "index.html").map((f) => "guide/" + f)];
     const kws = fs.readdirSync(P("k")).filter((f) => /^\d{8}-[0-9a-f]{6}\.html$/.test(f))
       .filter((f) => !fs.readFileSync(P("k", f), "utf8").includes('content="noindex'))
       .map((f) => ({ slug: f.slice(0, -5), date: `${f.slice(0, 4)}-${f.slice(4, 6)}-${f.slice(6, 8)}` }))
