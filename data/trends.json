@@ -1,244 +1,263 @@
 {
- "updated": "2026-12-07 08:14",
+ "updated": "2026-12-07 14:57",
  "items": [
   {
-   "keyword": "날씨",
-   "traffic": "500000+",
-   "pubDate": "Sun, 6 Dec 2026 13:40:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxWsJXjaEcBXoVJlIFkQTF12OGBQl6ifUsMeFHnLE_bsppRXM8XaLLHY_uKOw",
-   "news": [
-    {
-     "title": "하루에 ‘12월 강수량 4배’가 쏟아졌다…때아닌 ‘겨울 장마’ 왜?",
-     "url": "https://www.donga.com/news/Society/article/all/20261206/135150408/1",
-     "source": "동아일보",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxWsJXjaEcBXoVJlIFkQTF12OGBQl6ifUsMeFHnLE_bsppRXM8XaLLHY_uKOw"
-    },
-    {
-     "title": "[날씨] 절기 '대설', 눈 대신 비...오후부터 남부 장대비·제주 우박",
-     "url": "https://www.ytn.co.kr/_ln/0108_202612070731183306",
-     "source": "YTN",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0AUMJXw-pEnckY49RxPzocqR1tVcniXBEh7vAeahsrlCCsFviBlUzZi8S9fg"
-    },
-    {
-     "title": "강풍에 집중호우까지…때아닌 겨울비, 안전 유의해야",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731128",
-     "source": "KBS 뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtNu2uSRloKUrRvR7cevDU07yvbgBgUKGHWUButaQFkZK69oTtpJBQk2c_8_4"
-    }
-   ]
-  },
-  {
-   "keyword": "손흥민",
-   "traffic": "5000+",
-   "pubDate": "Sun, 6 Dec 2026 14:00:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ04-5R70BCZhVEkQgXwm3guQvZiziRc9PNqdxvbhzL_xN7w_u9OmHUV9pGfw4",
-   "news": [
-    {
-     "title": "손흥민 '야잘알'이었나! LAD 매체도 감탄 \"우린 다저스야, 여기선 촬영 안 돼\" STL 구장서 충성심 과시",
-     "url": "https://www.mt.co.kr/sports/2026/12/07/2026120620195223185",
-     "source": "머니투데이",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ04-5R70BCZhVEkQgXwm3guQvZiziRc9PNqdxvbhzL_xN7w_u9OmHUV9pGfw4"
-    },
-    {
-     "title": "\"전술이 형편없어\" 유효슈팅 58%→31%, 경기당 득점 75% 증발…美 매체가 해부한 손흥민 '31경기 7골'의 진실",
-     "url": "https://www.fnnews.com/news/202612061516147229",
-     "source": "파이낸셜뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRh2zYENNUs4pvgONs2OLT3F4XZcwpvPi4Ii_jRxFVM5nOg0BMt4kJO7GWT3JE"
-    },
-    {
-     "title": "손흥민은 무죄! “LAFC 단장이 책임져야 한다” 美 매체 지적 “두 슈퍼스타 뒷바침할 수 있는 팀이 필요해”",
-     "url": "https://sports.khan.co.kr/article/202612061715003",
-     "source": "스포츠경향",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2SYKDVTeAUFfijHtNudWPcXH32bIOo4AV4zc801-X01j-5QARewXI-dOpLpc"
-    }
-   ]
-  },
-  {
-   "keyword": "주가",
-   "traffic": "5000+",
-   "pubDate": "Sun, 6 Dec 2026 13:50:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcLyiPHLBtpa467P1sX-UEOHAxBYuqE_R9xwNS7lyXzKSmxvr45b9QHtBlmvo",
-   "news": [
-    {
-     "title": "목표주가 '177번' 칼질하더니…증권가 '매수' 추천한 종목 [한경우의 돈 되는 데이터]",
-     "url": "https://www.hankyung.com/article/2026120621856",
-     "source": "한국경제",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcLyiPHLBtpa467P1sX-UEOHAxBYuqE_R9xwNS7lyXzKSmxvr45b9QHtBlmvo"
-    },
-    {
-     "title": "급락장에 벌어진 목표가 격차… 시총 톱10 괴리율 90% 넘어",
-     "url": "https://www.fnnews.com/news/202611291800146458",
-     "source": "파이낸셜뉴스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtUqd1YX-91JENBXIqvye4LjMqOgmHlGs9LiK85j1B_SuYm1m5XR1IAm8P_3g"
-    },
-    {
-     "title": "증권사 목표주가는 왜 맨날 틀릴까? 목표주가의 의미부터 증권사 리포트 제대로 읽는 법까지 💸🎯",
-     "url": "https://newneek.co/@newneek/article/49245",
-     "source": "뉴닉",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVb8_uIhG3AO5w9K68QXl265bRErDg97CeLwdybozEBx9OaPpPAwg-YXfbaSY"
-    }
-   ]
-  },
-  {
-   "keyword": "weather",
-   "traffic": "5000+",
-   "pubDate": "Sun, 6 Dec 2026 13:40:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaKTMbRiRrWjcpEVt7tOjnz-_Zc7_mlGOlyq1GSe67ywgTUV2xz4Dd-oitKBA",
-   "news": [
-    {
-     "title": "Heavy Rain Tonight, Isolated Severe Risk Sunday PM",
-     "url": "https://www.firstalert4.com/2026/12/05/heavy-rain-tonight-isolated-severe-risk-sunday-pm/",
-     "source": "KMOV",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaKTMbRiRrWjcpEVt7tOjnz-_Zc7_mlGOlyq1GSe67ywgTUV2xz4Dd-oitKBA"
-    },
-    {
-     "title": "Scattered showers through early Monday, cold air Monday night",
-     "url": "https://www.wvva.com/2026/12/06/scattered-showers-through-early-monday-cold-air-monday-night/",
-     "source": "WVVA",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGANqx7MPg73Z4TjVhZ0Dprb97goln6Rc_Hr6scCMtb3F4mQ6ce0xVI8rEKzA"
-    },
-    {
-     "title": "Rain tapering off ahead of a mild weekend",
-     "url": "https://www.mprnews.org/story/2026/12/04/rain-tapering-off-ahead-of-a-mild-weekend",
-     "source": "MPR News",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIfDQXZkReH-dieUtsGt6ztuAsu9YJJ1JT44c7ECFgbDWuSylQMbBSvxIDYKM"
-    }
-   ]
-  },
-  {
-   "keyword": "thời tiết",
+   "keyword": "서장훈",
    "traffic": "2000+",
-   "pubDate": "Sun, 6 Dec 2026 13:50:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdxiCn1vny70weK7uZ53auB0bKysvfcdBVhTpDTEbGxBh92w-xbesJUsGeUsQ",
+   "pubDate": "Sun, 6 Dec 2026 20:40:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRztGPoATrvwWKAjPwjdJOJgb9QQUuOy9W9ejiwiaS716dazjcEg6pDVpCckvM",
    "news": [
     {
-     "title": "Không chủ quan khi áp thấp nhiệt đới suy yếu",
-     "url": "https://nongnghiepmoitruong.vn/khong-chu-quan-khi-ap-thap-nhiet-doi-suy-yeu-d844390.html",
-     "source": "Báo Nông nghiệp và Môi trường",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdxiCn1vny70weK7uZ53auB0bKysvfcdBVhTpDTEbGxBh92w-xbesJUsGeUsQ"
-    },
-    {
-     "title": "Áp thấp nhiệt đới giữ nguyên hướng di chuyển và cường độ",
-     "url": "https://htv.vn/ap-thap-nhiet-doi-giu-nguyen-huong-di-chuyen-va-cuong-do-222261206153020248.htm",
-     "source": "HTV",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8-vfUo_W8MnIk3jHJLZYeKPVLQ_AmgJDSRQeeocWuNKD6XOEdbXJoyramgI8"
-    },
-    {
-     "title": "[Video] Dự báo thời tiết ngày 7/12/2026: Cả nước đón nắng đầu tuần, áp thấp nhiệt đới trên Biển Đông suy yếu",
-     "url": "https://nhandan.vn/video-du-bao-thoi-tiet-ngay-7122026-ca-nuoc-don-nang-dau-tuan-ap-thap-nhiet-doi-tren-bien-dong-suy-yeu-post1007975.html",
-     "source": "Báo Nhân Dân điện tử",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSktf3nPQAXxiv59B8vNdVujEcNdlPtvLdHz0dvC7y9xAQvnXBOX-HJPodw4aM"
-    }
-   ]
-  },
-  {
-   "keyword": "天气",
-   "traffic": "500+",
-   "pubDate": "Sun, 6 Dec 2026 13:50:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdJz-F7oLOM0HaToTv2Z9kwYxQdGujkTRJpuBTvTiCQqFDywQaKzoTDXln9L4",
-   "news": [
-    {
-     "title": "“上班路上记得带伞”…全国多云有雨，也需注意强风",
-     "url": "https://www.mk.co.kr/cn/society/12227370",
-     "source": "매일경제",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdJz-F7oLOM0HaToTv2Z9kwYxQdGujkTRJpuBTvTiCQqFDywQaKzoTDXln9L4"
-    },
-    {
-     "title": "首都圈罕见冬雨……水原、坡州等地12月单日降水量创历史新高- 阿视亚经济",
-     "url": "https://www.asiae.co.kr/cn/article/2026120518264135294",
-     "source": "아시아경제",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7uhVftWh6KV33O62PJfWs8bN8neORtMiRism8aa8g4mYPRKl9IkM4U4Brc6Q"
-    },
-    {
-     "title": "河水暴涨致3辆露营车被困…周末暴雨频发灾情: 날씨 : 财经日报",
-     "url": "https://news.jkn.co.kr/editions/chinese/post/1147316",
-     "source": "재경일보",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTa8tZdMliibbx_JGyT9OYM1aSqQmUe1HyhtitvvR8lGSRd2xXHUfyGDsX7jqE"
-    }
-   ]
-  },
-  {
-   "keyword": "백지영",
-   "traffic": "100+",
-   "pubDate": "Sun, 6 Dec 2026 14:10:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMONwvBP-dw8doBtvMnuXggk_oIhm6B9AtcE4G5ki6Cr0GrUbEjIfmDFiCO2k",
-   "news": [
-    {
-     "title": "정석원, 한 달만 맛보는 백지영 집밥에 감탄... \"감동이다, 고마워 여보\"",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/GVSGMNJYGBTDGMZRGEZDMNRVHA/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMONwvBP-dw8doBtvMnuXggk_oIhm6B9AtcE4G5ki6Cr0GrUbEjIfmDFiCO2k"
-    },
-    {
-     "title": "백지영 딸 하임, 엄마 따라 패션 화보 도전",
-     "url": "https://www.newsis.com/view/NISX20261205_0003897086",
+     "title": "IMF 직후 28억에 샀는데 450억…서장훈, 양재역 빌딩 매물로",
+     "url": "https://www.newsis.com/view/NISX20261203_0003894466",
      "source": "뉴시스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXXLIbwrlSee0rfE5fnfTWpwhZ5T5ZJIIPfVHV3EcBX6NHHesajLtmXInlASg"
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRztGPoATrvwWKAjPwjdJOJgb9QQUuOy9W9ejiwiaS716dazjcEg6pDVpCckvM"
     },
     {
-     "title": "백지영♥정석원, 한 달만 재회에 연신 ‘쪽쪽’…공항서 애틋 애정행각",
-     "url": "https://sports.khan.co.kr/article/202612051506003",
+     "title": "28억이 450억 됐다…`갓물주` 서장훈, 세금 떼고도 `280억` 대박[MD이슈]",
+     "url": "https://mydaily.co.kr/page/view/2026120713133063297",
+     "source": "마이데일리",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCWfY-OCdiXcoFXTrtyRTjIc75tOsWvj1It__SwDb7xbIWbsCl31mvlCv2lFw"
+    },
+    {
+     "title": "서장훈, IMF 때 28억에 낙찰받은 빌딩 450억에 내놨다…26년 만에 매각",
+     "url": "https://www.news1.kr/society/general-society/6378143",
+     "source": "뉴스1",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqwv8yTk4v_1lfPSibMYOgBWvZv2D1-___d4fUxaKJnCprUdTqISpHqO1VKBc"
+    }
+   ]
+  },
+  {
+   "keyword": "박용택",
+   "traffic": "2000+",
+   "pubDate": "Sun, 6 Dec 2026 20:40:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPjVyv-MCLuCFNYvtom0TsjPgFpd7KJMfd5NzpW6Pp5xp6B8MDnbJAkQx2ejo",
+   "news": [
+    {
+     "title": "강압 섭외 논란 '불꽃야구' 그 경기, 안방에서 본다..13일 생중계 확정 [공식]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/07/GUYGKMTBGM3TEOJTGIZWCYTEGQ/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPjVyv-MCLuCFNYvtom0TsjPgFpd7KJMfd5NzpW6Pp5xp6B8MDnbJAkQx2ejo"
+    },
+    {
+     "title": "‘불꽃야구’ 박용택 vs 이대호 빅매치, 생중계 확정",
+     "url": "https://sports.khan.co.kr/article/202612071424003",
      "source": "스포츠경향",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU2oo-PyN4ne_h46RH0tZWoEnHw7dA4sZX_-9gKF3bA6Idw_IcbIGZH5XW3XQ"
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQg2Gzwwoy34W5og5TLQnp1X-vVIInofZ7He3pS4xL3mxdlYq-GiwqjooQdtH8"
+    },
+    {
+     "title": "박용택·이대호 맞대결 고척서 열린다…SBS Plus 생중계 : 스포츠",
+     "url": "https://news.jkn.co.kr/post/1148726",
+     "source": "재경일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8VlYnMNKi_ylF1v82aVPQumbckUbN9VdCbVB-esC1xryQwc1-T6rVyjP3FXo"
     }
    ]
   },
   {
-   "keyword": "thứ hạng của athletic bilbao gặp real madrid",
-   "traffic": "100+",
-   "pubDate": "Sun, 6 Dec 2026 13:50:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTk4DmYZp1Ke9L0s391T2-udjLIvWaYhlsLVadENp2tL9mjuc5hziouSMsspI",
+   "keyword": "윤석열",
+   "traffic": "2000+",
+   "pubDate": "Sun, 6 Dec 2026 19:50:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRILjiU5H29GUjQbB_sacSKeMm_PK94I6iyxGvJcpgruvAUo4FFoyIzWGGGEdw",
    "news": [
     {
-     "title": "Video bóng đá Athletic Bilbao - Real Madrid: Thẻ đỏ & hiệp 2 rượt đuổi (La Liga)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-athletic-bilbao-real-madrid-the-do-hiep-2-ruot-duoi-la-liga-c48a1816985.html",
-     "source": "Tin tức 24h",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTk4DmYZp1Ke9L0s391T2-udjLIvWaYhlsLVadENp2tL9mjuc5hziouSMsspI"
+     "title": "‘평양 무인기 작전’ 윤석열 2심 징역 23년",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730422",
+     "source": "KBS 뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRILjiU5H29GUjQbB_sacSKeMm_PK94I6iyxGvJcpgruvAUo4FFoyIzWGGGEdw"
     },
     {
-     "title": "Thêm một lần sảy chân",
-     "url": "https://baolamdong.vn/them-mot-lan-say-chan-477518.html",
-     "source": "Báo Lâm Đồng",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVKEoqVz8TRt39q4R1r-iy-_X2HjfFWGAqIkAKYuiy8QKj-QX8a7nPDzFypmo"
+     "title": "尹 ‘일반이적’ 항소심 감형 이유는⋯'죄수관계' 판단변화 영향",
+     "url": "https://www.kmib.co.kr/article/20261206500743",
+     "source": "국민일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcW0gLrJh27JxJ0ZNthLEAONRvjztlUzYoGiehjdSYa8Fgjxaz4epIEvX94Qo"
     },
     {
-     "title": "Real Madrid nhắc thẳng tên Yamal sau tấm thẻ đỏ của Tchouameni",
-     "url": "https://thethao247.vn/461-real-madrid-nhac-thang-ten-yamal-sau-tam-the-do-cua-tchouameni-c2-d449696.html",
-     "source": "Thể Thao 247",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTquY7QA6oibUpQu48y2qJ8XKALd0NIBlPB5aylACrNitRD45KGvx0jQvSY2I0"
+     "title": "'이종섭 해외도피' 尹 2심 시작...'255억 풋옵션' 민희진·하이브 2라운드[이주의 재판일정]",
+     "url": "https://www.fnnews.com/news/202612061200366351",
+     "source": "파이낸셜뉴스",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlg3wZ-q2sCvDQza6cOC29xMcfpQlTJ9l4vDDQCTLUKpypY2zdys19RBMdJcM"
     }
    ]
   },
   {
-   "keyword": "klasemen athletic bilbao vs real madrid",
-   "traffic": "100+",
-   "pubDate": "Sun, 6 Dec 2026 13:40:00 -0800",
-   "img": "",
-   "news": []
-  },
-  {
-   "keyword": "thứ hạng của tottenham gặp arsenal",
-   "traffic": "100+",
-   "pubDate": "Sun, 6 Dec 2026 13:40:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx8q4euXdnsousIwzdBnaSjWBv0Zviz7DP-cNnpVbVjH-6q5FUWhuPvzGsm28",
+   "keyword": "엔솔",
+   "traffic": "2000+",
+   "pubDate": "Sun, 6 Dec 2026 19:40:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrkfgjK5B8hP-Gy6Cge37MlMiqtlSLq20pA56yYq6ldD-5VMc0rmB2xoEUeUE",
    "news": [
     {
-     "title": "Video bóng đá Tottenham - Arsenal: Thoát hiểm derby nhờ \"bóng chết\" (Ngoại hạng Anh)",
-     "url": "https://www.24h.com.vn/bong-da/video-bong-da-tottenham-arsenal-thoat-hiem-derby-nho-bong-chet-ngoai-hang-anh-c48a1816988.html",
-     "source": "Tin tức 24h",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx8q4euXdnsousIwzdBnaSjWBv0Zviz7DP-cNnpVbVjH-6q5FUWhuPvzGsm28"
+     "title": "LG CNS도 사이버 공격 의심‥LG전자 등 관련 계열사들 클라우드 중단",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6871493_36932.html",
+     "source": "MBC 뉴스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrkfgjK5B8hP-Gy6Cge37MlMiqtlSLq20pA56yYq6ldD-5VMc0rmB2xoEUeUE"
     },
     {
-     "title": "Trực tiếp Tottenham 1-0 Arsenal (Hiệp 2): Tottenham đứng trước cơ hội chấm dứt cái dớp",
-     "url": "https://twaslnews1.twaslnews.com/8985060/",
-     "source": "شبكة تواصل الإخبارية",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj30Z7h1bDDknL6dJkx4cFsML6ukmZZmD3n4BA2uKBBYkEBvUjpLaJDftvR3I"
+     "title": "'해킹 공포' K-배터리…삼성SDI \"사이버보안 관리체계로 대응 중\"",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448343",
+     "source": "연합인포맥스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqp8f19WyEBMseeucGfLvZ4Bh9v_HDLCLo4TfOoG6rPS76sdJXTwXl9m-dKgc"
     },
     {
-     "title": "Declan Rice lên tiếng sau trận hòa thất vọng của Arsenal",
-     "url": "https://bongda24h.vn/bong-da-anh/declan-rice-len-tieng-sau-tran-hoa-that-vong-cua-arsenal-172-466618.html",
-     "source": "Bongda24h",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbdz7kzQssnNX7li9dJ5q6ygqMR2bq7AU2IgruwHUECTwOVEMBI43x3VCXCpc"
+     "title": "LG엔솔, 사이버 공격에 전세계 생산 중단…“생산 순차 재개”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731611",
+     "source": "KBS 뉴스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm7fXnd3VeI39ZCFv53vWeK7yiFKI1tg39lre0nB8zr0S2OuWWrZvnObXLfso"
+    }
+   ]
+  },
+  {
+   "keyword": "박진영",
+   "traffic": "2000+",
+   "pubDate": "Sun, 6 Dec 2026 19:30:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmeRn69hyS1cndS54YH2WEdXVk_HbOXX5AwC0IGm6ZQ2uYZ3a9_jqIvn07cU8",
+   "news": [
+    {
+     "title": "박진영, 취약계층 환아에 10억원 쾌척…누적 기부금 50억원",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612071346467026",
+     "source": "YTN",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmeRn69hyS1cndS54YH2WEdXVk_HbOXX5AwC0IGm6ZQ2uYZ3a9_jqIvn07cU8"
+    },
+    {
+     "title": "박진영, 취약계층 환아 위해 사재 10억원 기부…5년간 누적 50억원",
+     "url": "https://www.kyeonggi.com/article/20261207580206",
+     "source": "경기일보",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXrJ5CVgF2PgrLuYQZi5KWDGPcuEIHKYOnaioCmnwYw56EQWkCKdqkKc5m9ow"
+    },
+    {
+     "title": "박진영이 5년간 낸 50억…900명 넘는 아이들 치료비 댔다",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261207130118Ltb",
+     "source": "연합뉴스TV",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQS6VJn5_deNd1kPFjDWNgI2fdZtA0Rvl5BqWV1pVAMOdXEjT87LAoUhSAeqk0"
+    }
+   ]
+  },
+  {
+   "keyword": "송혜교",
+   "traffic": "500+",
+   "pubDate": "Sun, 6 Dec 2026 19:20:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSENWODX7WZykwTeWamDVsE6fTb4gv5975jO-j4R_2mz76n3g19ztMGk6JZxwU",
+   "news": [
+    {
+     "title": "송혜교 뒤에서 훑던 여배우 누구?…2000만원대 주얼리도 '눈길'",
+     "url": "https://economist.co.kr/article/view/ecn202612070007",
+     "source": "이코노미스트",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSENWODX7WZykwTeWamDVsE6fTb4gv5975jO-j4R_2mz76n3g19ztMGk6JZxwU"
+    },
+    {
+     "title": "소피 마르소, 송혜교에 “넌 최고야”…국경 넘은 두 배우의 만남",
+     "url": "https://www.donga.com/news/Culture/article/all/20261207/135154121/2",
+     "source": "동아일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfe3crYwBae5b2BnM8hTq_Yy7lpys2GJy5wmRtj4fSXPaXNA5GdSxybxIf8no"
+    },
+    {
+     "title": "송혜교, 파리 명품 행사 끝나자마자 '컵라면' 먹방…드레스 입은 채 \"살 것 같아\" ('걍밍경')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/07/HBSWMZTEGYZDMNRRMNRTKZRTGM/",
+     "source": "Chosunbiz",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxeswLvaPqk0f-Emf85wOWruiD0XQ6piI-BaWs7Au8CqHZL3bSjKkawj0BCgg"
+    }
+   ]
+  },
+  {
+   "keyword": "유방암",
+   "traffic": "200+",
+   "pubDate": "Sun, 6 Dec 2026 20:40:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFm0xpzXl_XDnf6ZgswJGTMPo8YGE_ASlpJj7aJrmPr5qPtd7n4ui8mkeHa64",
+   "news": [
+    {
+     "title": "셀트리온 '허쥬마 피하주사 제형' 임상 1상서 동등성 입증",
+     "url": "https://www.yna.co.kr/view/AKR20261207037000017",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFm0xpzXl_XDnf6ZgswJGTMPo8YGE_ASlpJj7aJrmPr5qPtd7n4ui8mkeHa64"
+    },
+    {
+     "title": "셀트리온, 유방암 치료제 ‘허쥬마’ 피하주사 임상 결과 첫 공개",
+     "url": "https://biz.chosun.com/science-chosun/science/2026/12/07/MJQTIMBVHE2WMMBQHFSTGMJVGM/",
+     "source": "Chosunbiz",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLIWOFVaTDd7yE_psuDyxaNWmP6H_husf2ovOv58-mjnsGM5mqjAlVD_tRQno"
+    },
+    {
+     "title": "셀트리온 '허쥬마SC' 허셉틴SC와 약동학적 동등성 확인",
+     "url": "https://www.etnews.com/20261207000074",
+     "source": "전자신문",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJQg7cYxXBJ4-UvBh41YjFmRKp2EfHJVgD-flC6ahdY3pIJhBLiNhnQYyFGdo"
+    }
+   ]
+  },
+  {
+   "keyword": "이더리움",
+   "traffic": "200+",
+   "pubDate": "Sun, 6 Dec 2026 20:20:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScK1GU5BL85lnkjbMUI110cpF8STxt5i6PTNSZT25q3HWZBfODHu0bTD-SMrc",
+   "news": [
+    {
+     "title": "미국 이더리움 현물 ETF 7,000만 달러 순유출…닷새간 3억 6,470만 달러",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=850159",
+     "source": "제민일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScK1GU5BL85lnkjbMUI110cpF8STxt5i6PTNSZT25q3HWZBfODHu0bTD-SMrc"
+    },
+    {
+     "title": "[시세] 이더리움(ETH) 1,363달러 지킬까…ETF 유출 부담",
+     "url": "https://www.coinreaders.com/276378",
+     "source": "코인리더스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS31Cyj50pWyfqAAA2YgxzsJnB1ynlXrWhC_K1s-uO5Js7vfT4fmOR9jA1BMw4"
+    },
+    {
+     "title": "[ETH/USDT] 시세 급하락 (바이낸스)",
+     "url": "https://bloomingbit.io/feed/news/126002",
+     "source": "블루밍비트",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPXsrMqQDclb1vc70O_wUxLcBEocl8itz1XVRDrFBItCNCVBpR594jxWw4lgw"
+    }
+   ]
+  },
+  {
+   "keyword": "주식피해지원금",
+   "traffic": "200+",
+   "pubDate": "Sun, 6 Dec 2026 19:30:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnomuiLoUrWWEWbMx3CFRtgAetpfvOdHCcy0DWjDOHG5-b6dC9QE8Ka2QbRUg",
+   "news": [
+    {
+     "title": "“평생 모은 6억원 몽땅 날렸다”…올해 5130명이 피해 본 ‘가짜 주식 앱’ 뭐길래",
+     "url": "https://www.mk.co.kr/news/economy/12227673",
+     "source": "매일경제",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnomuiLoUrWWEWbMx3CFRtgAetpfvOdHCcy0DWjDOHG5-b6dC9QE8Ka2QbRUg"
+    },
+    {
+     "title": "70명 채팅방에 나 빼고 모두 ‘바람잡이’… 가짜 주식거래 앱 사기 주의보",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/07/S3NE3UU7YVFGFPFDJ2FBCJJNGQ/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsduA9aWGa0w2L19Yl-YuWGGWnQrUYGtn2R1HiVRQNNhEtC11ofbbwXSOETUE"
+    },
+    {
+     "title": "‘증권사 직원 사칭’ 리딩방 기승…“가짜 앱 설치 조심하세요”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731747",
+     "source": "KBS 뉴스",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZzz1bmJVFe0XNUckJ5dL4jQ1GOpQzcNlKFLpMaTic8XVW7COE3YZQJRBir0E"
+    }
+   ]
+  },
+  {
+   "keyword": "무치지치",
+   "traffic": "200+",
+   "pubDate": "Sun, 6 Dec 2026 19:30:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOS5j0jBVjXqOWt4NFjmbat72-oq3dhbHtUlWFClsZIKH2R5HKqorwhC2CUFo",
+   "news": [
+    {
+     "title": "\"염치 잃은 한국 사회\"…교수들이 꼽은 올해의 사자성어 ‘무치지치’",
+     "url": "https://news.jtbc.co.kr/article/NB12331668",
+     "source": "JTBC",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOS5j0jBVjXqOWt4NFjmbat72-oq3dhbHtUlWFClsZIKH2R5HKqorwhC2CUFo"
+    },
+    {
+     "title": "올해의 사자성어 ‘무치지치’…“부끄러움 없음을 부끄러워해야”",
+     "url": "https://www.khan.co.kr/article/202612071106001",
+     "source": "경향신문",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShVoueOjLGwp1u-jv3B0OmU5Ah9CZZJY1KTV177xv-f6dndx6gyHc_Rqrkdrk"
+    },
+    {
+     "title": "교수들이 뽑은 올해의 사자성어 ‘무치지치(無恥之恥)’",
+     "url": "https://www.chosun.com/national/education/2026/12/07/3A7Z5NKQHRBA5EHPW6UKAJFRBA/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpl_domKeUhhyJEgJfLjKpW6Rw-iDg3tg6DxsOieFf0hiPQqfRmRTsFnTBkZ0"
     }
    ]
   }
