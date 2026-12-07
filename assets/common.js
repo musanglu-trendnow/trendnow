@@ -13,6 +13,7 @@
     ["combine", "tools/combine.html", "세부키워드 조합기"],
     ["density", "tools/density.html", "키워드 밀도 분석"],
     ["title", "tools/title.html", "블로그 제목 생성기"],
+    ["guide", "guide/index.html", "가이드"],
   ];
 
   const header = document.createElement("header");
@@ -38,7 +39,7 @@
 
   const footer = document.createElement("footer");
   footer.innerHTML = `<div class="wrap">
-    <a href="${R}about.html">사이트 소개</a><a href="${R}privacy.html">개인정보처리방침</a><a href="${R}history.html">실검 이력</a>
+    <a href="${R}guide/index.html">가이드</a><a href="${R}about.html">사이트 소개</a><a href="${R}privacy.html">개인정보처리방침</a><a href="${R}history.html">실검 이력</a>
     <p>검색 트렌드 데이터: Google Trends · 뉴스 저작권은 각 언론사에 있습니다.<br>© ${new Date().getFullYear()} ${esc(C.siteName || "")}</p></div>`;
   document.body.append(footer);
 
