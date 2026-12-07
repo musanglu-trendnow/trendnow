@@ -136,15 +136,38 @@ function upgradeOldPages(hist, days) {
   if (n) console.log(`키워드 페이지 ${n}개를 새 형식으로 변환`);
 }
 
-async function main() {
-  const list = await fetchFeed();
-  if (!list.length) throw new Error("빈 피드");
-  const top = list.slice(0, 20);
+// 한국 실검만 남기기: 한글 키워드는 통과, 베트남어·중국어 등 다른 문자는 제외,
+// 영어·숫자만 있는 키워드(BTS, iPhone 등)는 한국어 기사가 붙은 경우만 통과
+const HANGUL = /[가-힣]/;
+function isKoreanTrend(k) {
+  if (HANGUL.test(k.keyword)) return true;
+  if (/[^\x00-\x7F]/.test(k.keyword)) return false;
+  return (k.news || []).some((n) => HANGUL.test(n.title));
+}
 
-  // 키워드 인덱스 (키워드 상세 페이지 메타)
+async function main() {
+  const fresh = (await fetchFeed()).filter(isKoreanTrend);
   const kwIndex = readJSON(P("data/keywords.json"), {});
   const iso = kst.toISOString().slice(0, 16).replace("T", " ");
+  // 한국 키워드가 10개보다 적으면 최근 24시간 안에 실검에 올랐던 한국 키워드로 채움
+  const sixAgo = new Date(kst.getTime() - 24 * 3600e3).toISOString().slice(0, 16).replace("T", " ");
+  const carry = [];
+  if (fresh.length < 10) {
+    for (const h of readJSON(P("data/history.json"), [])) {
+      if (h.t < sixAgo) break;
+      for (const x of h.keywords) {
+        if (!HANGUL.test(x.k) || !kwIndex[x.k] || fresh.some((f) => f.keyword === x.k) || carry.some((c) => c.keyword === x.k)) continue;
+        carry.push({ keyword: x.k, traffic: x.v, news: [], carried: true });
+      }
+    }
+  }
+  const list = [...fresh, ...carry];
+  if (!list.length) throw new Error("빈 피드");
+  const top = list.slice(0, carry.length ? 10 : 20);
+
+  // 키워드 인덱스 (키워드 상세 페이지 메타) — 이어 붙인 키워드는 기록을 바꾸지 않음
   top.forEach((k, i) => {
+    if (k.carried) return;
     const prev = kwIndex[k.keyword];
     if (prev && prev.date === ymd) {
       prev.last = iso;
@@ -158,7 +181,7 @@ async function main() {
   // 이력 (최근 7일, 1시간 단위 스냅샷)
   const history = readJSON(P("data/history.json"), []);
   const prevSet = new Set((history[0]?.keywords || []).map((x) => x.k));
-  history.unshift({ t: stamp, keywords: top.map((k) => ({ k: k.keyword, v: k.traffic, s: kwIndex[k.keyword].slug })) });
+  history.unshift({ t: stamp, keywords: top.filter((k) => !k.carried).map((k) => ({ k: k.keyword, v: k.traffic, s: kwIndex[k.keyword].slug })) });
   const cutoff = new Date(kst.getTime() - 7 * 864e5).toISOString().slice(0, 16).replace("T", " ");
   const hist = history.filter((h) => h.t >= cutoff).slice(0, 24 * 7);
 
@@ -166,6 +189,7 @@ async function main() {
   fs.mkdirSync(P("k"), { recursive: true });
   const days = daysByKeyword();
   top.forEach((k) => {
+    if (k.carried) return; // 이어 붙인 키워드는 기존 페이지 유지
     const meta = kwIndex[k.keyword];
     const related = top.filter((x) => x.keyword !== k.keyword).slice(0, 12).map((x) => ({ keyword: x.keyword, slug: kwIndex[x.keyword].slug }));
     const otherDays = days.get(meta.slug.slice(9)) || [];
