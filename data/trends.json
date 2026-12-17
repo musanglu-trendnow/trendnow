@@ -1,259 +1,205 @@
 {
- "updated": "2026-12-17 11:14",
+ "updated": "2026-12-17 18:36",
  "items": [
+  {
+   "keyword": "우리 은행 해킹",
+   "traffic": "2000+",
+   "pubDate": "Wed, 16 Dec 2026 22:20:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3vOti-dzER_JgAPVSLP6ikOAraClW9l4mWZhod-DCluEJHd43tsdp_tYS0Tc",
+   "news": [
+    {
+     "title": "우리은행마저…4대은행, 단 3개월만에 AI 해킹에 뚫렸다",
+     "url": "https://www.mk.co.kr/news/economy/12236638",
+     "source": "매일경제",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3vOti-dzER_JgAPVSLP6ikOAraClW9l4mWZhod-DCluEJHd43tsdp_tYS0Tc"
+    },
+    {
+     "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+     "url": "https://www.yna.co.kr/view/AKR20261217165300011",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP4qqlejmXxpVLWY-8GDpQBbxPzMvbG9eciPvq3ARYRxLHj2Y_oHngSJHaiX4"
+    },
+    {
+     "title": "우리은행도 해킹 공격...개인정보 1만4천 건 유출",
+     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612171601238337",
+     "source": "YTN 사이언스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz5JN1k_cnThqSTZ1uy3_rg603-CYhctqvtjGeR1125rWXBhUEE6fo_SZouC0"
+    }
+   ]
+  },
+  {
+   "keyword": "2030 년 fifa 월드컵",
+   "traffic": "1000+",
+   "pubDate": "Wed, 16 Dec 2026 23:50:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBir2Srm8Z_XUUJucBIqJJW4Vui7t0tsFvlilTZUGFIOmmuooGSw9pZIQrpgs",
+   "news": [
+    {
+     "title": "2030 월드컵 6개 개최국 모두 자동 출전‥아시아는 8+1장 유지",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/10001375_36946.html",
+     "source": "MBC 뉴스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBir2Srm8Z_XUUJucBIqJJW4Vui7t0tsFvlilTZUGFIOmmuooGSw9pZIQrpgs"
+    },
+    {
+     "title": "2030 월드컵 48개국 그대로…아시아 티켓 ’8+1장’ 유지",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217173105p03",
+     "source": "연합뉴스TV",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt64aiMnGoOw27RSTNWZkyCsgVGPofdkF6_FhA2DNVnrbxRMF97FcXpqwhU6Y"
+    },
+    {
+     "title": "2030년 월드컵 본선, 64개국 아닌 48개국으로 치른다…유럽이 확대 반대",
+     "url": "https://www.donga.com/news/Sports/article/all/20261217/135218264/1",
+     "source": "동아일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR35h_BfMjXbjchI_2tpo-rCihkDuZPNxRl2fevNpcSXVkLBpiKC2E7KzLpRig"
+    }
+   ]
+  },
+  {
+   "keyword": "종정",
+   "traffic": "1000+",
+   "pubDate": "Wed, 16 Dec 2026 22:40:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlbJ_WcG2VWhTc4JhV5iIs6RGBe_cMKZAZ3Z1NA2GWlfNe-zi83DUGmxHPHMA",
+   "news": [
+    {
+     "title": "[속보]조계종 제16대 종정 예하 학산 대원대종사...만장일치로 추대",
+     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125480",
+     "source": "BBS불교방송",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlbJ_WcG2VWhTc4JhV5iIs6RGBe_cMKZAZ3Z1NA2GWlfNe-zi83DUGmxHPHMA"
+    },
+    {
+     "title": "조계종 제16대 종정에 대원스님 추대",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261217172947t5p",
+     "source": "연합뉴스TV",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrZ1SM0gQFX1wZhtda5GTSDoFWObhJxc1nvhe_RALTlXWUPxABvzpwlBRoW7U"
+    },
+    {
+     "title": "조계종 최고지도자 종정으로 해인사 대원스님‥대표적 선승",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10001291_36918.html",
+     "source": "MBC 뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHP5tj-VTDhiNhvAxdTxXCkfQzDYoIbUv6ZWx9AykUR9vl_8TQ9fV7ULk6zU4"
+    }
+   ]
+  },
+  {
+   "keyword": "앤트로픽",
+   "traffic": "200+",
+   "pubDate": "Thu, 17 Dec 2026 00:20:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSanIYBHk_GM_w5OcGnDsgANNZZZMwTLAWboiGCmunK6l1TaQAwwix56NT3wE",
+   "news": [
+    {
+     "title": "단순 업무엔 '하이쿠', 전략 수립엔 '오퍼스'…클로드가 알아서 고른다",
+     "url": "https://zdnet.co.kr/view/?no=20261216160220",
+     "source": "지디넷코리아",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSanIYBHk_GM_w5OcGnDsgANNZZZMwTLAWboiGCmunK6l1TaQAwwix56NT3wE"
+    },
+    {
+     "title": "SK AX, 앤트로픽 ‘클로드’ 공식 리셀러 참여…‘AI 네이티브 기업’ 전환 앞당긴다",
+     "url": "https://dbr.donga.com/kfocus/view/article_no/4159",
+     "source": "동아비즈니스리뷰",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZN2FxAyxf2S17EmIsZfDKRhpWb3OSN8c04QqNsUdIZp1RBBHkYRD_KPmQbfY"
+    },
+    {
+     "title": "클로드, 韓 협력사 확보전…삼성SDS·LG CNS·링크드 등 파트너로",
+     "url": "https://www.hankyung.com/article/202612176452i",
+     "source": "한국경제",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVYyzKSLvYZ6sPZSTJNVIRLxOW42CKllSm361h17b2HvXmCr5bNTiBEin8Q4Y"
+    }
+   ]
+  },
+  {
+   "keyword": "주식시장",
+   "traffic": "200+",
+   "pubDate": "Thu, 17 Dec 2026 00:10:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0H-UBPmHjwTDJ0WfWQIoOMRC9bOUnRlL_DWjMY-l49UnUO65yF-r6kc_qYBA",
+   "news": [
+    {
+     "title": "코스피, 2%대 상승 5,100대 회복…코스닥 1.5%↑(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261217141251008",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0H-UBPmHjwTDJ0WfWQIoOMRC9bOUnRlL_DWjMY-l49UnUO65yF-r6kc_qYBA"
+    },
+    {
+     "title": "미국發 반도체 훈풍에, 모처럼 이틀연속 오른 코스피",
+     "url": "https://stock.mk.co.kr/news/view/1219478",
+     "source": "매일경제 마켓",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkvBnku5egBHs8nfGknKGQ3rYFWrrLOTjsDno_89zMMqwjYinm91YI78lfNR4"
+    },
+    {
+     "title": "상승 마감한 국내 증시",
+     "url": "https://www.newsis.com/view/NISI20261217_0021572053",
+     "source": "뉴시스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_ijXqxltREm9DyVvN78tNDlYLGNECCPCnnXpd5LZGgPu3h3PJFzYDfHjj3S8"
+    }
+   ]
+  },
+  {
+   "keyword": "김지민",
+   "traffic": "200+",
+   "pubDate": "Wed, 16 Dec 2026 23:20:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8ofJ8E_u-T-aBHgbDB9c4OxipkWkM162GaA1emn8vca9zyIodSgERty_4qv8",
+   "news": [
+    {
+     "title": "'하정우 아내' 차정원, 결혼식 치르더니…\"공주님 놀이 끝\"",
+     "url": "https://www.newsis.com/view/NISX20261217_0003912778",
+     "source": "뉴시스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8ofJ8E_u-T-aBHgbDB9c4OxipkWkM162GaA1emn8vca9zyIodSgERty_4qv8"
+    },
+    {
+     "title": "'차정원♥' 하정우, 다 뚫린 결혼식 나흘만 남긴 7글자..\"할많하않호호호\" 의미심장 [핫피플]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/GIZWEZJZGFQWEZDFME2TKZRYGY/",
+     "source": "Chosunbiz",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2CN-_D3IaKaTkq3Ejrmq5s68vnziq5_zGdm5sQqyUCpPq2L_M-pONTMhvN_I"
+    },
+    {
+     "title": "김지민, 출산 두 달 전인데도 날씬…\"4개월 차 배 같다더라\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121522292187824",
+     "source": "머니투데이",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOH4MHIN8ziMZcF4UeEPPaeVLpRnUjzBHG8mH208_hZvYUwm1E7foq5ZDNgy4"
+    }
+   ]
+  },
+  {
+   "keyword": "노원구",
+   "traffic": "200+",
+   "pubDate": "Wed, 16 Dec 2026 23:00:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfnQcdvpniuMHkJMDfd0m3OnnJI2MntfLZhXy77KiQVYbNv4uGD44XQNKEUGY",
+   "news": [
+    {
+     "title": "은평구시설관리공단, 내년 1월부터 자원순환체험센터·홍보관 운영",
+     "url": "https://www.epnews.net/news/articleView.html?idxno=42092",
+     "source": "은평시민신문",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfnQcdvpniuMHkJMDfd0m3OnnJI2MntfLZhXy77KiQVYbNv4uGD44XQNKEUGY"
+    },
+    {
+     "title": "은평구시설관리공단, 친환경 체험공간 운영 본격화",
+     "url": "http://www.swnews.kr/news/articleView.html?idxno=94014",
+     "source": "서울복지신문",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWQTZwD00DYYhmsqEBVEJ2GErizFm23CAQq0hEnmmg9UDkuQvFnjxsjObonB4"
+    },
+    {
+     "title": "노원구, 자원순환 복합문화공간 '노원새활용센터' 개관",
+     "url": "https://www.yna.co.kr/view/AKR20261210144500004",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm_j6Bp8CtwPP5jwUrtsVf18ntBcq5QPpC3GF0qEQ5JzuhfjibKLTkJ7qR72w"
+    }
+   ]
+  },
   {
    "keyword": "채무",
    "traffic": "1000+",
-   "pubDate": "Wed, 16 Dec 2026 16:10:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVLyItQjomJkyA_Bl0pztJebrowUiGsUMXiMrPcrYv50jYZpDENwOqYlzHocs",
-   "news": [
-    {
-     "title": "40억 채무 공방 마침표…이혜영, 이상민 사과 받아들였다 “더 이상 상처 없길”",
-     "url": "https://www.mk.co.kr/news/hot-issues/12236040",
-     "source": "매일경제",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVLyItQjomJkyA_Bl0pztJebrowUiGsUMXiMrPcrYv50jYZpDENwOqYlzHocs"
-    },
-    {
-     "title": "이혜영·이상민, 이혼 21년 만의 ’40억 빚 공방’…일단락에도 불씨 남아",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217100955MyG",
-     "source": "연합뉴스TV",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxqc1DZ1-l6KhuDy3t_2uKdiP4mOeO7MwiF41pXldVe7jRhed3IDWq_CjO8jM"
-    },
-    {
-     "title": "이혜영·이상민 채무 공방에 제3자 등장…\"이혜영 우는 모습 아직 선해\"",
-     "url": "https://www.newsis.com/view/NISX20261217_0003912480",
-     "source": "뉴시스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzsOa7P-y49rHLNhirQqej35Aq65upwIczDsC2kW0oRHI4HjF7PfXeC9B7Kuc"
-    }
-   ]
+   "news": [],
+   "carried": true
   },
   {
    "keyword": "순찰",
    "traffic": "500+",
-   "pubDate": "Wed, 16 Dec 2026 16:50:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZBimY3RY7gCueoKgbMcOYnjeuup6bSfH8c4Ca0Bs3I8u88HAPmpVMZ2C0IJU",
-   "news": [
-    {
-     "title": "474억 투입해 민간순찰대 운영…현장선 \"경찰 인력부터 늘려라\"",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01200486645679504&mediaCodeNo=257",
-     "source": "이데일리",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZBimY3RY7gCueoKgbMcOYnjeuup6bSfH8c4Ca0Bs3I8u88HAPmpVMZ2C0IJU"
-    },
-    {
-     "title": "정부 '초안전사회 대책' 후속 첫 TF 회의…안심순찰대 등 과제 중점 관리",
-     "url": "https://www.newsis.com/view/NISX20261216_0003912004",
-     "source": "뉴시스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQP1fdhqbgmuYHyqusqQ8-AE4gvmMM6hbG0CvdnjOr6Tb3lPw45i2r-424Oq7E"
-    },
-    {
-     "title": "정부, 안심순찰대 신설·공공이송단 도입 중점 관리…이행 상황 점검",
-     "url": "https://www.news1.kr/politics/president/6389267",
-     "source": "뉴스1",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4xOLQH_Vgh6bacQYjRgabYy8fRMSi-fFuYDE_5S9U1-DKUw9NiVZVBBrh17A"
-    }
-   ]
+   "news": [],
+   "carried": true
   },
   {
    "keyword": "한국경제",
    "traffic": "500+",
-   "pubDate": "Wed, 16 Dec 2026 16:10:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYRXQZccZ4fakE248HzE_EUZQ1h5ewpPSG7xr__LwvzmsUhPsz-B75xUUDmoM",
-   "news": [
-    {
-     "title": "美, 차세대 칩 핵심 ’BSPD’ 기술 수출통제…한국은 ’면제’·대만은 ’제재’, 파운드리 판도 흔들 By The Guru",
-     "url": "https://kr.investing.com/news/stock-market-news/article-2211120",
-     "source": "Investing.com 한국어",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYRXQZccZ4fakE248HzE_EUZQ1h5ewpPSG7xr__LwvzmsUhPsz-B75xUUDmoM"
-    },
-    {
-     "title": "트럼프 \"첨단칩 아니면 中과 협력 의향…시진핑과 북한 논의\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261217023551071",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReuzyA1cUqLxD9yeHaib5lvb1rHT1mvVc1Gi2L4qW4RF_qSNmEEPOsbtu7PpI"
-    },
-    {
-     "title": "미 재무, 저사양 반도체 중국 판매에 긍정적…“재투자하면 좋은 일”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8741197",
-     "source": "KBS 뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQeQW9GPZYRbRjOHMf5axI-6qGrSAs1qr1fvuOpE612TGG6h6oHQovQXg8Ms4"
-    }
-   ]
-  },
-  {
-   "keyword": "한국은행",
-   "traffic": "200+",
-   "pubDate": "Wed, 16 Dec 2026 17:00:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrW8IPKeRLaW-COfJZbLyQfvFcBq0KxqkpM9TlcOde6TJXaaT6D3j0xreaiso",
-   "news": [
-    {
-     "title": "한국은행, '지방 이전' 반발 격화…노조 파업 총투표 추진",
-     "url": "https://www.newsis.com/view/NISX20261217_0003912683",
-     "source": "뉴시스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrW8IPKeRLaW-COfJZbLyQfvFcBq0KxqkpM9TlcOde6TJXaaT6D3j0xreaiso"
-    },
-    {
-     "title": "[한은은 지금] 근조화환에 검은 옷…지방이전설에 '부글부글'",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450039",
-     "source": "연합인포맥스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRmx5BUvymoESSOCKxSO6RVJrbbZLN1fombPcifl8VqV2GakLZf6DlcOYQYkY"
-    },
-    {
-     "title": "한은 노조 “한은 지방 이전은 졸속 불법 행정”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8740384",
-     "source": "KBS 뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSa1HLsozDYxpWUDnLHBxncZqC42nNFVF3v4VDk0xSk8EU-vqjz6BNuK6xj0FQ"
-    }
-   ]
-  },
-  {
-   "keyword": "한웨",
-   "traffic": "200+",
-   "pubDate": "Wed, 16 Dec 2026 16:40:00 -0800",
-   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRMxjQfRjtuZTj2aT5Pp4VxogRveqHHOEySmbikEHH-GbTWoNPEcV05Sj5rx0",
-   "news": [
-    {
-     "title": "“안세영 못 따라간다고? 할 수 없는 부분 있어” 상대 전적 2승 11패 ‘세계 3위 출신’ 中 한웨, 27세에 은퇴설 급부상",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025522",
-     "source": "SPOTV NEWS",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRMxjQfRjtuZTj2aT5Pp4VxogRveqHHOEySmbikEHH-GbTWoNPEcV05Sj5rx0"
-    },
-    {
-     "title": "'안세영과 올림픽 대결 포기합니다'…中 AG 金메달리스트 대표팀 '충격 은퇴'→AN 맞대결 2승11패 \"마귀와 싸우는 것\" 혹평까지 들었다",
-     "url": "https://m.news.nate.com/view/20261216n23532",
-     "source": "네이트",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfXfJ99QOTN8O6HSHNwhWybIOsa6t_78_AUBHrVAW8dfVt19u-kUIkSld0fwA"
-    }
-   ]
-  },
-  {
-   "keyword": "정청래",
-   "traffic": "200+",
-   "pubDate": "Wed, 16 Dec 2026 16:10:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRM1zQA_DZjixSi-HvI1VqyyLIUqhooL3B7hIZdaOIUlqCJEVXE46q0nsCquM",
-   "news": [
-    {
-     "title": "정청래 ‘탄핵 발언’ 일파만파...野 “단합 필요하면 워크숍 갈 것이지”",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/17/ZUB5BIOASZDYRGJCZMRTKTI3ZQ/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRM1zQA_DZjixSi-HvI1VqyyLIUqhooL3B7hIZdaOIUlqCJEVXE46q0nsCquM"
-    },
-    {
-     "title": "김민석 \"조희대 탄핵, 분위기 형성 차원 아냐…당 주요 스피커들 신중해야\"",
-     "url": "https://www.newsis.com/view/NISX20261217_0003912631",
-     "source": "뉴시스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2W3Pu8BTyNnsQ63STk0gKcK1xl9XB8jNvUrIHMMkehz84yz9pPWhkcIzslpI"
-    },
-    {
-     "title": "정점식 \"대법원장 탄핵이 與 단합대회 행사인가\"…정청래 비판",
-     "url": "https://www.yna.co.kr/view/AKR20261217049600001",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMqC2M8_Gp6gYOX45XZk-vvUQcw1IDU0K4SPcDWM9yTbp1A4kfdxuFkFqumzM"
-    }
-   ]
-  },
-  {
-   "keyword": "제네시스 g80",
-   "traffic": "100+",
-   "pubDate": "Wed, 16 Dec 2026 17:10:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-hhRn3xkuao0gURr85wgwkrH644ZniN80mJMY6OHKOWUKXnnXA6vlx-q1Wd0",
-   "news": [
-    {
-     "title": "“주유 한 번에 1029㎞” 제네시스, ‘G80 하이브리드’ 출시…연비 34% 개선, 가격은 6880만원",
-     "url": "https://www.khan.co.kr/article/202612170916011",
-     "source": "경향신문",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-hhRn3xkuao0gURr85wgwkrH644ZniN80mJMY6OHKOWUKXnnXA6vlx-q1Wd0"
-    },
-    {
-     "title": "제네시스 G80 하이브리드 출시…한번 주유로 1천29㎞ 주행",
-     "url": "https://www.yna.co.kr/view/AKR20261217046300003",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-wChKFJ9RFOfsMwyx-8PXtixvVILAz-58mxfh06vAg8DUTdbhJWvhnTCCXW4"
-    },
-    {
-     "title": "G80 하이브리드, 한 번 주유로 1029km 달린다…가격 6880만원",
-     "url": "https://zdnet.co.kr/view/?no=20261217084549",
-     "source": "지디넷코리아",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSlvDjNNQePSGdi1jf7tWeDVbVMp3N5QSCoQJY2vmVm7lqOHn1DDoC3W2hhek"
-    }
-   ]
-  },
-  {
-   "keyword": "포항시",
-   "traffic": "100+",
-   "pubDate": "Wed, 16 Dec 2026 17:10:00 -0800",
-   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYA4GUOk7mIUoyCIuZBup2fOI17WWanfQwtX1EL08QIlDahCdTPNPlmt6HWxo",
-   "news": [
-    {
-     "title": "[화성소식] 한국지방자치경쟁력지수 평가서 10년 연속 '전국 1위'",
-     "url": "https://www.yna.co.kr/view/AKR20261217055800061",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYA4GUOk7mIUoyCIuZBup2fOI17WWanfQwtX1EL08QIlDahCdTPNPlmt6HWxo"
-    },
-    {
-     "title": "화성시, 10년 연속 '전국 1강'…226개 시·군 자치경쟁력",
-     "url": "https://www.newsis.com/view/NISX20261217_0003912343",
-     "source": "뉴시스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzfF8hImC-q1AMKBHtVFRRENWCJNVVQsVzKgEH8eKUl-4s79q53urKyuWtwdA"
-    },
-    {
-     "title": "인천 서해구, 지방자치경쟁력 전국 1위…인구·도시기반 높은 평가",
-     "url": "https://www.kyeonggi.com/article/20261216580362",
-     "source": "경기일보",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxXu5hmX1c8tSG-DAgiO8FAlBWw5GHN3y2Q5LIn6W83ZPRGnzVswaRIJgeEvs"
-    }
-   ]
-  },
-  {
-   "keyword": "교직원공제회",
-   "traffic": "100+",
-   "pubDate": "Wed, 16 Dec 2026 16:50:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNHkpiKYe7YsyFCp0ALHrGE88p1C8ot4fkJ_kxiDf_scl4a95Cmh6erK3pOsw",
-   "news": [
-    {
-     "title": "aT, 내부감사 최우수상…자체감사 A등급·종합청렴도 2등급 달성",
-     "url": "https://www.newspim.com/news/view/20261216001144",
-     "source": "뉴스핌",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNHkpiKYe7YsyFCp0ALHrGE88p1C8ot4fkJ_kxiDf_scl4a95Cmh6erK3pOsw"
-    },
-    {
-     "title": "한전KDN, 사회적가치·ESG경영 성과 잇따라 인정받아",
-     "url": "https://m.ekn.kr/view.php?key=20261215025573323",
-     "source": "에너지경제신문",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7O9UYL8WxuFUEitp2em1bos_Z0ejB0rsTiX1Ys_2HgmluuL2BrCka_ZMyEHU"
-    },
-    {
-     "title": "한전기술, 한국공공기관 감사인대회서 '감사원장상' 수상",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784479",
-     "source": "국제뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC5we8Mm-8-q3iIpGH3L_y5MSEnSPTeuKta_4His9EATXDjq4GYHsv6SN_dZ4"
-    }
-   ]
-  },
-  {
-   "keyword": "나는솔로 35기",
-   "traffic": "100+",
-   "pubDate": "Wed, 16 Dec 2026 16:10:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoPQpDZ8VCjMJbvha8h_wkbixBcysRN90nE5dBb0Dn_S37F4tWqC-m2dVKgOE",
-   "news": [
-    {
-     "title": "'나는솔로' 35기 솔로남들, 입소 첫날부터 신경전…\"기분 안좋아, 확 짜증\"",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6388404",
-     "source": "뉴스1",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoPQpDZ8VCjMJbvha8h_wkbixBcysRN90nE5dBb0Dn_S37F4tWqC-m2dVKgOE"
-    },
-    {
-     "title": "여자들의 첫인상 선택! 근데 이제 엇갈려버린.. #나는솔로 EP.284ㅣSBS PLUS X ENAㅣ수요일 밤 10시 30분",
-     "url": "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000641354",
-     "source": "programs.sbs.co.kr",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR65OwskORMm1SSAVPURxsCR49dytAPna6dSG5kGK4YWOxjbFt52Hzj3qxYZDs"
-    },
-    {
-     "title": "‘나솔’ 35기 영식, 2표 받고도 시무룩… 영수와 묘한 신경전",
-     "url": "https://www.newscj.com/news/articleView.html?idxno=3458249",
-     "source": "천지일보",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5jYRzwRFII6Bj9Od29GDpC6z_skync3KQaTCx-ENBENZzuI929RjKOk6I0Rg"
-    }
-   ]
+   "news": [],
+   "carried": true
   }
  ]
 }
