@@ -1,223 +1,198 @@
 {
- "updated": "2026-12-18 22:45",
+ "updated": "2026-12-19 03:46",
  "items": [
+  {
+   "keyword": "아들",
+   "traffic": "500+",
+   "pubDate": "Fri, 18 Dec 2026 07:20:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5Y1sQFjxWYTf1KTlOq_Hfz3fJC0VNXhB6ik8U8D7vHPbiIHKPs3WQIDk9O6A",
+   "news": [
+    {
+     "title": "‘유동근♥전인화’ 아들, 택배 상하차까지…“부모에 손 벌리기 싫어”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12237420",
+     "source": "매일경제",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5Y1sQFjxWYTf1KTlOq_Hfz3fJC0VNXhB6ik8U8D7vHPbiIHKPs3WQIDk9O6A"
+    },
+    {
+     "title": "전인화 아들 유지상 “식당·상하차 알바까지”…부모 이름 숨기고 홀로선 이유",
+     "url": "https://www.donga.com/news/Culture/article/all/20261218/135223802/2",
+     "source": "동아일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvBGKxRDyVJcN9fRZowgSRQvsLkBNqyEWFFZd19qXKS2fKAuD94amHYhnNve8"
+    },
+    {
+     "title": "전인화, 유동근 반찬 투정 고쳤다 \"3일 동안 요리 파업\"",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914581",
+     "source": "뉴시스",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpzrn743-mfTT5pyYciDUXJEXzyfwvMt7z-Op3shK85prplr9CaGfR9BqSezg"
+    }
+   ]
+  },
+  {
+   "keyword": "일본 지진",
+   "traffic": "500+",
+   "pubDate": "Fri, 18 Dec 2026 05:50:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO3zXvVW0rVvc3Q9FXJgYeow9gOJOGdd2rR71o6JrbW6ZYOzqzy0Afvt_urH8",
+   "news": [
+    {
+     "title": "日 홋카이도 지진 규모 7.2→7.4 상향…후발지진 주의정보 발령",
+     "url": "https://www.donga.com/news/Inter/article/all/20261218/135229017/1",
+     "source": "동아일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO3zXvVW0rVvc3Q9FXJgYeow9gOJOGdd2rR71o6JrbW6ZYOzqzy0Afvt_urH8"
+    },
+    {
+     "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
+     "url": "https://www.yna.co.kr/view/AKR20261218176900530",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqsza0qp1ZzybAVhUNlQ3XZ2JGhtIqqV0qc__bqNjK7SzjsYXUCybd26odwOU"
+    },
+    {
+     "title": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
+     "source": "연합뉴스TV",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCD2C1D6gVjSIQIG0zbgZkDQscHcfXMQXmG_oJOai3y8t26pL7PNvSwW4Htg"
+    }
+   ]
+  },
+  {
+   "keyword": "김포시",
+   "traffic": "200+",
+   "pubDate": "Fri, 18 Dec 2026 07:10:00 -0800",
+   "img": "",
+   "news": []
+  },
+  {
+   "keyword": "해병대 교육훈련단",
+   "traffic": "200+",
+   "pubDate": "Fri, 18 Dec 2026 05:50:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVg0rj0Sb2Khm1e22szjfSk4cyIJ4BnPutsx-_9dqsbCZ_1xbnZahABS7TdWE",
+   "news": [
+    {
+     "title": "포항문화재단, 해병대 교육훈련단과 장병 문화예술 향유 맞손",
+     "url": "https://www.kbmaeil.com/article/20261216500492",
+     "source": "경북매일",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVg0rj0Sb2Khm1e22szjfSk4cyIJ4BnPutsx-_9dqsbCZ_1xbnZahABS7TdWE"
+    },
+    {
+     "title": "필리핀 해병, 포항 해병대교육훈련단서 4주간 한국형장갑차 교육",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6391813",
+     "source": "뉴스1",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNDA3KrHQ6pqLMD5PJeAr5lTC1HpnV4EIlbGTv_i1KN-5G53mpvuQWN-bIpDo"
+    }
+   ]
+  },
+  {
+   "keyword": "이하늬",
+   "traffic": "200+",
+   "pubDate": "Fri, 18 Dec 2026 05:50:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrvLSWADXzDcGoNiUGEg57O7A4bMPtHnRMiw_kKWw6MTFqQGffZZ6lAG50TQ8",
+   "news": [
+    {
+     "title": "이하늬, 둘째 임신 중 D라인 포착…‘천천히 강렬하게’ 촬영 현장 공개",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261217/135222261/1",
+     "source": "동아일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrvLSWADXzDcGoNiUGEg57O7A4bMPtHnRMiw_kKWw6MTFqQGffZZ6lAG50TQ8"
+    },
+    {
+     "title": "패티 김·조용필 거친 미8군 무대… K팝 사관학교 였다",
+     "url": "https://www.chosun.com/culture-life/2026/12/15/UYNHA2LTCFHM3IASPI2WDETNUM/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8kQykJ_8pCEM6NcqNWuWmBw46OHJBwM8BrccDYkl88esi0q3xtxzy3xJahM8"
+    },
+    {
+     "title": "아역 사이…'천천히 강렬하게' 이하늬, 파트1 이끈 존재감[김가영의 View]",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03450566645679832&mediaCodeNo=257",
+     "source": "이데일리",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyK6zRJc52ZQEVLjM9qsQH_a5eAYoytwbagB8mexlaychoHRbx_LejRlyKis4"
+    }
+   ]
+  },
+  {
+   "keyword": "황인범",
+   "traffic": "100+",
+   "pubDate": "Fri, 18 Dec 2026 07:50:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfGui1nJR4-htMegDqvoXqnkRa-T17iqvMHuoTv4wdObtq9iJzXUbxRUizJwA",
+   "news": [
+    {
+     "title": "[스포츠 영상] 머리로 한번, 오른발로 한번‥황인범 '폭풍 2도움'",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001689_37004.html",
+     "source": "MBC 뉴스",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfGui1nJR4-htMegDqvoXqnkRa-T17iqvMHuoTv4wdObtq9iJzXUbxRUizJwA"
+    },
+    {
+     "title": "황인범, 50일 만의 선발서 2도움…FC포르투 포르투갈컵 8강 이끌었다",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=853050",
+     "source": "제민일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg0oz9-vD0ehq4xYXY1KJN-uGwXbPmGwR-d8EGa-AIpvArHREHDMssiQjTncI"
+    },
+    {
+     "title": "2도움으로 포르투갈컵 8강 견인…황인범 맹활약",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900150",
+     "source": "SBS 뉴스",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwc-V9TIJy88MD2weyzbig8STdCst55C1Bz1S8CBcTc-PjhBHT2RD2UeplP9Y"
+    }
+   ]
+  },
+  {
+   "keyword": "앤트로픽 주가",
+   "traffic": "100+",
+   "pubDate": "Fri, 18 Dec 2026 07:40:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEJtGOoEqcqaEQGObajngBnoKFys_D6I4AXhXRJ9ZTVR5aQ6e-Nb-ixiGA__A",
+   "news": [
+    {
+     "title": "엔비디아, 해외 클라우드에 '칩 임대·수익공유' 제시...시간당 5달러",
+     "url": "https://www.ytn.co.kr/_ln/0104_202612180817250997",
+     "source": "YTN",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEJtGOoEqcqaEQGObajngBnoKFys_D6I4AXhXRJ9ZTVR5aQ6e-Nb-ixiGA__A"
+    },
+    {
+     "title": "Nvidia, AI 칩 판매보다 임대로 더 큰 수익 낼 수도—번스타인",
+     "url": "https://kr.investing.com/news/stock-market-news/article-2214695",
+     "source": "Investing.com 한국어",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmWO3fZgFsRQapi3DQtYESRtlWrD1w2HWig9dDe5Xy_tUBZ0pnEp1RaNw2avw"
+    },
+    {
+     "title": "앤스로픽, 암홀딩스, 마이크로소프트",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01325126645679832",
+     "source": "마켓인",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
+    }
+   ]
+  },
+  {
+   "keyword": "경상북도",
+   "traffic": "100+",
+   "pubDate": "Fri, 18 Dec 2026 05:30:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjCUuoC151G4i-et2iLUMixe60QH-ew2QWxwLYndH5VJIRCkWb-ubThbbfsj4",
+   "news": [
+    {
+     "title": "경북도, 올해 투자유치 13조원 달성…7개사 시상",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914236",
+     "source": "뉴시스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjCUuoC151G4i-et2iLUMixe60QH-ew2QWxwLYndH5VJIRCkWb-ubThbbfsj4"
+    },
+    {
+     "title": "[패트롤]경북도-박순범 경북도의회 부의장-경북공무원노조-경북교육청",
+     "url": "https://m.ekn.kr/view.php?key=20261218025215213",
+     "source": "에너지경제신문",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAONt5JpBFRm8Nw8KNF8DOOSbK_8Kx7ltPOIov023HH3t-IvpCnL-Mh-yUxNE"
+    },
+    {
+     "title": "경북도, 올해 12조9656억 투자유치…'경북형 투자 플랫폼' 실행력 증명",
+     "url": "https://www.mt.co.kr/policy/2026/12/18/2026121810303611253",
+     "source": "머니투데이",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVtvruacARPawUmqOl30E5HrHKfy25xwsee8YXQjigO17lNNdOky0TUY43OJk"
+    }
+   ]
+  },
   {
    "keyword": "시장",
    "traffic": "500+",
-   "pubDate": "Fri, 18 Dec 2026 04:10:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdnbTOOOl_3bFDrMyo-FpS41psPKylq63diKsK0_GATlZY8NT_PR3jtAgk3IU",
-   "news": [
-    {
-     "title": "이상일 용인시장, '경강선 연장' 국가철도망 신규사업 반영 재차 촉구",
-     "url": "https://www.etnews.com/20261218000467",
-     "source": "전자신문",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdnbTOOOl_3bFDrMyo-FpS41psPKylq63diKsK0_GATlZY8NT_PR3jtAgk3IU"
-    },
-    {
-     "title": "이상일 \"경강선 추가검토는 JTX 근거…5년전과 사정 명백히 달라\"",
-     "url": "https://www.etoday.co.kr/news/view/2662889",
-     "source": "이투데이",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBlkSQSg6Rk0b2YaOOpmS31bR9qrsL1xoyn2hlEM3wxSlwlrYTmAQ-fXHn6U4"
-    },
-    {
-     "title": "“왜 경제성 낮은 옛 노선을?”…이상일 용인시장 “경강선 연장 노선, 신규 사업 추진” 촉구",
-     "url": "https://go.seoul.co.kr/news/newsView.php?id=20261217500212",
-     "source": "서울Pn",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrnfxaJx98e1zkWCOQIfblnodX4YSf9rIBu40CfRfauw9v9sHfo_urEg0GBBw"
-    }
-   ]
-  },
-  {
-   "keyword": "평창군",
-   "traffic": "500+",
-   "pubDate": "Fri, 18 Dec 2026 03:20:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnPIuwra7Sf73W4WFJy31vreKppp8ZUcUAs-6zZaK2r64OX9GI1Nqdxin7syo",
-   "news": [
-    {
-     "title": "'눈꽃 명소' 찾았다가‥폭설·강풍에 고립 속출",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001674_37004.html",
-     "source": "MBC 뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnPIuwra7Sf73W4WFJy31vreKppp8ZUcUAs-6zZaK2r64OX9GI1Nqdxin7syo"
-    },
-    {
-     "title": "대관령 선자령에서 어제 하루 등산객 20명 구조...극심한 추위 호소",
-     "url": "https://m.science.ytn.co.kr/program/view.php?s_mcd=0082&key=202612181634470422",
-     "source": "YTN 사이언스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXT8316K-8GrcaX0md6IXga1yFUPtneZB7WORmZkkIYNjl_UOZIVHNC863ewY"
-    },
-    {
-     "title": "폭설·강풍 고립 “못 움직여요” 8시간 만에 극적 구조···평창 선자령 등산객, 130ｍ 추락·신고 끝에",
-     "url": "https://www.khan.co.kr/article/202612181451001",
-     "source": "경향신문",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIaJxUkpSQTQj32eNu9bNpBEAErrFb7sHWTXXEsmMNJ06fDyBFpvyt9iP0uPo"
-    }
-   ]
-  },
-  {
-   "keyword": "김도현",
-   "traffic": "500+",
-   "pubDate": "Fri, 18 Dec 2026 03:20:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7vDSM83s08sTBAhI1oD6Nyf3eUX6Jtt3QSILo9fyaSz-6TZjoaZ1jhlZp9QE",
-   "news": [
-    {
-     "title": "단독 김도현, '피라밋' 합류…'100일의 거짓말'·'문무' 이어 열일 행보",
-     "url": "https://www.ytn.co.kr/_sn/0117_202612150800012247",
-     "source": "YTN",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7vDSM83s08sTBAhI1oD6Nyf3eUX6Jtt3QSILo9fyaSz-6TZjoaZ1jhlZp9QE"
-    },
-    {
-     "title": "손우현, JTBC ‘신의 구슬’ 한담으로 완성한 색다른 변신!",
-     "url": "https://incheontimes.co.kr/article/iTa8T4_f",
-     "source": "인천타임스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqltap7t71YqTkG1Z3ci_GQt-9NVFxHyBQe446b6ei-ctKOJ2Hr6cRaPKEzNc"
-    },
-    {
-     "title": "[단독]황찬성, 윤계상 만난다…SBS '피라밋' 합류",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024533",
-     "source": "SPOTV NEWS",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3ZAm9eLE68X72JbZ4HT8tyay8QrEcywHimHW9PJFLYzSrL0UTVVfkeULtXdc"
-    }
-   ]
-  },
-  {
-   "keyword": "기성용",
-   "traffic": "200+",
-   "pubDate": "Fri, 18 Dec 2026 04:40:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiTvpY8f6w25D61ixs0ymzR5pFyTdCJgS7AUYNNcExWpUDHdBva2o0fwyD6w0",
-   "news": [
-    {
-     "title": "‘기성용♥’ 한혜진, 축구선수 아내 14년 차인데…“오프사이드도 몰라”",
-     "url": "https://sports.khan.co.kr/article/202612181531003",
-     "source": "스포츠경향",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiTvpY8f6w25D61ixs0ymzR5pFyTdCJgS7AUYNNcExWpUDHdBva2o0fwyD6w0"
-    },
-    {
-     "title": "한혜진은 14년 마음고생, 야노 시호는 남편 은퇴에 뭉클…스포츠 스타 아내의 무게 [Oh!쎈 이슈]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/18/GQ4DMMRUME3TQNZZGUZDKMBWHA/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSblRZFhRCJcG7oEBvbP9NOw7s971tttvsvq_llL6Bg9d17vOWhJ3HLECceoa4"
-    },
-    {
-     "title": "한혜진, ♥기성용과 결혼 14년차인데..\"축구 관심 無, 아직도 잘 몰라\"",
-     "url": "https://www.koreadaily.com/article/20261217221352211",
-     "source": "미주중앙일보",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2EjILoUMPO5teosfVZcHDdwiv2deUk5OHPtfohtSLPqBASIePjUqo0DTD9OM"
-    }
-   ]
-  },
-  {
-   "keyword": "도박",
-   "traffic": "200+",
-   "pubDate": "Fri, 18 Dec 2026 04:00:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqkab-yCWjyDYBGPDU_tN80S9ewfj9XEqbA8t9GUJ7oijMZYLdQdPum7eB8nY",
-   "news": [
-    {
-     "title": "\"AI 챗봇 '그록'이 도박 부추겨\"‥이용자 사망에 머스크 피소",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10001503_36925.html",
-     "source": "MBC 뉴스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqkab-yCWjyDYBGPDU_tN80S9ewfj9XEqbA8t9GUJ7oijMZYLdQdPum7eB8nY"
-    },
-    {
-     "title": "“AI가 도박 부추겨 빚더미…해결책 묻자 극단선택 조언” 유족 소송",
-     "url": "https://www.donga.com/news/Inter/article/all/20261218/135225527/2",
-     "source": "동아일보",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXPW4UxrEK9w2No-OMl9D8eyWijQH0qWMF0m5J7cLtCK0h-2Vxk2p-0aPoAFk"
-    },
-    {
-     "title": "’그록’ 조언받아 도박에 빠진 배관공의 비극…유족, 머스크에 손배소",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218112707yjd",
-     "source": "연합뉴스TV",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNWaamX0mq8YO7szYPQloB3Ewhj1QNUzH-uViXs93fm6-2ZQ21E2q87-HS5sw"
-    }
-   ]
-  },
-  {
-   "keyword": "베스티",
-   "traffic": "200+",
-   "pubDate": "Fri, 18 Dec 2026 04:00:00 -0800",
-   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq5ev3aUtZ_2e9P2nfmq6S0p-Lo9OYC6uLBVvEsbc8xPInJ849iANx_O9DmiQ",
-   "news": [
-    {
-     "title": "베스티, 역주행 돌풍에 13년 만에 TV 음악 방송 첫 1위",
-     "url": "https://www.yna.co.kr/view/AKR20261218174600005",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq5ev3aUtZ_2e9P2nfmq6S0p-Lo9OYC6uLBVvEsbc8xPInJ849iANx_O9DmiQ"
-    },
-    {
-     "title": "베스티, '가요대축제'서 '연애의 조건' 무대…같은 날 '뮤직뱅크' 1위까지",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=852975",
-     "source": "제민일보",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ45nkhmqmzPqELKyYU8KgV4ZJnotYb_4EUQh_urq1QEE36tWtJ_BcKUbZOpXU"
-    },
-    {
-     "title": "“키 조금 크고 강동원 살짝 닮고~” 베스티, 역주행 돌풍 타고 13년 만에 음방 첫 1위",
-     "url": "https://www.khan.co.kr/article/202612182146001",
-     "source": "경향신문",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiAN_4RicEjoLgCoKSkYBWIRhYu-xTzUng2dHutpbFyEJatUk9Y4S8o0nlqDE"
-    }
-   ]
-  },
-  {
-   "keyword": "포항시",
-   "traffic": "100+",
-   "pubDate": "Fri, 18 Dec 2026 04:20:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBRnZLNzTZ0xSTurMTZ4QuuwecbC7uD5SnqEXX38ES4RNdaMyaQvE4vReT9dY",
-   "news": [
-    {
-     "title": "포항 도시 숲 '온실가스 96t 흡수'…지자체 중 최다",
-     "url": "https://www.newsis.com/view/NISX20261218_0003915500",
-     "source": "뉴시스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBRnZLNzTZ0xSTurMTZ4QuuwecbC7uD5SnqEXX38ES4RNdaMyaQvE4vReT9dY"
-    },
-    {
-     "title": "포항 도시숲 7곳, 탄소배출권 외부사업 승인… 전국 지자체 최다",
-     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318080",
-     "source": "스트레이트뉴스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvDHWImhoB5OXR4m9FIBurwbF0aR9VO6bdaKBSH6vqZBTgJta79U5hMzoXWRs"
-    },
-    {
-     "title": "포항시 도시숲 7곳 온실가스 30년간 2880톤 줄여…탄소중립 도시 박차",
-     "url": "https://www.etoday.co.kr/news/view/2662900",
-     "source": "이투데이",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYxsCa9rgHLnq8izpFkit-9lInWT-7iAOFsla4odCLPH5TojlQYl01oZKcN5Q"
-    }
-   ]
-  },
-  {
-   "keyword": "스테파니",
-   "traffic": "100+",
-   "pubDate": "Fri, 18 Dec 2026 04:00:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZgaYYTTMfYmlgl537jlA-i5c7_j0_alPHJoRndiNtbZLH3a2-AE9EegL7Dcg",
-   "news": [
-    {
-     "title": "\"엄마와 4살차\"...스테파니 '23세 연상' 남친 공개",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121811180374506",
-     "source": "머니투데이",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZgaYYTTMfYmlgl537jlA-i5c7_j0_alPHJoRndiNtbZLH3a2-AE9EegL7Dcg"
-    },
-    {
-     "title": "애정 이상 無…스테파니, 23세 연상 ♥브래디 앤더슨 최초 공개 (미우새)",
-     "url": "https://sports.donga.com/ent/article/all/20261218/135224844/1",
-     "source": "스포츠동아",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO3kF7mnA4-fAAAjZqiUXD8JefWM1pUEmy7XQ9hiunz0OSQDJRkOy-t1uUoPw"
-    },
-    {
-     "title": "스테파니, ♥23세 연상 美 남친과 한국 데이트…거침없는 스킨십에 깜짝 (미우새)",
-     "url": "https://biz.chosun.com/entertainment/tv/2026/12/18/MU4TOMTBMMYTQNRSHEYDAZRUG4/",
-     "source": "Chosunbiz",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUmbbmiuvBreW38W-FnHy2FNT7ttcqRlhuwZuh9J4DRbfoDsmDExerVVFkM3U"
-    }
-   ]
-  },
-  {
-   "keyword": "금",
-   "traffic": "5000+",
    "news": [],
    "carried": true
   },
   {
-   "keyword": "잠수함",
-   "traffic": "2000+",
+   "keyword": "평창군",
+   "traffic": "500+",
    "news": [],
    "carried": true
   }
