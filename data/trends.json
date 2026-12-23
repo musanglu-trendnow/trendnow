@@ -1,265 +1,245 @@
 {
- "updated": "2026-12-24 02:10",
+ "updated": "2026-12-24 07:49",
  "items": [
+  {
+   "keyword": "신인감독 김연경 2",
+   "traffic": "5000+",
+   "pubDate": "Wed, 23 Dec 2026 13:40:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdzvCgcpDjfM9Cm3dIJmr99XiAAQRdLrSh087_23bVhBnNkJKM-lREmtMmODA",
+   "news": [
+    {
+     "title": "신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현",
+     "url": "https://www.yna.co.kr/view/AKR20261223148500030",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdzvCgcpDjfM9Cm3dIJmr99XiAAQRdLrSh087_23bVhBnNkJKM-lREmtMmODA"
+    },
+    {
+     "title": "신세계백화점, 센텀시티서 부산 첫 ‘신인감독 김연경’ 팝업 연다",
+     "url": "https://www.etoday.co.kr/news/view/2664782",
+     "source": "이투데이",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1lL-OpDbDaQG6wJTD1axlhfHpb4dYwd7cgoqYiqBv_9pNj3KvvW9mxIZEQfw"
+    },
+    {
+     "title": "김연경·원더독스 열기 부산으로…신세계百, 배구 예능 팝업 연다",
+     "url": "https://www.newsis.com/view/NISX20261223_0003921834",
+     "source": "뉴시스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTojX3tKM4PlM7kcxOuf25axN2b10DCPqG-ZqK0f1tLjXoOFu8RhDFofxewzxE"
+    }
+   ]
+  },
+  {
+   "keyword": "현금",
+   "traffic": "2000+",
+   "pubDate": "Wed, 23 Dec 2026 12:40:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDknYExTUWA2oLyE4GN66wZ4P9NRS459vAR5Ed9_fpQuGH4nMv3HDjHhlVtH0",
+   "news": [
+    {
+     "title": "“집에 현금 꼭 챙겨두세요”…유럽서 날아온 섬뜩한 경고, 왜",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02148406645681472&mediaCodeNo=257",
+     "source": "이데일리",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDknYExTUWA2oLyE4GN66wZ4P9NRS459vAR5Ed9_fpQuGH4nMv3HDjHhlVtH0"
+    },
+    {
+     "title": "해킹에 뚫리는 유럽…ECB 권고 “현금 챙겨라!”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8745758",
+     "source": "KBS 뉴스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5YtYO9ryjU17naLYwKVAKjjh-SgTd8yaMs1vYX4jymSmwwV8zqr5ng_Sbou4"
+    },
+    {
+     "title": "유럽 세무당국·은행 해킹 확산...\"하반기 공격 급증\"",
+     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612221102123252",
+     "source": "YTN 사이언스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYM3KOm5KKe6_oH71q3knO8BmzIpIHDZikw_9T0q2Uahm54Nt6O4m3N5A1q8g"
+    }
+   ]
+  },
+  {
+   "keyword": "복권",
+   "traffic": "2000+",
+   "pubDate": "Wed, 23 Dec 2026 12:40:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStNBIFtdgiefYr5DrFusTS40jD1a1kAk_Dk8md5vPHiKdUFL1lpNeUIXyv_3M",
+   "news": [
+    {
+     "title": "\"로또 당첨, 은행 안 가도 된다?\"…내년부터 달라지는 복권",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03706406645681144&mediaCodeNo=257",
+     "source": "이데일리",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStNBIFtdgiefYr5DrFusTS40jD1a1kAk_Dk8md5vPHiKdUFL1lpNeUIXyv_3M"
+    },
+    {
+     "title": "“로또 1등도 은행 안 가고 받는다”… 내년부터 고액 당첨금도 온라인 수령",
+     "url": "https://www.etnews.com/20261223000162",
+     "source": "전자신문",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSOtpYDNfr-eQDQiJSN9DLVOtFxeK4cz0xFlez4Zw6Jl4BpKvcggrbxAZXxSk"
+    },
+    {
+     "title": "“로또 1등, 은행 안 가고 계좌로 받는다”…달라지는 복권",
+     "url": "https://www.joongang.co.kr/article/25490073",
+     "source": "중앙일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMODd95pFXIhB9BZlAX9pJ_zP7v_7A_DhTYV5q_YHMaZjT8OlNQotz0dkIQV8"
+    }
+   ]
+  },
+  {
+   "keyword": "택시",
+   "traffic": "1000+",
+   "pubDate": "Wed, 23 Dec 2026 13:10:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIPReRMBnh1UIhFNjbc-XtSR5-W3dnH6GDe_Rl2J1r1Gakum8kF-VoOblrY-Y",
+   "news": [
+    {
+     "title": "현대차, 자동차도 로봇도 선두에 선다...아틀라스로 ‘로봇리더십’ 각인",
+     "url": "https://www.mk.co.kr/news/business/12241856",
+     "source": "매일경제",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIPReRMBnh1UIhFNjbc-XtSR5-W3dnH6GDe_Rl2J1r1Gakum8kF-VoOblrY-Y"
+    },
+    {
+     "title": "정의선, 내년 CES 찾는다…미래사업 전략 구체화하나",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04847846645681472",
+     "source": "마켓인",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQR2DU9C7VnzNa4zQJEwBhtEHYaIt-CfgBR8m4lQp5cKZ_U67ia0P0iErg1BD4"
+    },
+    {
+     "title": "자율주행 시대가 온다. 밸류체인 기업들 공부.",
+     "url": "https://contents.premium.naver.com/pokara/pokara61/contents/261223114035606ys",
+     "source": "네이버 프리미엄콘텐츠",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4xEoyAAu-tHae3_cjIsspWeT-dzucDKnJPYS4h_-Rd2QLyzHPt_Ba3u0yZPo"
+    }
+   ]
+  },
+  {
+   "keyword": "전기 자동차",
+   "traffic": "200+",
+   "pubDate": "Wed, 23 Dec 2026 13:30:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlHNSfm0kTgZaX7T24PjXWFcIfvukR70CS9XB-CIRnJLydHUfy7l5X-bXf1z0",
+   "news": [
+    {
+     "title": "'전고체 배터리' 생산 준비 돌입... 토요타, 이르면 내년 첫 탑재 전기차 공개",
+     "url": "https://auto.danawa.com/news/6091138",
+     "source": "다나와 자동차",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlHNSfm0kTgZaX7T24PjXWFcIfvukR70CS9XB-CIRnJLydHUfy7l5X-bXf1z0"
+    },
+    {
+     "title": "배터리 전문기업 비이아이, 전고체전지 263억원 국책과제 2단계 최종 선정",
+     "url": "https://www.mt.co.kr/living/2026/12/17/2026121709412113673",
+     "source": "머니투데이",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMlb29sOdWN2-0p-_8xGJiGSfFdiN2ecf9h9jqPpuTEAops8tKsDS3N0iODyU"
+    },
+    {
+     "title": "日, 전고체 배터리 소재 생산능력 2배로…한·중·일 상용화 속도전",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03201286645680816",
+     "source": "마켓인",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuPaMUuF1wcbP-rY_xx73rDK61P7ZmB6fhi27Yx3h9oW42UZd0DoO46yxHVPM"
+    }
+   ]
+  },
+  {
+   "keyword": "인천광역시",
+   "traffic": "200+",
+   "pubDate": "Wed, 23 Dec 2026 13:00:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThc3CnqcwZqmsbQ2U16UyMLbzg96wBfGYNeD33VmlQ5Cc5bOqDFl17AOoUjCc",
+   "news": [
+    {
+     "title": "인천광역시교육청신트리도서관, 2027년 정규 평생학습 프로그램 강사 공개 모집",
+     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=812763",
+     "source": "일간투데이",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThc3CnqcwZqmsbQ2U16UyMLbzg96wBfGYNeD33VmlQ5Cc5bOqDFl17AOoUjCc"
+    },
+    {
+     "title": "인천 영종구, 내년도 평생학습 프로그램 강사 77명 공개 모집",
+     "url": "https://www.kyeonggi.com/article/20261221580153",
+     "source": "경기일보",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTn91LYNEBkd6FHX2JIpAGfvFAF-eagr4ojp2idOGvhHqI_grpAEDqkIOyzrrI"
+    },
+    {
+     "title": "영종구, 평생학습관·하늘배움터 강사 77명 모집",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788112",
+     "source": "국제뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPlYvbC_4yjjcYNGWA-yBS6Nelio_XXYhnR-j-WX9eNtRNLKdgL7cliT6xRQ"
+    }
+   ]
+  },
+  {
+   "keyword": "현대카드",
+   "traffic": "100+",
+   "pubDate": "Wed, 23 Dec 2026 13:40:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRl2o6xeKrY87jD4qD5rriQElbyDGaOYYwyxGpr5ZndvDPTnTxr_wLHigPxzg",
+   "news": [
+    {
+     "title": "[단독] 고작 ‘F12’에 뚫린 현대카드…‘암호화’ 계좌번호도 풀렸다",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8746771",
+     "source": "KBS 뉴스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRl2o6xeKrY87jD4qD5rriQElbyDGaOYYwyxGpr5ZndvDPTnTxr_wLHigPxzg"
+    },
+    {
+     "title": "정태영, 현대카드 해킹 사고 사과…\"여전히 부족했다\"",
+     "url": "https://www.yna.co.kr/view/AKR20261222119400002",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSHBLFGUX-eHz5shf1ckOwYM2Yafs2kbCLWPRmxGQw0Vy31NTzJx1Ou3he6SY"
+    },
+    {
+     "title": "정태영 현대카드 부회장, 해킹 2주 만에 직접 사과…'보안 쇄신' 의지",
+     "url": "https://v.daum.net/v/bRO4WJnQ4G",
+     "source": "Daum",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHdvEX7r9-Z8djbsC6P4i-rSjVxiZR_2R_SA_bCkAuJ8kSdVR95JtAKldKJEU"
+    }
+   ]
+  },
+  {
+   "keyword": "수익률",
+   "traffic": "100+",
+   "pubDate": "Wed, 23 Dec 2026 13:30:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShgN2qVVBnCq3qOehJJjrlpKLeTKY60ytf8TEdNXTaeoUz17AO8a37uFQeo4A",
+   "news": [
+    {
+     "title": "“그냥 단타나 칠 껄” 후회하는 개미들…‘사팔사팔’ 수익은 더 엉망",
+     "url": "https://stock.mk.co.kr/news/view/1223093",
+     "source": "매일경제 마켓",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShgN2qVVBnCq3qOehJJjrlpKLeTKY60ytf8TEdNXTaeoUz17AO8a37uFQeo4A"
+    },
+    {
+     "title": "주식 사고팔기 바빴는데 수익률은 저조…고수익 투자자와 13배 차이",
+     "url": "https://www.fnnews.com/news/202612232219485946",
+     "source": "파이낸셜뉴스",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnHxO3kGYu1FXobUD-GxGNlpMszvaiRoER_eq9FskHlWunKEcIvegpwdHlqh4"
+    },
+    {
+     "title": "‘사팔사팔’은 주식투자 망치는 지름길…회전율 낮은 투자자가 더 벌었다",
+     "url": "https://stock.mk.co.kr/news/view/1222821",
+     "source": "매일경제 마켓",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS02twWVu73BP9S0Tz79-8XW9vMCiCyeM58x-Ph2lh9BGq7URvxpsVDK00xEaw"
+    }
+   ]
+  },
+  {
+   "keyword": "목적 기반 모빌리티",
+   "traffic": "100+",
+   "pubDate": "Wed, 23 Dec 2026 13:00:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSmEjajvZByqOxTP7kEkkUbf1dwRxiDablQdWCTYUb-6DaVh93GxO_FvDfGqg",
+   "news": [
+    {
+     "title": "'네모난 차' 누가 타나 했는데 1등 찍었다…역대급 돌풍",
+     "url": "https://www.hankyung.com/article/202612236873g",
+     "source": "한국경제",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSmEjajvZByqOxTP7kEkkUbf1dwRxiDablQdWCTYUb-6DaVh93GxO_FvDfGqg"
+    },
+    {
+     "title": "기아 PV5, 글로벌 누적 판매 7만 대 돌파",
+     "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612231603432539",
+     "source": "YTN 사이언스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQVWWxb_TQvGTOq_8MZukGWZVZ02N9GtFfTgO1DKndFlpuzdvTx3_QOMTwtns"
+    },
+    {
+     "title": "적재함 천장 올린 ‘PV5 카고 하이루프’ 판매 시작",
+     "url": "https://www.donga.com/news/Economy/article/all/20261223/135257025/2",
+     "source": "동아일보",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVCM-_midV3Ce5KRkw3t5nz_NNaMkG8GRJd3pFwG1RnT1ef1T0_Xxp8B-AUlQ"
+    }
+   ]
+  },
   {
    "keyword": "제주대 학생회장",
    "traffic": "1000+",
-   "pubDate": "Wed, 23 Dec 2026 05:50:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThV5uG_huyuZ2pt9GDEIoNOy4MYQIVaj0kpAxMm0sO2lpM0J4SqCdgTmbipig",
-   "news": [
-    {
-     "title": "제주대 학생총회서 터진 학생들의 분노…양유준 총학생회장 사퇴 요구 빗발쳐",
-     "url": "https://www.pennmike.com/news/articleView.html?idxno=135195",
-     "source": "펜앤마이크",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThV5uG_huyuZ2pt9GDEIoNOy4MYQIVaj0kpAxMm0sO2lpM0J4SqCdgTmbipig"
-    },
-    {
-     "title": "제주대 학생총회 후폭풍...총학생회장 사퇴 요구에 심야 대치",
-     "url": "https://www.jejusori.net/news/articleView.html?idxno=509604",
-     "source": "제주의소리",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_wSmyI-o1OfoPQwfkZEhDCg1qiwRLQ-b7G1sSE0pzLJpCLTg8eCclVCx79S0"
-    },
-    {
-     "title": "제주대 학생총회 파행 후폭풍…총학생회 탄핵 추진",
-     "url": "https://www.news1.kr/local/jeju/6397275",
-     "source": "뉴스1",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6xODQJjVzYdQ4BaGsQ_dFKEUCYD63kP7Rnu0tKD9oGhp00aUUdL7XR5tS_CI"
-    }
-   ]
-  },
-  {
-   "keyword": "알아흘리 사우디 대 알나스르",
-   "traffic": "500+",
-   "pubDate": "Wed, 23 Dec 2026 07:30:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8fcObsIBladLOifP-9rxF-9sXxmzw5BYj-diUherC_xCmD79qzars6CV_bmM",
-   "news": [
-    {
-     "title": "Al Ahli vs Al Nassr: How to Watch & Kickoff Time",
-     "url": "https://athlonsports.com/soccer/how-where-watch-al-ahli-vs-al-nassr-start-time-live-streaming-online-tv-channels-saudi-super-cup-final",
-     "source": "Athlon Sports",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8fcObsIBladLOifP-9rxF-9sXxmzw5BYj-diUherC_xCmD79qzars6CV_bmM"
-    },
-    {
-     "title": "Romano: Ronaldo starts final No. 38, with Al-Ahli in the way again",
-     "url": "https://digg.com/sports/di2rz8hb",
-     "source": "Digg",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThWErHEliZPU90peX1IlG2L18FCcpYm3ZdZ-j6XmvtqIFjpdN9xMJeYPp5P9Q"
-    },
-    {
-     "title": "Live Blog: Al-Ahli vs. Al-Nassr | Saudi Super Cup",
-     "url": "https://www.beinsports.com/en-us/soccer/articles/live-blog-al-ahli-vs-al-nassr-saudi-super-cup-2026-12-23",
-     "source": "beIN SPORTS",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQxUCnBrHao3gSJQK2Tw7sVvoilPyc5ZD5_7xaKPYHETJFqCQZ1lqcRTO4WX8"
-    }
-   ]
-  },
-  {
-   "keyword": "제주대학교",
-   "traffic": "500+",
-   "pubDate": "Wed, 23 Dec 2026 05:40:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk00o9ImVyC8OX8bXrR3pSnJ_uno6ePe6_FGqoSJ1-wvfuDB4FO1R_KWI1ABs",
-   "news": [
-    {
-     "title": "제주대, 방과후 돌봄·교육 우수기관 표창…국고 36억원 확보",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=854503",
-     "source": "제민일보",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk00o9ImVyC8OX8bXrR3pSnJ_uno6ePe6_FGqoSJ1-wvfuDB4FO1R_KWI1ABs"
-    },
-    {
-     "title": "동의대, 친환경 수소전기 저상 순환버스 운행 기념식 개최",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261222.99099007226",
-     "source": "국제신문",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCgyIu7cJGaAHTU8AV6xLMaW9nCO887uVJT6Qega__lyjn_oxXiNV2bQMNp8k"
-    },
-    {
-     "title": "동의대, 초등돌봄·교육 우수기관 선정… 교육부장관 표창",
-     "url": "https://mobile.busan.com/view/busan/view.php?code=2026122214110961382",
-     "source": "부산일보",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxxp4pMSUK--3bTwlwjZcZU4jBoqbUpqalavItZt6JDFIN3hLv_do6enfAaic"
-    }
-   ]
-  },
-  {
-   "keyword": "이언주",
-   "traffic": "200+",
-   "pubDate": "Wed, 23 Dec 2026 07:20:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnQH1A5ppJbQkkfSS59RDktwj_fJn7lxr-nOUkaRHVzc2KrbOjB2MdbD8KChQ",
-   "news": [
-    {
-     "title": "‘집권당 오만’ 외치는 청년들, ‘탄핵 정당성’만 외치는 민주당…총궐기 전 만남도 불발",
-     "url": "https://www.khan.co.kr/article/202612231710001",
-     "source": "경향신문",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnQH1A5ppJbQkkfSS59RDktwj_fJn7lxr-nOUkaRHVzc2KrbOjB2MdbD8KChQ"
-    },
-    {
-     "title": "\"이 정도일 줄은\" 민주당 자성론 속 겸허한 자세로",
-     "url": "https://news.jtbc.co.kr/article/NB12334503",
-     "source": "JTBC",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqEEIFw1D0m2bZ3kpyBbNWpFArx1jtU-kXgTMApnZkW61KFA1GRwVfxp0k0G4"
-    },
-    {
-     "title": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
-     "url": "https://www.sisain.co.kr/news/articleView.html?idxno=59018",
-     "source": "시사IN",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxPTFA8ZJnZOyy9hTxDmg31a6sXu4GBb1A0_Pe4JqNVro-6ItiI8bDYkQqMxc"
-    }
-   ]
-  },
-  {
-   "keyword": "김희애",
-   "traffic": "200+",
-   "pubDate": "Wed, 23 Dec 2026 06:40:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH0BAZ7_snXtmo4A1O5_XBoWJpe_rjOytEqKWdgJqoLE6bKalJcGDi_hnQEOw",
-   "news": [
-    {
-     "title": "김희애, ♥노상현과 끈적 눈빛…다 줄 기세 (골드디거)",
-     "url": "https://sports.donga.com/ent/article/all/20261223/135253247/1",
-     "source": "스포츠동아",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH0BAZ7_snXtmo4A1O5_XBoWJpe_rjOytEqKWdgJqoLE6bKalJcGDi_hnQEOw"
-    },
-    {
-     "title": "김희애 목에 밀착한 노상현, 단추 풀어내며 치명적 무드…'골드디거' 포스터 공개",
-     "url": "https://biz.chosun.com/entertainment/tv/2026/12/23/GUYDAM3CMRTDIOLGGVQTQNDDMQ/",
-     "source": "Chosunbiz",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6iA3QbSMEkoobPqrdVzCQfQYL2ivUlr2tIo7AFRMnbFVw3Wuy60B9ssSz3rI"
-    },
-    {
-     "title": "김희애, 23세 연하와 아슬아슬 로맨스 끝 \"스태프들 고마워\"",
-     "url": "https://www.newsis.com/view/NISX20261222_0003919818",
-     "source": "뉴시스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUVzQs0O8JgG-FiwQky-hXQO7ogCGD27HF3MugntusQzNHXx2FLUOA887vzEE"
-    }
-   ]
-  },
-  {
-   "keyword": "허경영",
-   "traffic": "200+",
-   "pubDate": "Wed, 23 Dec 2026 05:30:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ27mQDq_zl2iXBUMwwV1lmawx4RXfVVRDeLYwCrxNUFXzOnn4ITOwxl7YURBg",
-   "news": [
-    {
-     "title": "허경영 ‘불로유’ 다룬 ‘악인취재기’ 2회 23일 방송",
-     "url": "https://www.jejutwn.com/news/article.html?no=465862",
-     "source": "제주교통복지신문",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ27mQDq_zl2iXBUMwwV1lmawx4RXfVVRDeLYwCrxNUFXzOnn4ITOwxl7YURBg"
-    },
-    {
-     "title": "구더기 들끓는 '불로유'의 실체…'악인취재기' 허경영 편",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791535",
-     "source": "국제뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdAuZKMmZGGWxIWFY6h7zZO_3fGeJl1xnFEVk9SuA50bUc90HnCcZX66wQmqs"
-    },
-    {
-     "title": "\"구더기가 바글바글\"…허경영 '불로유' 실체 공개, 충격적인 현장 ('악인취재기')",
-     "url": "https://www.osen.co.kr/article/G1112926933",
-     "source": "OSEN",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBriR4JtTqz6tAR7QcFi9VmrKxrMvpLbWiRL-cizCK69a-rIuFQBoZ8cSXgJY"
-    }
-   ]
-  },
-  {
-   "keyword": "연세대",
-   "traffic": "100+",
-   "pubDate": "Wed, 23 Dec 2026 07:20:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5ny-AxdJRI56VVQx6Nsd-LEBpavIh57v9BAR8nQ1JXdOz6Ugi-nt6iS8d5yk",
-   "news": [
-    {
-     "title": "[단독] 연세대 원주캠 학생들, ‘학력 누락’ 한준호에 사과 요구…학생총회 안건 상정",
-     "url": "https://www.segye.com/newsView/20261223516523",
-     "source": "세계일보",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5ny-AxdJRI56VVQx6Nsd-LEBpavIh57v9BAR8nQ1JXdOz6Ugi-nt6iS8d5yk"
-    },
-    {
-     "title": "`연세대 출신` 우상호, 한준호 논란에 `다 같은 연세대…마음 아팠다`",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026122209305955205",
-     "source": "부산일보",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfRCInhG1CDAudW9nRGkwPv44aCPjQceM3NLAlV7J0LwcXtjLsRgDchRm3dIo"
-    },
-    {
-     "title": "연세대 원주캠, ‘한준호 사과 요구’도 학생총회 안건 추진",
-     "url": "https://www.chosun.com/politics/politics_general/2026/12/23/NT6BN5NEQVAWVLYZBRG574CSYI/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5TMCYGiHYPqx3y8a33hxAY1YSpSu2QmB59yN4W_Al2xs5ICaTjGfMP0W02Wc"
-    }
-   ]
-  },
-  {
-   "keyword": "심형탁",
-   "traffic": "100+",
-   "pubDate": "Wed, 23 Dec 2026 06:50:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM4W_0LNvsjOlGJqFdVosKAALItiE9-q5xysIe3beTOxToOcKW1LkCgKLCmHU",
-   "news": [
-    {
-     "title": "'심형탁♥' 사야, 쌍둥이 임신 직접 고백",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791651",
-     "source": "국제뉴스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM4W_0LNvsjOlGJqFdVosKAALItiE9-q5xysIe3beTOxToOcKW1LkCgKLCmHU"
-    },
-    {
-     "title": "'최초 공개' 심형탁♥사야 \"쌍둥이 임신\"···하루 동생 생겼다('슈돌')",
-     "url": "https://www.koreadaily.com/article/20261223042051810",
-     "source": "미주중앙일보",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRotjgTl85mLW4y_aDSSIU6qIbEmjEK2vxv4P01OBw9HelSIpXX41P8EBgB0Mw"
-    },
-    {
-     "title": "[슈퍼맨이 돌아왔다] 심형탁, 방송 최초 쌍둥이 임신 발표~! ”다섯 가족 완성됐다\" 감격",
-     "url": "https://kstar.kbs.co.kr/list_view.html?idx=417532",
-     "source": "KBS연예",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQF3diyLXczlxkaBRA_BVYFLSiTihZ1Zq-U8DBAmLJ6UujYaY-rimci0qPHrHk"
-    }
-   ]
-  },
-  {
-   "keyword": "항공 승무원",
-   "traffic": "100+",
-   "pubDate": "Wed, 23 Dec 2026 05:50:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRz5qhYS_eTCeb4Jc4sgHGq5YYFE6L_DoAC0j1PX5mj_gI27nKKpFUSzlf66-Y",
-   "news": [
-    {
-     "title": "비즈니스석 더 싸게 탄다…사라진 아시아나 마일리지의 반전",
-     "url": "https://www.koreadaily.com/article/20261222120045809",
-     "source": "미주중앙일보",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRz5qhYS_eTCeb4Jc4sgHGq5YYFE6L_DoAC0j1PX5mj_gI27nKKpFUSzlf66-Y"
-    },
-    {
-     "title": "[단독]대한항공 통합 첫날, 미주노선 60만원 싼 운임 신설",
-     "url": "https://www.donga.com/news/Economy/article/all/20261223/135257759/2",
-     "source": "동아일보",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_wcTynWA-chGCgNRbHfcpryyeUMFPY48ggbnGO3bETmClmikZCuX-pceGEx4"
-    },
-    {
-     "title": "하나증권 “대한항공, 유가 하락으로 돋보일 수 있고 합병 시너지도 기대돼”…목표주가 상향",
-     "url": "https://edata.ekn.kr/article/view/ekn202612230016",
-     "source": "기후에너지데이터뱅크",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9R2xceq5WhhmOJdkPCiFHSY3B5u8c4GRcdl1wMOC47Vpumx89LgJimSb7xaU"
-    }
-   ]
-  },
-  {
-   "keyword": "보육",
-   "traffic": "100+",
-   "pubDate": "Wed, 23 Dec 2026 05:30:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoFLpW7nhP8DdEyi5UAW4QMG8qMqD4XItCyZQnPP8opQh5oWi_8hCFKvSny_c",
-   "news": [
-    {
-     "title": "한가연, 2026년 보육인대회 개최… 영아 보육 4대 정책과제 제시",
-     "url": "https://www.ibabynews.com/news/articleView.html?idxno=158854",
-     "source": "베이비뉴스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoFLpW7nhP8DdEyi5UAW4QMG8qMqD4XItCyZQnPP8opQh5oWi_8hCFKvSny_c"
-    },
-    {
-     "title": "한가연 2026 보육인대회 개최, 영아 보육 4대 과제 제시",
-     "url": "https://dosyahaber.com/post/2026-4-8d8ab3a5-17537384621542",
-     "source": "Dosya Haber",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNhCw-CO2qZ46ju7fzPkve0fi5VCRhP_Bw27gd9AX9ya9Q-lUnS9L5fgXdtnU"
-    },
-    {
-     "title": "경기도의회 차유미 의원, 다문화 보육 현장과 머리 맞대고 제도 개선 모색",
-     "url": "http://www.jonghapnews.com/news/articleView.html?idxno=499225",
-     "source": "경인종합일보",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUegMBMmueOi-wUCxJ9p-BpeAQ2W7rxuCj03TtM8Yr2yTEnFpGiqcf4Y5lptY"
-    }
-   ]
+   "news": [],
+   "carried": true
   }
  ]
 }
