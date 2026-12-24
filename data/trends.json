@@ -1,246 +1,245 @@
 {
- "updated": "2026-12-24 12:09",
+ "updated": "2026-12-24 20:21",
  "items": [
+  {
+   "keyword": "나솔",
+   "traffic": "5000+",
+   "pubDate": "Thu, 24 Dec 2026 00:50:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4kr50d47TLM6FTMCDbebv2jRe58exNAmyYyMhtv5BY1xAnFAXtmIBlLmykFA",
+   "news": [
+    {
+     "title": "[속보] '나솔' 32기 옥순♥광수, 오늘(24일) 재혼..\"또 실패할 순 없기에\"",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MMZDGZRTGIYTMYJXGJRDENBSGE/",
+     "source": "Chosunbiz",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4kr50d47TLM6FTMCDbebv2jRe58exNAmyYyMhtv5BY1xAnFAXtmIBlLmykFA"
+    },
+    {
+     "title": "[엔터, 지금 뉴시스]결혼·임신·대수술…크리스마스이브 달군 스타들",
+     "url": "https://www.newsis.com/view/NISX20261224_0003923510",
+     "source": "뉴시스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIvSBqS5pAX22thlLmMp_ATtF80qUszbj8lcA7gB1emG68Rif90Zvv42vgNw8"
+    },
+    {
+     "title": "\"실패를 또 할 수는 없기에\"…'나는 솔로' 32기 옥순♥광수 결혼 발표",
+     "url": "https://www.ajunews.com/view/20261224143949284",
+     "source": "아주경제",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbWgzGwu1dzGUix_1wx95caIlEkrjEeKXNssTHOqvPE0ttNp0SR6dT6RoFhTU"
+    }
+   ]
+  },
+  {
+   "keyword": "부산 kcc 대 원주 db",
+   "traffic": "1000+",
+   "pubDate": "Thu, 24 Dec 2026 01:40:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMtNt3LGBzKRUBKwMwdevuEeP4uo9HZUrEAQbC2IUfN3tnKhI-GHUUGsb4690",
+   "news": [
+    {
+     "title": "[AI프리뷰] 24일 KBL 부산 KCC-DB전, '최근 5경기 평균 90.6실점' KCC 반등할까",
+     "url": "https://www.newspim.com/news/view/20261223001067",
+     "source": "뉴스핌",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMtNt3LGBzKRUBKwMwdevuEeP4uo9HZUrEAQbC2IUfN3tnKhI-GHUUGsb4690"
+    },
+    {
+     "title": "◇오늘의 경기(24일)",
+     "url": "https://www.yna.co.kr/view/AKR20261223091500007",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g"
+    },
+    {
+     "title": "[핌in부산] KCC 원정, DB 이규섭 감독 \"엘런슨 출전, 이유진·이채영 결장\"",
+     "url": "https://www.newspim.com/news/view/20261224001059",
+     "source": "뉴스핌",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSst6MNs-eSF7LV0B2KNJ0BSqR81jRmrKH7uYpPSX5V7RMNgOJQmhZl6iHcG5k"
+    }
+   ]
+  },
+  {
+   "keyword": "시위",
+   "traffic": "1000+",
+   "pubDate": "Thu, 24 Dec 2026 01:00:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcug7C_-lj3hadE4NLZ2SZYtglrOO03WsqbC6Ucpi04dWZ6iIhcFOcU7g6lq8",
+   "news": [
+    {
+     "title": "서강대교 고공시위 50대 구속…\"도주·증거인멸 우려\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261224057251004",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcug7C_-lj3hadE4NLZ2SZYtglrOO03WsqbC6Ucpi04dWZ6iIhcFOcU7g6lq8"
+    },
+    {
+     "title": "'출근길 서강대교 고공 시위' 50대 남성 구속영장 발부",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003041_36918.html",
+     "source": "MBC 뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo4dI4oJ0oEdLNXd1GhpJPPYo55d8__7VjQPYyMK1MFJVks_PfkbtP6KoCwPo"
+    },
+    {
+     "title": "서강대교에서 ‘국민명령서’ 고공 시위 50대 남성 구속",
+     "url": "https://www.khan.co.kr/article/202612241859001",
+     "source": "경향신문",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH0P5z7znsQTdK0uebSdRSjMkl4f9frQhxekeAhRGYQJr7d_DVyIOdMSFnqp4"
+    }
+   ]
+  },
+  {
+   "keyword": "트로트",
+   "traffic": "500+",
+   "pubDate": "Thu, 24 Dec 2026 02:00:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXSScxN2Bq6c8u2BiD_wqhzUxdrY4YT_qHkd2Hn9SXj976PV72Deog5ZsUDFU",
+   "news": [
+    {
+     "title": "박선주 \"제2의 임영웅\"→붐 눈물 쏟게 한 참가자까지…'미스터트롯4', 역대급 무대 예고",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/24/GI4TGNDEMU3TCNLGG44GKMDCMY/",
+     "source": "Chosunbiz",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXSScxN2Bq6c8u2BiD_wqhzUxdrY4YT_qHkd2Hn9SXj976PV72Deog5ZsUDFU"
+    },
+    {
+     "title": "박시환·V.O.S 김경록, 트로트 도전…“수입 끊겨 배달” (미스터트롯4)",
+     "url": "https://sports.donga.com/ent/article/all/20261224/135260412/1",
+     "source": "스포츠동아",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRREzWwbQuPkkaX-MZEU_5UMG7kk0xlG0SxQOyKfJ3mMF9cybMKdSsZXZKJsk"
+    },
+    {
+     "title": "7세 최연소부터 설운도 아들까지 올하트 9명 폭발…‘미스터트롯4’ 첫방 10.6% 1위",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854358",
+     "source": "제민일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZQMP1AvPzJYONzaQk6EfhNZGOvnfyXIjP3GIMgAwR6SlWk3P8MToj3FUuu1g"
+    }
+   ]
+  },
+  {
+   "keyword": "조영남",
+   "traffic": "500+",
+   "pubDate": "Thu, 24 Dec 2026 01:50:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzFMc-L9GRybzGeqFtUZ-b1tUedj5BPo8-0ztRkHlsMtpMZUK2QYrtnx0tSxg",
+   "news": [
+    {
+     "title": "조영남이 본 101명의 스타들…\"윤여정이 내겐 가장 빛나는 천재\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224108800005",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzFMc-L9GRybzGeqFtUZ-b1tUedj5BPo8-0ztRkHlsMtpMZUK2QYrtnx0tSxg"
+    },
+    {
+     "title": "조영남 “윤여정, 내겐 가장 빛나는 천재였다” 고백",
+     "url": "https://www.donga.com/news/Culture/article/all/20261224/135262458/1",
+     "source": "동아일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS05Zsr60RGMtA83ovmdhQmrVnexgTvLxmdTnXT3LgeOgr3Uh5nCKt2v6Q4NcQ"
+    },
+    {
+     "title": "조영남, 천재 101명 꼽으며 마지막에 전처 윤여정… “나에겐 가장 빛나는 천재였다”",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/4C7HWP7L3NFUTFBS743AOLNQKM/",
+     "source": "Chosunbiz",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5MeMTv395U-IVyHOU8prQT-ogkLz8hZ-RCbpUsRO9TDY9ir4tdRpU0wQ06JU"
+    }
+   ]
+  },
+  {
+   "keyword": "고경표",
+   "traffic": "500+",
+   "pubDate": "Thu, 24 Dec 2026 00:50:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjeQ_b_n8FMTRAYQwZQf55M6JW2ieEGTzk7bjm95n_p9qXamANwd6O6q1tfKg",
+   "news": [
+    {
+     "title": "공소청, 음주운전하다 청소차 들이받은 배우 고경표 약식기소",
+     "url": "https://www.yna.co.kr/view/AKR20261224117300004",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjeQ_b_n8FMTRAYQwZQf55M6JW2ieEGTzk7bjm95n_p9qXamANwd6O6q1tfKg"
+    },
+    {
+     "title": "공소청, ’만취운전’ 고경표 약식기소…벌금형 청구",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261224184633G68",
+     "source": "연합뉴스TV",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTix0Uk6LM5PEIg8ejrq659HH9lDyxlp47zlEMDZONPy0Af7Pw8hsQ-OIzhYmg"
+    },
+    {
+     "title": "공소청, ‘만취 운전’ 고경표 약식기소…사고 한 달 만",
+     "url": "https://www.mk.co.kr/news/hot-issues/12242360",
+     "source": "매일경제",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkq0Y1I6TJ7eNRLUbuBvDzNBas5R11Lu0yVzTUSggIJMm2cM7hlRX1F0vGXX8"
+    }
+   ]
+  },
+  {
+   "keyword": "수원 kt 대 안양 정관장",
+   "traffic": "200+",
+   "pubDate": "Thu, 24 Dec 2026 02:10:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyEoik-lNwZRN0dX1jYOrCMTYkDDuF-NV2t0gOa35sbQD2HAokQX-MsqJ9kRY",
+   "news": [
+    {
+     "title": "프로농구 정관장, 리드 내보내고 KCC서 뛴 에르난데스 영입",
+     "url": "https://www.yna.co.kr/view/AKR20261223173800007",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyEoik-lNwZRN0dX1jYOrCMTYkDDuF-NV2t0gOa35sbQD2HAokQX-MsqJ9kRY"
+    },
+    {
+     "title": "[사진]오효정 치어리더, '크리스마스 이브에 찾아온 산타걸'",
+     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/24/GA3GGYRVG4YWEMZQHA3WGNRQHA/",
+     "source": "Chosunbiz",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_s0Xctc3MP0W8L_iSxC2tNmHDjO1PQ4dX8--JMxNEWy6jlE0dCIVTbCHBUBE"
+    },
+    {
+     "title": "[AI프리뷰] 24일 KBL 수원 KT-안양 정관장전, 에르난데스 영입한 정관장 3연패 탈출할까",
+     "url": "https://www.newspim.com/news/view/20261223001320",
+     "source": "뉴스핌",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdcBOqmkzD1Da0wX_ESCLevA1Ukbsp1S87AXm084MQMi6AuLOceocM7ADleno"
+    }
+   ]
+  },
+  {
+   "keyword": "sll 결승",
+   "traffic": "200+",
+   "pubDate": "Thu, 24 Dec 2026 01:40:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWvYzUUrbW1aZp9UWpSY6KK6ZaYNq9iuSpUBXPmLKC21Mm1zoX9il5nAUe4gs",
+   "news": [
+    {
+     "title": "칸·너구리 맞대결 성사…SOOP SLL 결승 27일 개최",
+     "url": "https://www.kukinews.com/article/view/kuk202612240169",
+     "source": "쿠키뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWvYzUUrbW1aZp9UWpSY6KK6ZaYNq9iuSpUBXPmLKC21Mm1zoX9il5nAUe4gs"
+    },
+    {
+     "title": "SOOP SLL 윈터 결승, 김민교·스맵 이끄는 두 팀 우승 대결",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612241524561339204ead0791_12",
+     "source": "로이슈",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxHJB6uofFyFkqTrRNWbLaFJ8ZmIfae5P4Hxvj0VwmWaQp7KKfBGAC8A7b71s"
+    },
+    {
+     "title": "SOOP, 'Whiff 2026 SLL 윈터' 결승전 27일 개최…칸·너구리 맞붙는다",
+     "url": "http://www.inews24.com/view/9991943",
+     "source": "아이뉴스24",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUHB4mPpt8yX7JWAWCl756q4J7dJSrxIBGJJQ0ghci4dshybfv0j6QC0t7gaE"
+    }
+   ]
+  },
+  {
+   "keyword": "김태규",
+   "traffic": "100+",
+   "pubDate": "Thu, 24 Dec 2026 02:10:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJQ9J2b_k-buOyjdvxms9heM5fajw8ALFKPzdNydHG-MZV1MCbVZXhXdFy52o",
+   "news": [
+    {
+     "title": "與, 29일 일몰법 일괄처리 추진…'전면 필버' 국힘, 대응수위 주목",
+     "url": "https://www.yna.co.kr/view/AKR20261224078800001",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJQ9J2b_k-buOyjdvxms9heM5fajw8ALFKPzdNydHG-MZV1MCbVZXhXdFy52o"
+    },
+    {
+     "title": "국회 ‘탄핵 대치’에 예금자보험법 등 연내 처리 무산 우려",
+     "url": "https://www.donga.com/news/Politics/article/all/20261224/135262872/1",
+     "source": "동아일보",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZcSBuEHutvnh_vAlS6Sdlg2DciTF8bwuRZuVLWCBARBZy-GLHPeUxR_rK2V8"
+    },
+    {
+     "title": "워크아웃 제도 4년 더 연장…기업구조조정 촉진법 국무회의 통과",
+     "url": "https://stock.mk.co.kr/news/view/1223307",
+     "source": "매일경제 마켓",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJNxfOMtBLekCoj8RfxozgJxMimv3MRog0U-XmbvwtRBwEzEU0gNHG44McfXk"
+    }
+   ]
+  },
   {
    "keyword": "최태원",
    "traffic": "10000+",
-   "pubDate": "Wed, 23 Dec 2026 18:00:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjZIGWbQ63c8ffwwsWRvF4Ql7YbsMqL8_tBqRf5sZ2SLV0k-ZLfMRy4maV-H8",
-   "news": [
-    {
-     "title": "최태원, 노소영에 9,440억 원 지급 확정‥'세기의 이혼' 재산분할 상고 기각",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10002894_36918.html",
-     "source": "MBC 뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjZIGWbQ63c8ffwwsWRvF4Ql7YbsMqL8_tBqRf5sZ2SLV0k-ZLfMRy4maV-H8"
-    },
-    {
-     "title": "재산분할소송 끝낸 최태원…이제 AI 위기론·새 성장모델 시험대(종합)",
-     "url": "https://stock.mk.co.kr/news/view/1223358",
-     "source": "매일경제 마켓",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNMvHTfvI9IDTl7HCA73AqPfwYQshbx-05TfM4toJNjXqbW9_br8yr01B0JgY"
-    },
-    {
-     "title": "[속보] 대법 \"최태원, 노소영에 재산분할 9440억 원 지급\" 확정",
-     "url": "https://news.jtbc.co.kr/article/NB12334627",
-     "source": "JTBC",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0TMIO7jCpAJi3lM8vggpgmCR-mPJ1acVSdRhHZI9ZJ7RRMlm9SJiu0v77N1w"
-    }
-   ]
-  },
-  {
-   "keyword": "국민연금공단",
-   "traffic": "2000+",
-   "pubDate": "Wed, 23 Dec 2026 18:00:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTA3MBO-IPdhzvQbqA6JQM3gcz83WANDDqhE9b42VDVh9dtt_N8qfcFoppF5V4",
-   "news": [
-    {
-     "title": "‘신청해야 받는’ 국민연금 바뀐다…수급연령 되면 자동지급",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=04168886645681472&mediaCodeNo=257",
-     "source": "이데일리",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTA3MBO-IPdhzvQbqA6JQM3gcz83WANDDqhE9b42VDVh9dtt_N8qfcFoppF5V4"
-    },
-    {
-     "title": "국민연금 '노령연금 자동지급' 시범사업 종료…내년 본사업",
-     "url": "https://www.newsis.com/view/NISX20261223_0003921015",
-     "source": "뉴시스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROWBhtu7rFrOZnljxiFiAsePl2WljYuHD0YM4Ar9INkxJSXPkQ0aeJjsXHOAY"
-    },
-    {
-     "title": "“국민연금, 따로 신청 안 해도 통장에 쏙” 자동지급 서비스 추진",
-     "url": "https://bravo.etoday.co.kr/view/atc_view/20803",
-     "source": "이투데이",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMJewl7NgF8WYcUygQY7T9AvvkcZWNwDnM1BwdmBZ_pNAa6UcYehKfRh7e_QQ"
-    }
-   ]
-  },
-  {
-   "keyword": "천소윤",
-   "traffic": "1000+",
-   "pubDate": "Wed, 23 Dec 2026 17:40:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxjGilXpgY2UoPZrV9X0z7dIzvUyLQRZmapykYpuXq_NsDKvqlulyPJlp88B8",
-   "news": [
-    {
-     "title": "'왜이렇게 예뻐요?' 천소윤 치어리더, 배구장 녹이는 완벽 미모 [치얼UP영상]",
-     "url": "https://sports.news.nate.com/view/20261223n26357",
-     "source": "네이트",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxjGilXpgY2UoPZrV9X0z7dIzvUyLQRZmapykYpuXq_NsDKvqlulyPJlp88B8"
-    },
-    {
-     "title": "천소윤 치어리더 ‘승리에 기쁨 가득’[엑's HD포토]",
-     "url": "https://www.xportsnews.com/article/2230308",
-     "source": "www.xportsnews.com",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH-i5oYC4mHxQxi0H2UvZmDlQFZCcTQo1L_1YorTeR1WDo6Kgf1zL8KMU9Qp4"
-    },
-    {
-     "title": "[ST포토] 치어리더 김나희, 매력적인 미소",
-     "url": "https://sports.news.nate.com/view/20261218n28958",
-     "source": "네이트",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhU3y0oASy8QlCUN4cA17QJCdgGjZgis1d9Ev9z36cT_p6h-RcuCFvEdlHkwk"
-    }
-   ]
-  },
-  {
-   "keyword": "헌법재판소",
-   "traffic": "1000+",
-   "pubDate": "Wed, 23 Dec 2026 17:40:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUj7dWJGkf85wcQvtTCnGbPi1cQbbIQqWCXbJfj8X9VrelFdrygN6tWOHjo9Y",
-   "news": [
-    {
-     "title": "조희대측, 재판관 기피신청 보류…직무정지 가처분은 적극 검토",
-     "url": "https://www.donga.com/news/Society/article/all/20261224/135260717/1",
-     "source": "동아일보",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUj7dWJGkf85wcQvtTCnGbPi1cQbbIQqWCXbJfj8X9VrelFdrygN6tWOHjo9Y"
-    },
-    {
-     "title": "[속보] 조희대 측 \"대법원장 직무정지 가처분은 추후 결론\"",
-     "url": "https://www.yna.co.kr/view/AKR20261224052000004?section=society/court-police",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT22vg-qPcHMO43I0gTQwQkp-yUPGU8d5RpXIi0ErxD5eSv3OVuTeOqPRTs57c"
-    },
-    {
-     "title": "“한덕수·대법관 나와라” vs “재판 독립 침해”…증인 ‘정면 충돌’",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8746764",
-     "source": "KBS 뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReCe127-E3D3iVbL6g2qF0FY5V4JzlQQWC87z0n9O8s6KNnURF15flfBtsoVg"
-    }
-   ]
-  },
-  {
-   "keyword": "중국인",
-   "traffic": "500+",
-   "pubDate": "Wed, 23 Dec 2026 18:00:00 -0800",
-   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEsIIO3HV0fdR4yNKmNcDu_6XPC0JZ75I6oZBFNLG7onmlCeGvilE4sPK13iQ",
-   "news": [
-    {
-     "title": "\"월세로 날린 돈만 6000만원\"…중국인들이 몰려든 韓 동네는 [차이나 워치]",
-     "url": "https://www.hankyung.com/article/202612239122i",
-     "source": "한국경제",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEsIIO3HV0fdR4yNKmNcDu_6XPC0JZ75I6oZBFNLG7onmlCeGvilE4sPK13iQ"
-    },
-    {
-     "title": "부천역 남쪽은 중국인 생활권···주택 소유 '최다'",
-     "url": "https://www.sisaweekly.com/news/articleView.html?idxno=49303",
-     "source": "시사주간",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN353fkqrwaHoK3N85NGgeuK_x4BaSxue3Exd6zTKfLOasvMfk49C6jkd8nEs"
-    },
-    {
-     "title": "올해 11월까지 방한객 2천115만명…10개월 연속 동월 최대",
-     "url": "https://www.yna.co.kr/view/AKR20261224026200030",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhEOudzC6xw4rUwXM_9xEobfZ9W81YP_QONKSNAe7wBIZND_pIkyiJ6J33-6I"
-    }
-   ]
-  },
-  {
-   "keyword": "배현진",
-   "traffic": "200+",
-   "pubDate": "Wed, 23 Dec 2026 17:40:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSc1hpX2oR6ym2tDrZmCm0crC_Ak0-04m5h5wZI5VCC_aPHgBd-ZCdGgwnP1CE",
-   "news": [
-    {
-     "title": "[속보] 배현진, 당원권 정지 1년 징계 무효 소송 1심 승소",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/24/B3NQQFUWVVEQZKPPCNMZIXMK2Y/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSc1hpX2oR6ym2tDrZmCm0crC_Ak0-04m5h5wZI5VCC_aPHgBd-ZCdGgwnP1CE"
-    },
-    {
-     "title": "배현진 당원권 1년 정지, 결국 무효…법원, 국힘 징계 뒤집었다",
-     "url": "https://www.mk.co.kr/news/society/12242010",
-     "source": "매일경제",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUHoDaDXmpUCy1RHJ2aTTXFwGsuS3BqrgRT1-hbvQPNmnxxxvesrhUTmWSjpA"
-    },
-    {
-     "title": "배현진, 징계 무효 판결에 \"장동혁 지도부 일괄 사퇴하라\"",
-     "url": "https://www.yna.co.kr/view/AKR20261224072800001",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxL-kCeS0xqgWhrZW3PzjfkCdzeUrwZe0jgHc02O9F8lpGB8G-n9Ap67ZjDo0"
-    }
-   ]
-  },
-  {
-   "keyword": "혼외자",
-   "traffic": "200+",
-   "pubDate": "Wed, 23 Dec 2026 17:30:00 -0800",
-   "img": "",
-   "news": []
-  },
-  {
-   "keyword": "도둑",
-   "traffic": "100+",
-   "pubDate": "Wed, 23 Dec 2026 17:30:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTe5gDHlzCjqGGmwkb1lucqpCJdLXJWVvU7FjqRGc19lPoBrd6lEPY1eEzW4Y",
-   "news": [
-    {
-     "title": "병원 다녀왔더니 월세 사라졌다…고은아의 과거 여배우 폭로 재조명",
-     "url": "https://www.fnnews.com/news/202612231957121631",
-     "source": "파이낸셜뉴스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTe5gDHlzCjqGGmwkb1lucqpCJdLXJWVvU7FjqRGc19lPoBrd6lEPY1eEzW4Y"
-    },
-    {
-     "title": "고은아 월세 훔쳐간 여배우, 4년만 추측 난무 \"러블리한 분\"..\"도둑X\" [Oh!쎈 이슈]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MZQWCMRSGY2DSYLCGM3DAYRXHA/",
-     "source": "Chosunbiz",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2__335r1_J06KeuMoDB6Uv4nEyl1m6rJoZvzGkAmJoT6qkHvWqp4JvdHBna4"
-    },
-    {
-     "title": "“러블리하게 활동 중”…고은아, 4년 전 ‘월세 도난’ 폭로 재조명",
-     "url": "https://www.mk.co.kr/news/hot-issues/12241441",
-     "source": "매일경제",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbxGtX8MEpvHMsHrmg5KLauEnUgaVTx5iN-O2MpV-gsIrpjpeZ2JkGObaRpIY"
-    }
-   ]
-  },
-  {
-   "keyword": "스페이스x",
-   "traffic": "100+",
-   "pubDate": "Wed, 23 Dec 2026 17:30:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7nZYsHULaq4nxmJZMFVerSLUQqSKCgx1U5VkOyJm_tiYoc5TDvghVKC41jJE",
-   "news": [
-    {
-     "title": "엔비디아 최대 고객 된 ‘이 회사’…내년 AI 칩만 334조원어치 쓸어 담는다",
-     "url": "https://www.mk.co.kr/news/world/12241958",
-     "source": "매일경제",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7nZYsHULaq4nxmJZMFVerSLUQqSKCgx1U5VkOyJm_tiYoc5TDvghVKC41jJE"
-    },
-    {
-     "title": "\"스페이스X, 내년 엔비디아칩 334조원 구매\"",
-     "url": "https://www.yna.co.kr/view/AKR20261224008200009",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRLoTFbxP5yh8wt42aCzsufdpNUPyEL24PlYyWx-a7f3Zy3Z7lLZ-Sbu6SFAE"
-    },
-    {
-     "title": "[특징주] 스페이스X 관련주 강세⋯아주IB 18%·미래에셋벤처 6%↑",
-     "url": "https://www.etoday.co.kr/news/view/2665019",
-     "source": "이투데이",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp7YGIu-XpuHzl5gU_4pJUgvM6l5fnwbAdq5Lc-2NFo8wNZEjUZ8lxmiVw6xo"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성카드",
-   "traffic": "100+",
-   "pubDate": "Wed, 23 Dec 2026 17:30:00 -0800",
-   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0kkSLOXjtTg00m73d7EdYmCPtZ8z4L3FPvmJV8n5gjkXBebL9Ocp5RlFyjrU",
-   "news": [
-    {
-     "title": "[삼성카드 밸류업]① 실적 1위와 주가 괴리…‘PBR 0.5배’ 늪",
-     "url": "https://v.daum.net/v/xi72zuztue",
-     "source": "Daum",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0kkSLOXjtTg00m73d7EdYmCPtZ8z4L3FPvmJV8n5gjkXBebL9Ocp5RlFyjrU"
-    },
-    {
-     "title": "삼성카드 주가 하락 중",
-     "url": "https://m.anewsa.com/article_sub3.php?number=3230464",
-     "source": "아시아뉴스통신",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLSUYdYkYZI6jAkv5G5QH_fcrHnmGRkb7VQOo5th9RwXkOxZ4UzTWiRkZvgJY"
-    },
-    {
-     "title": "삼성카드 주가 하락 중",
-     "url": "https://m.anewsa.com/article_sub3.php?number=3231682&type=&mobile=",
-     "source": "아시아뉴스통신",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLSUYdYkYZI6jAkv5G5QH_fcrHnmGRkb7VQOo5th9RwXkOxZ4UzTWiRkZvgJY"
-    }
-   ]
+   "news": [],
+   "carried": true
   }
  ]
 }
