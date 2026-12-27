@@ -1,223 +1,243 @@
 {
- "updated": "2026-12-27 10:22",
+ "updated": "2026-12-27 17:39",
  "items": [
+  {
+   "keyword": "눈",
+   "traffic": "200000+",
+   "pubDate": "Sat, 26 Dec 2026 22:40:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0yXzSo_X0VoQ404ZaC8PqwQzabuGFMCwrGTQuf4XBMStJ8niHHUvUhiddOLo",
+   "news": [
+    {
+     "title": "서울 최대 7㎝ 눈 예보…서울시, 제설 비상근무",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8748982",
+     "source": "KBS 뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0yXzSo_X0VoQ404ZaC8PqwQzabuGFMCwrGTQuf4XBMStJ8niHHUvUhiddOLo"
+    },
+    {
+     "title": "내일 아침 수도권 최대 7cm 눈 쌓인다…빙판길·살얼음 주의",
+     "url": "https://www.donga.com/news/Society/article/all/20261227/135271023/1",
+     "source": "동아일보",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWzARzKqlsLfJUaPQuXj-1kRiuKY3u6E3PtqAI2E4KrFquJ0ra2ldrw9xnpL0"
+    },
+    {
+     "title": "월요일 출근길 수도권 최대 7㎝ 눈…새벽부터 쏟아진다",
+     "url": "https://www.chosun.com/national/transport-environment/2026/12/27/4XLGWVF5YNHDZLU4ZRW6URPI54/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFR16o0torYf-o6a2BW_NMKBsjNE1woRcEabkvdBwuBgOVYUGXt813tHNyuUE"
+    }
+   ]
+  },
+  {
+   "keyword": "최용수",
+   "traffic": "2000+",
+   "pubDate": "Sat, 26 Dec 2026 21:30:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U",
+   "news": [
+    {
+     "title": "최용수, 지식욕 대폭발 \"축구만 해봤지 이런 공부는 처음\" (어른왕자)",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/27/G44DSNJZMRRGINZUMI2TMNBUGQ/",
+     "source": "Chosunbiz",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
+    },
+    {
+     "title": "\"배워본적 없었다\"…최용수, 축구 외길 인생에 뒤늦게 불붙은 학구열",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6399481",
+     "source": "뉴스1",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUop-YfG3CwH7k0EKrKJB6M2f8EfLtwHWq_WoU1Kcs6wfFYKAsJ_tK1sH6NNs"
+    },
+    {
+     "title": "‘어른왕자’ 최용수, 덕수궁 역사에 눈뜨다",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16310936",
+     "source": "톱스타뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-qWLgslr4uBT08rqZG0ckcfSo27DPlrmxLyfWlaCBxt-Z-U_ffGhTcsbmXZw"
+    }
+   ]
+  },
+  {
+   "keyword": "창원 lg 대 고양 소노",
+   "traffic": "1000+",
+   "pubDate": "Sat, 26 Dec 2026 23:20:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0AG7bxAgB5T24PdMsYq5lCmcf9aZiLpsggnhb-YejwrRVhRbJa8B2YafwqkM",
+   "news": [
+    {
+     "title": "[AI프리뷰] 27일 KBL 창원 LG-소노전, '부상 이탈' 마레이 공백 메워야 하는 LG",
+     "url": "https://www.newspim.com/news/view/20261226000085",
+     "source": "뉴스핌",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0AG7bxAgB5T24PdMsYq5lCmcf9aZiLpsggnhb-YejwrRVhRbJa8B2YafwqkM"
+    },
+    {
+     "title": "창원 입성한 LG 올루조비, 첫 경기 어땠나[스한 이슈人]",
+     "url": "https://www.hankooki.com/news/articleView.html?idxno=351581",
+     "source": "한국아이닷컴",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ_Blzbal8Nmi4YCiRk6e6SaeVn4CTQ2Xb2YdzrCixSQGf5u0wME6ZVqlicJw"
+    },
+    {
+     "title": "갈길 바쁜 프로농구, 외인 교체로 반등 노린다",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261223.22015007299",
+     "source": "국제신문",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUsUjZVCKx8ST2g2GIWp3AulitbJzzD08TMPsmdzKqXmcYTkr18XZejrUINPc"
+    }
+   ]
+  },
+  {
+   "keyword": "윤태화",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 23:30:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvRdaZuw_AmnyKYiYtkZsRFOOVKNXbysD_EHvlm1Z64OXuVhA-uId_-TDDl4c",
+   "news": [
+    {
+     "title": "윤태화, KBS 전국노래자랑 결선서 김용임과 듀엣…댄스 도전까지 빛났다",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098974",
+     "source": "전남일보|진일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvRdaZuw_AmnyKYiYtkZsRFOOVKNXbysD_EHvlm1Z64OXuVhA-uId_-TDDl4c"
+    },
+    {
+     "title": "이찬원, '전국노래자랑' 연말결선서 축하 무대…박서진·강문경과 트리오",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793740",
+     "source": "국제뉴스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8t1H-TAaxU6Zu9CaBG4OJCavbMOEBVPD9vkQMZ1Lgnz9tL7wyFnW49HuHhZY"
+    },
+    {
+     "title": "‘전국노래자랑’ 연말결선 방송 시작…영탁·이찬원 등 9팀 출연",
+     "url": "https://www.jejutwn.com/news/article.html?no=465981",
+     "source": "제주교통복지신문",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdveKwC1xXkeeC4a1SiEtNacDgpVg4YvgZRdeoixC7eq-eIZI6VitNfcXfMdM"
+    }
+   ]
+  },
+  {
+   "keyword": "일기예보",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 23:20:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShbMPVOwM0_XGjSVVuYe3-TX_AzKbWabYlek2Nm5_SumRwWOnbWFbRXxcgFow",
+   "news": [
+    {
+     "title": "12월 27일 날씨 예보: 기온이 섭씨 3도 아래로 떨어지는 지역은 어디일까요?",
+     "url": "https://www.vietnam.vn/ko/du-bao-thoi-tiet-ngay-27-12-noi-nao-ret-duoi-3-do-c",
+     "source": "Vietnam.vn",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShbMPVOwM0_XGjSVVuYe3-TX_AzKbWabYlek2Nm5_SumRwWOnbWFbRXxcgFow"
+    },
+    {
+     "title": "12월 27일 일기예보: 베트남 북부는 맑은 날씨를 보이겠지만, 기온이 매우 낮겠고, 산간 지역은 특히 심한 추위가 예상됩니다.",
+     "url": "https://www.vietnam.vn/ko/thoi-tiet-ngay-27-12-bac-bo-ngay-nang-troi-ret-dam-vung-nui-ret-hai",
+     "source": "Vietnam.vn",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTmduavUyJnGMNjb00x1S_6tyIn5ziYx9kbi4Irii02ScfQ31zSZMyrTlF9WI"
+    },
+    {
+     "title": "12월 27일 날씨 예보: 하노이와 여러 지방 및 도시 지역은 맑은 낮과 매우 추운 밤을 맞이할 것입니다.",
+     "url": "https://www.vietnam.vn/ko/thoi-tiet-ngay-27-12-ha-noi-va-nhieu-tinh-thanh-ngay-nang-dem-ret-dam",
+     "source": "Vietnam.vn",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9ERZByfNQS3ciYlXHqYrRXJSyYGVmVBXEOxsYQefpkqMwDhG-4iIDpn7Hshg"
+    }
+   ]
+  },
+  {
+   "keyword": "기상청",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 23:20:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRWmcvks9pch4rkKyDcnNt94B_Z0yNUmLy7AHcbVJZXLrMF1LXRLFY1tm2ytY",
+   "news": [
+    {
+     "title": "[지진 속보] 울산 동구 동쪽 83km 해역서 2.1 규모 지진 발생",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793753",
+     "source": "국제뉴스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRWmcvks9pch4rkKyDcnNt94B_Z0yNUmLy7AHcbVJZXLrMF1LXRLFY1tm2ytY"
+    },
+    {
+     "title": "울산 동구 동쪽 83㎞ 해역서 규모 2.1 지진",
+     "url": "https://www.newsis.com/view/NISX20261227_0003924899",
+     "source": "뉴시스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS99niDw5CNfPyhWAckSZYZtTWxcTAEKiDfca6WZjz52GmOKQzhczgNPAYzdxw"
+    },
+    {
+     "title": "울산 앞바다 해역 규모 2.1 지진 발생",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311043",
+     "source": "톱스타뉴스",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1miqSaN4FmWCcdM6EsCy9aUBjAmBS-0KS85AJ1XagGuFSeDky7u5bqbOyjFo"
+    }
+   ]
+  },
+  {
+   "keyword": "박명수",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 23:00:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRM-70iGmRVU6yVOEagMWys2y0uJkLiXTFs5q4DLePpC9TsEqLHEQXubw2OoUU",
+   "news": [
+    {
+     "title": "“샘난다” 김용빈, 박명수♥최유리 듀엣에 질투 폭발 (‘사당귀’)",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12243694",
+     "source": "매일경제",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRM-70iGmRVU6yVOEagMWys2y0uJkLiXTFs5q4DLePpC9TsEqLHEQXubw2OoUU"
+    },
+    {
+     "title": "김용빈, 한 달간 행사 29곳 돌고 시상식서 트로피 5개…첫 전국투어까지",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000096283",
+     "source": "전남일보|진일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfmnDc5r8jGwRh6SDHasRD5LrwXQiSTu_80L1sNf8S_F8RMOc9tUTtJFkHK5s"
+    },
+    {
+     "title": "김용빈, 이 정도로 관리하니까 '트로트 프린스'…후배들 위한 에스테틱(?)까지",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/21/G5TGEOJQGNSWEZDDGQ3GCYRWGE/",
+     "source": "Chosunbiz",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFrGrWgzxh-dI3f-QKkrgCpeTv1r4AWKCPdoQ5u0zoG6-SagW2fayzoqBCp5o"
+    }
+   ]
+  },
+  {
+   "keyword": "사발렌카",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 21:40:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf9towvJrT6G5iogQuKqCvRkq6F49AmrxcbAkqOLKglgOSHLO7AN7vI1N3WwY",
+   "news": [
+    {
+     "title": "'19세' 안드레예바, 전 세계 1위 사발렌카 꺾고 '더 식스' 우승",
+     "url": "https://www.yna.co.kr/view/AKR20261227042400007",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf9towvJrT6G5iogQuKqCvRkq6F49AmrxcbAkqOLKglgOSHLO7AN7vI1N3WwY"
+    },
+    {
+     "title": "[사진]주먹 불끈 쥔 '벨라루스의 호랑이' 아리나 사발렌카",
+     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/MZRTSNJUGNQTSOLGMNSGGMBVGM/",
+     "source": "Chosunbiz",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTei4zOd06qKZG3j1HZQE3C5C89kT5fKJLwraXgJZidpj1at1lbcGCKme6qQi0"
+    },
+    {
+     "title": "‘더 식스’ 안드레예바, 사발렌카 2-0 제압…우승 상금 50만 달러",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855524",
+     "source": "제민일보",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrwqUXEbFC0_mmYgTXr30YVlct-3XpZIt3pdrpLC9eeXmPBX0HfoegiOz2GgE"
+    }
+   ]
+  },
+  {
+   "keyword": "엠마왓슨",
+   "traffic": "100+",
+   "pubDate": "Sat, 26 Dec 2026 23:30:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiDhSiNIwkz23KOVldxBBcyDC7pCiB9tV-JrwXfnWBrc2DCjp-0qZYzyd59rQ",
+   "news": [
+    {
+     "title": "\"연기 안 하고 뭐 했나보니…\" 엠마 왓슨 석사 학위 취득",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-27/202612270100154250011610",
+     "source": "스포츠조선",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiDhSiNIwkz23KOVldxBBcyDC7pCiB9tV-JrwXfnWBrc2DCjp-0qZYzyd59rQ"
+    },
+    {
+     "title": "엠마 왓슨 옥스퍼드 석사 취득",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311034",
+     "source": "톱스타뉴스",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_Gz7oXJWKkv6f8LS2_W6lSn0MXmRQIfHmPO5FSTxH6izFG0-lYUtUDjRK3LQ"
+    },
+    {
+     "title": "'해리 포터' 배우가 세계 명문 대학에서 석사 학위를 받았습니다.",
+     "url": "https://www.vietnam.vn/ko/dien-vien-harry-potter-tot-nghiep-thac-si-tai-dai-hoc-hang-dau-the-gioi",
+     "source": "Vietnam.vn",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkX6YCnbXODg-dANuwuq_m5YgTDoh21YWqRpPblKBLbHDIDrF0gpXAQTVOwBk"
+    }
+   ]
+  },
   {
    "keyword": "부동산",
    "traffic": "5000+",
-   "pubDate": "Sat, 26 Dec 2026 15:30:00 -0800",
-   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREzbx3jgEQ_djaQ2Idxfxkw_8v8dcQBxPfti2GzSZaz6SMX644wIdl453TzqI",
-   "news": [
-    {
-     "title": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
-     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/27/CQ6ZV565NBEWTHEEXHE3JOQAVM/",
-     "source": "Chosunbiz",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREzbx3jgEQ_djaQ2Idxfxkw_8v8dcQBxPfti2GzSZaz6SMX644wIdl453TzqI"
-    },
-    {
-     "title": "부동산 자산 34억원은 있어야 `상위 1%`…1년새 4억원 상승",
-     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261227.99099008646&kid=0240",
-     "source": "국제신문",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuei6M5pu4JASO5nGtRq_YywhJasOUQMCrlewBfnaMHT67_j4Tw7-drLS_Qq4"
-    },
-    {
-     "title": "난 월세 사는데 친구는 “부모님이 집 해주셨어”…청년층 ‘자산 불평등’ 이 정도라니",
-     "url": "https://www.sedaily.com/article/20131132",
-     "source": "서울경제",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7rN5yRWRh81oYQDqS71oiwu0NXjmn9z-C7TVBX29TXV0juND9Ib9tTgYIo6M"
-    }
-   ]
-  },
-  {
-   "keyword": "kia 타이거즈",
-   "traffic": "2000+",
-   "pubDate": "Sat, 26 Dec 2026 15:30:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-eF6efJxaJ020FMvpiMQsIZ7YhM8gdUsc9eQ-hMoWNESZOKb-u-Bq0yrJ70Q",
-   "news": [
-    {
-     "title": "'전 KIA 거포' 위즈덤, 일본프로야구 한신 입단",
-     "url": "https://www.yna.co.kr/view/AKR20261227011900007",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-eF6efJxaJ020FMvpiMQsIZ7YhM8gdUsc9eQ-hMoWNESZOKb-u-Bq0yrJ70Q"
-    },
-    {
-     "title": "'또 타이거스행' KBO 35홈런 위즈덤 日 도전, 美도 조명...\"韓에서도 높은 삼진율, 마이너 계약만 제의 받았을 것\"",
-     "url": "https://www.chosun.com/sports/world-baseball/2026/12/27/GQ4DAYRWHFRDAMBSGIZTKNDFME/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkGAMGWk5v5QfxL8MvQb5UQVADvjUe6dKVSx3AwbpxY4e5Yd7MHyx-kl9X2qs"
-    },
-    {
-     "title": "’KIA 출신 거포’ 위즈덤, 한신 입단…일본서도 ’타이거스’ 유니폼",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227093544qgs",
-     "source": "연합뉴스TV",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-eF6efJxaJ020FMvpiMQsIZ7YhM8gdUsc9eQ-hMoWNESZOKb-u-Bq0yrJ70Q"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명",
-   "traffic": "2000+",
-   "pubDate": "Sat, 26 Dec 2026 15:20:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRic1X1jdd-3eNoh_g5Rvl7N58ZJRvK8enE0b9whfPmhnmHzW8XcEnWXpQA8Ew",
-   "news": [
-    {
-     "title": "검찰총장 겸 초대 공소청 수장, 내일 후보추천위",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261227092815o62",
-     "source": "연합뉴스TV",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRic1X1jdd-3eNoh_g5Rvl7N58ZJRvK8enE0b9whfPmhnmHzW8XcEnWXpQA8Ew"
-    },
-    {
-     "title": "이재명정부 첫 검찰총장 겸 초대 공소청 수장, 내일 후보추천위",
-     "url": "https://www.yna.co.kr/view/AKR20261225038600004",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAmuAmqgvgLu6JCwEdFMSgsQQACZvtSjENigY-lSlX1MFAK_oQCR13lDUVdhY"
-    },
-    {
-     "title": "공소청 첫 검찰총장 후보 28일 심사…'17개월 공백' 끝나나",
-     "url": "https://news.tf.co.kr/read/life/2405674.htm",
-     "source": "더팩트",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReuNasKY5mHBo7Oz8TkJxSBUkl9MKHH4Zsm7eyYt2lszMKrOxrzc8KPYUup38"
-    }
-   ]
-  },
-  {
-   "keyword": "증여",
-   "traffic": "1000+",
-   "pubDate": "Sat, 26 Dec 2026 14:20:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHN_pgA3pqLP9h64ZF8x9eDxOhyn85HSQ6K3TOMKyEVx7n6FBKnGlizZKaakQ",
-   "news": [
-    {
-     "title": "금융소득·연금 수령 나눠서…세금 줄이는 은행 PB 전략은?[연말 절세 막차③]",
-     "url": "https://www.newsis.com/view/NISX20261224_0003923188",
-     "source": "뉴시스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHN_pgA3pqLP9h64ZF8x9eDxOhyn85HSQ6K3TOMKyEVx7n6FBKnGlizZKaakQ"
-    },
-    {
-     "title": "주가보다 높은 매수청구가격…세금 떼고도 유리할까[세무 재테크 Q&A]",
-     "url": "https://www.fnnews.com/news/202612241706418925",
-     "source": "파이낸셜뉴스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4qMg2TibXXvhez2c99MfpLI3Cu1KLtlQq8Ps1c9YZGyEq4YoCSFra2L2gAsE"
-    },
-    {
-     "title": "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼의 절세GPT]",
-     "url": "https://www.hankyung.com/article/2026122260726",
-     "source": "한국경제",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgD2XHbicxhV75OSxZrXpviml2wzswSD9pV69fni2Bcl0Dydr6p91ksM-m5VY"
-    }
-   ]
-  },
-  {
-   "keyword": "xrp 레저",
-   "traffic": "1000+",
-   "pubDate": "Sat, 26 Dec 2026 14:20:00 -0800",
-   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS886k8gS4hhlgIO_V1f6O4-xAbM7VIZ0E-cmtYH0SyyXpd-TVUNPiylYadAPo",
-   "news": [
-    {
-     "title": "리플, XRP 레저 양자내성 전환 앞당긴다…2027년 3월 표결 목표",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855413",
-     "source": "제민일보",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS886k8gS4hhlgIO_V1f6O4-xAbM7VIZ0E-cmtYH0SyyXpd-TVUNPiylYadAPo"
-    },
-    {
-     "title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
-     "url": "https://www.coinreaders.com/280983",
-     "source": "코인리더스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTetM4eG15xKpCpldXEdjNoxUWNZIYQ-Pfhzo5vCW6Cb4DU9kaalF3U15kxw9A"
-    },
-    {
-     "title": "리플·XRPL 재단, 내년 양자 내성 체계로 전환 추진",
-     "url": "https://bloomingbit.io/feed/news/127224",
-     "source": "블루밍비트",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrREPZCHkAzNcYldRGSn9zZJkqpfJRlGMpPrN5MX8KFkFovGbW1QZijNZqxu0"
-    }
-   ]
-  },
-  {
-   "keyword": "한화오션",
-   "traffic": "500+",
-   "pubDate": "Sat, 26 Dec 2026 16:00:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRne30t3rhd_tnIJ6rhnXWplggQLkKws1vxqQhEK870sV5I83qOAU6FvEGaZ28",
-   "news": [
-    {
-     "title": "경남 거제 한화오션서 40대 근로자 추락해 숨져",
-     "url": "https://www.yna.co.kr/view/MYH20261226004100038",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRne30t3rhd_tnIJ6rhnXWplggQLkKws1vxqQhEK870sV5I83qOAU6FvEGaZ28"
-    },
-    {
-     "title": "중장비 사고 예방 TF까지 꾸린 한화오션…성탄절에 또 사망사고",
-     "url": "https://www.greened.kr/news/articleView.html?idxno=358687",
-     "source": "녹색경제신문",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2iJSuDgG1SfBkuNiPYM208Eyy6890ogieXETiRalsErMQSB7zSwqYVGICTAY"
-    },
-    {
-     "title": "성탄절에도 일하던 조선소 작업자 추락사…트레일러·고소차 충돌",
-     "url": "https://www.donga.com/news/Society/article/all/20261226/135268868/1",
-     "source": "동아일보",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8VpjWWvVrmkO070tg_H15IYRqHB7-qr8X_CBF0ZHDYwL7AMf_L8XzBua44CI"
-    }
-   ]
-  },
-  {
-   "keyword": "조상우",
-   "traffic": "200+",
-   "pubDate": "Sat, 26 Dec 2026 15:50:00 -0800",
-   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQysfzSb2wZr9z8td0s8-gFOS4vCTy4hDEDnQwidUwh57KH0LIXMbVIBAj-QCU",
-   "news": [
-    {
-     "title": "150억 나성범 마지막 해에 100억 홍창기가 왔다… 올봄 터지면 KIA '조기 다년계약' 버튼 누를수도",
-     "url": "https://www.fnnews.com/news/202612252237229940",
-     "source": "파이낸셜뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQysfzSb2wZr9z8td0s8-gFOS4vCTy4hDEDnQwidUwh57KH0LIXMbVIBAj-QCU"
-    },
-    {
-     "title": "KIA 이래서 15억 투자했나...'리그 1위' 이 선수 가치 더 올라갈까",
-     "url": "https://www.xportsnews.com/article/2232393",
-     "source": "엑스포츠뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6q3oyAYYneZyJIVjvKYtU-ffWnfBc6iTQ3fSpbljzHeqcBKsfrH3ce092KCw"
-    },
-    {
-     "title": "[인터뷰] 3할 31홈런, 건강 되찾은 나성범 “자존감 무너졌었다”",
-     "url": "https://www.ilyo.co.kr/?ac=article_view&entry_id=514245",
-     "source": "일요신문",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxBMfVl3WkoVw2l6paNs7IzD_gMqnSH4HRyEL4E98jtTFQSFG07PL0kC-zKfw"
-    }
-   ]
-  },
-  {
-   "keyword": "lg이노텍",
-   "traffic": "200+",
-   "pubDate": "Sat, 26 Dec 2026 15:40:00 -0800",
-   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAOObc3XdMG2pG2GdeZXtXMsTCaqgdMzPVvUnzmN2Eu-0eRrvpRbEhHHQP1mE",
-   "news": [
-    {
-     "title": "삼성전기 MLCC 부산 8000억 투입, AI 서버 공급난에 2028년 양산",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855277",
-     "source": "제민일보",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAOObc3XdMG2pG2GdeZXtXMsTCaqgdMzPVvUnzmN2Eu-0eRrvpRbEhHHQP1mE"
-    },
-    {
-     "title": "질주하는 삼성전기, 반등하는 LG이노텍…AI 수요에 전망 `맑음`",
-     "url": "https://m.ddaily.co.kr/page/view/2026122417124306917",
-     "source": "디지털데일리",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZXJ1aBjL6cndASwq-Z1e_KC9MiZA98YQiTLziSbilFpX6054FVOia5pKo9GU"
-    },
-    {
-     "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
-     "url": "https://www.hankyung.com/article/202612251927i",
-     "source": "한국경제",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz_REBX9l1yan---GADwhcXNKk4bR0gxuVzvgYTwvQArpU_UM0O_gEKhvpXDM"
-    }
-   ]
-  },
-  {
-   "keyword": "헐 시티 대 리버풀",
-   "traffic": "5000+",
-   "news": [],
-   "carried": true
-  },
-  {
-   "keyword": "기사",
-   "traffic": "1000+",
    "news": [],
    "carried": true
   }
