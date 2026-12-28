@@ -1,265 +1,239 @@
 {
- "updated": "2026-12-28 09:54",
+ "updated": "2026-12-28 16:57",
  "items": [
+  {
+   "keyword": "전쟁",
+   "traffic": "1000+",
+   "pubDate": "Sun, 27 Dec 2026 22:20:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqsjvgajheyJBriBK1mQQgJ3hdup0WPIDJbdUsIbQDmF36TFXX3hjMRUCQPW0",
+   "news": [
+    {
+     "title": "[속보]트럼프 “쿠바 공습, 완전히 성공적”",
+     "url": "https://www.khan.co.kr/article/202612281615001",
+     "source": "경향신문",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqsjvgajheyJBriBK1mQQgJ3hdup0WPIDJbdUsIbQDmF36TFXX3hjMRUCQPW0"
+    },
+    {
+     "title": "[속보] 트럼프 \"미군, 쿠바 정밀 타격 개시… 완전히 성공적\"",
+     "url": "https://www.chosun.com/international/us/2026/12/28/RVY5AQBQ3ZH3DOMWAAJQ22C6LE/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwH_dJoqSeuRjj5eoUUXve_o-GJ67L4pG1yUBbx3ijhpPc8MzQdXQceQeOMEs"
+    },
+    {
+     "title": "트럼프 \"쿠바 군사시설 정밀 타격…공격용 드론·미사일 파괴\"",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451524",
+     "source": "연합인포맥스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm52aUtb3oeQF-yjyzBKvMXWVut8K-nW2p8uZuep_ns3NYlqJHpU-EHVFXKew"
+    }
+   ]
+  },
+  {
+   "keyword": "권영선",
+   "traffic": "1000+",
+   "pubDate": "Sun, 27 Dec 2026 22:10:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQs-SK7_DdeMJ1VL2rIxkDR7WrekDI1wnpOjU87dgN039nqfeashoUEUWgKBbc",
+   "news": [
+    {
+     "title": "'제주서 활동' 일렉트릭무드 재즈 피아니스트 권영선 별세",
+     "url": "https://www.yna.co.kr/view/AKR20261228108600005",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQs-SK7_DdeMJ1VL2rIxkDR7WrekDI1wnpOjU87dgN039nqfeashoUEUWgKBbc"
+    },
+    {
+     "title": "재즈 피아니스트 권영선, 성탄 무대 뒤 별세···향년 37세",
+     "url": "https://sports.khan.co.kr/article/202612281153023",
+     "source": "스포츠경향",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBMxhVif5eNGOd_UNCBP2RkekDJa8aH7IyJjNgOmrxZq6q_i-nK158dvyF3xM"
+    },
+    {
+     "title": "재즈 피아니스트 권영선, 성탄절 공연 이틀 후 37세로 사망",
+     "url": "https://www.mk.co.kr/news/hot-issues/12244189",
+     "source": "매일경제",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4YnPLxScDrDGKB2pXsfCnJ5EskwysuEL4iuBOhZfR5bGq_wPJuKFF1kgyrHA"
+    }
+   ]
+  },
+  {
+   "keyword": "아폴로 8 호",
+   "traffic": "1000+",
+   "pubDate": "Sun, 27 Dec 2026 22:10:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJB6WVlP11dM7sgjvXDGkmzccz-xHQ7TZFC416zUbihCr1GCRgjj9AlVPZ0jQ",
+   "news": [
+    {
+     "title": "아폴로 8호에 찍힌 中 핵실험…AI가 58년 만에 찾아냈다",
+     "url": "https://www.chosun.com/economy/science/2026/12/28/42KETXAVPJH6BNAAHKPPEMVUNU/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJB6WVlP11dM7sgjvXDGkmzccz-xHQ7TZFC416zUbihCr1GCRgjj9AlVPZ0jQ"
+    },
+    {
+     "title": "58년간 아무도 몰랐다…AI가 찾아낸 中 핵실험 흔적",
+     "url": "https://zdnet.co.kr/view/?no=20261228140417",
+     "source": "지디넷코리아",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ9SCv6SsH_ybtXIHu50O0tXZtN581eb8IlSOmWkpiRSX3vaNFfdZmnJJ1aGA"
+    },
+    {
+     "title": "클로드, 58년 전 아폴로 사진 분석...\"중국 핵폭발 포착한 듯\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218880",
+     "source": "AI타임스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK5lTOvG_ALSqYyPm7LnfydzfJBu6rx7FEArbFPA_Y0X-d5E_xETkw8p4B8sw"
+    }
+   ]
+  },
+  {
+   "keyword": "걸스데이",
+   "traffic": "500+",
+   "pubDate": "Sun, 27 Dec 2026 22:40:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYbh5ptWAeZt8aLwfdNBj4I915GA5nNEEgFVEemm3m1jKp1u5HQkgh2EVprcg",
+   "news": [
+    {
+     "title": "걸스데이·'미스트롯' 출신…여성 밴드 한강시스터즈 데뷔",
+     "url": "https://www.yna.co.kr/view/AKR20261228083700005",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYbh5ptWAeZt8aLwfdNBj4I915GA5nNEEgFVEemm3m1jKp1u5HQkgh2EVprcg"
+    },
+    {
+     "title": "걸스데이 출신 혜리·미스트롯 두리 뭉쳤다…한강시스터즈, 내달 21일 출격",
+     "url": "https://www.chosun.com/entertainments/music/2026/12/28/MQZWIZTDMMZWENJZGVQWKYLDGE/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrE3nLfH3c0wXGBmkFm96mVcj9-9NlY8AUsTd8m3K-LkZ9mhP1TTWV6cZWdZE"
+    },
+    {
+     "title": "걸그룹→트로트→밴드…‘한강시스터즈’로 다시 데뷔한다",
+     "url": "https://sports.donga.com/ent/article/all/20261228/135274559/1",
+     "source": "스포츠동아",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtClTh5RW6-T0if96sWdbTtoZdx8AZZmlA4X-Hs1SGg0DP__Pi0jfWlLHFIgo"
+    }
+   ]
+  },
+  {
+   "keyword": "유재환",
+   "traffic": "500+",
+   "pubDate": "Sun, 27 Dec 2026 22:40:00 -0800",
+   "img": "",
+   "news": [
+    {
+     "title": "'작곡비 사기·강제추행 벌금' 유재환, 또 박명수·유재석·윤도현 이름 팔았다…또 작곡 의뢰인 모집 논란 [Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MRTGGMJQHE3GKNJTGQZGENTEGE/",
+     "source": "조선일보",
+     "img": ""
+    },
+    {
+     "title": "“모두 환불하겠다”던 유재환, 또 ‘작곡비 0원’ 내걸고 의뢰인 모집",
+     "url": "https://www.creditnews.kr/news/articleView.html?idxno=34278",
+     "source": "한국신용신문",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoxUZ_Fs_4UYaqyZzM87TCHZJumVMJDflCh7Y09cO9MH7kTe-0e-9KRK_ENXI"
+    }
+   ]
+  },
+  {
+   "keyword": "이소정",
+   "traffic": "500+",
+   "pubDate": "Sun, 27 Dec 2026 22:20:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrF6P2oSdvcNxP1zo2DzEB1M3c6DF0jZTRsJwaJbQz4qb1AF1mGR29N-19jaY",
+   "news": [
+    {
+     "title": "‘지상파 최초 女메인뉴스 앵커’ 이소정, KBS ‘뉴스9’ 복귀",
+     "url": "https://www.munhwa.com/article/11641632",
+     "source": "문화일보",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrF6P2oSdvcNxP1zo2DzEB1M3c6DF0jZTRsJwaJbQz4qb1AF1mGR29N-19jaY"
+    },
+    {
+     "title": "KBS, 새해 뉴스 전면 개편…'뉴스9' 평일 이소정·김승휘 진행",
+     "url": "https://www.yna.co.kr/view/AKR20261228082100005",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbQbjK5epI9IadF7RPy4-xRAY0eMyPNmgiU4Hsl2LOddxv5YM1qjK9yrPWF6k"
+    },
+    {
+     "title": "박민 때 인사도 못하고 떠났던 이소정 앵커 복귀… KBS ‘설명 저널리즘’ 강화",
+     "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339397",
+     "source": "미디어오늘",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1LXlierQbdjXlksyvSUjudg0b0S9bKnbL0zs4XWEBmyl9kkSfN-9zFIIwYh4"
+    }
+   ]
+  },
+  {
+   "keyword": "타티아나 타라소바",
+   "traffic": "500+",
+   "pubDate": "Sun, 27 Dec 2026 22:10:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1J8PiOGJCbTmSvILym06H6_CYSCtINl5A-24wmjQFNADWYs-8W6XgdcKttOg",
+   "news": [
+    {
+     "title": "‘김연아 라이벌’ 아사다 마오의 스승···‘러시아 피겨 명장’ 타라소바 별세",
+     "url": "https://www.khan.co.kr/article/202612281400001",
+     "source": "경향신문",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1J8PiOGJCbTmSvILym06H6_CYSCtINl5A-24wmjQFNADWYs-8W6XgdcKttOg"
+    },
+    {
+     "title": "올림픽 金 7개 배출한 '러시아 피겨 대모' 타라소바 별세",
+     "url": "https://www.yna.co.kr/view/AKR20261228047500007",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjNEVb6gyesWzgb3gYt0AxEEG14FNuJWJKguZDQW0CKIJ4zYd3MYGCNYwt7og"
+    },
+    {
+     "title": "'김연아 라이벌 스승' 타라소바, 조카 품에서 별세…\"혼수상태 아니었다\"",
+     "url": "https://biz.chosun.com/sports/sports_general/2026/12/28/MVSWINBYGUYDAMBSGIZWKYJUHA/",
+     "source": "Chosunbiz",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2URAni7Ry2XO8SQ289PP8R4frlzseiNi0Y2Qm4W8IVy2qC3bOMUNo5UXf1tE"
+    }
+   ]
+  },
+  {
+   "keyword": "경기도교육감",
+   "traffic": "100+",
+   "pubDate": "Sun, 27 Dec 2026 22:20:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUQJbMnxv9DER87cuaesBfrFjAyTfyYVOLGVXFgumCCmYvx8DTwtiBehGRvNE",
+   "news": [
+    {
+     "title": "교사는 가르치고, 학생은 성장, 행정은 변화… 경기교육 새판 짜기",
+     "url": "https://gg.newdaily.co.kr/site/data/html/2026/12/27/2026122750082.html",
+     "source": "뉴데일리 경기",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUQJbMnxv9DER87cuaesBfrFjAyTfyYVOLGVXFgumCCmYvx8DTwtiBehGRvNE"
+    },
+    {
+     "title": "[경기도교육청] 2027년 경기도교육감 신년사",
+     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=813276",
+     "source": "일간투데이",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvyV7tSO1Exv8O7r5aCDLvycm6VEwwWiYoHQMTefW4Y0obRLw705WVOB8k9No"
+    },
+    {
+     "title": "안민석 교육감, 2027년 경기교육 대항해 선언...대한민국 교육의 새판 연다",
+     "url": "https://www.ajunews.com/view/20261228104010255",
+     "source": "아주경제",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOvsnv7SlfDaEGmKpcuNQMYQASof-3X63gtBfDRX1BQ9oVVmKkVGRohomukgk"
+    }
+   ]
+  },
+  {
+   "keyword": "안랩 주가",
+   "traffic": "100+",
+   "pubDate": "Sun, 27 Dec 2026 22:20:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4EbWkDAcSc6GbRKRXrRrRpwTovZaRmldRPN4W-iB7fAsfoXZR0KJ1HTtdvew",
+   "news": [
+    {
+     "title": "안랩 490% 뛸 때 못 샀다면…전문가 “다음 텐배거 이 종목”",
+     "url": "https://www.joongang.co.kr/article/25491078",
+     "source": "중앙일보",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4EbWkDAcSc6GbRKRXrRrRpwTovZaRmldRPN4W-iB7fAsfoXZR0KJ1HTtdvew"
+    },
+    {
+     "title": "특징주, 휴네시온-정보보안 테마 상승세에 12.99% ↑",
+     "url": "https://stock.mk.co.kr/news/view/1224215",
+     "source": "매일경제 마켓",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmcUCPEbZ__Cy1zPFUo64mkM0L1Uc-NMCZDEKJfM4MGyKwHtOucIunlyG808U"
+    },
+    {
+     "title": "\"정치 테마주가 보안 대장주로\"…안랩, 사상 첫 시총 100위 진입",
+     "url": "https://www.hankyung.com/article/202612286164i",
+     "source": "한국경제",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvFoI9R2P5ZFNgb_wmCQyVT1FGPCJx9YhhU93uWsqHCHB5SspVqDwpeC1PJlM"
+    }
+   ]
+  },
   {
    "keyword": "장례",
    "traffic": "2000+",
-   "pubDate": "Sun, 27 Dec 2026 15:50:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIddSRwQLyGqTk_UUYl1i8thSR2idYGigHH2_q5HXfBk6tthhOIKdPnPwavzY",
-   "news": [
-    {
-     "title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
-     "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIddSRwQLyGqTk_UUYl1i8thSR2idYGigHH2_q5HXfBk6tthhOIKdPnPwavzY"
-    },
-    {
-     "title": "[장례식장의 경영학 1] 사망자 늘어도 장례식장 경영환경은 제각각",
-     "url": "http://www.sjnews.co.kr/news/articleView.html?idxno=76097",
-     "source": "상조장례뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS5ki08g6O1kqqrvifI4t2Y636pv6GsCZJyf2TpNiemv_S1FxhWj7PcsJbL_w"
-    },
-    {
-     "title": "2026년 올해 상조·장례업계에 울린 가장 큰 경고음",
-     "url": "https://www.sjtv.co.kr/m/view.php?idx=1769",
-     "source": "장례인뉴스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWP9t_RPRGJ3zaDLhJCoKSLeiCdcqlxn5BYfkfJv5qP4MEXqQnYsgmNKD_878"
-    }
-   ]
-  },
-  {
-   "keyword": "투자",
-   "traffic": "2000+",
-   "pubDate": "Sun, 27 Dec 2026 15:30:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXL6anowwJ1w7OFo1GMZ9cg7oTFQ5b5WwXQQ9DfwqSpg8tawzAfkhL1oblAb4",
-   "news": [
-    {
-     "title": "벤처기업 작년 매출 251조원…고용 84만명으로 4대 그룹 웃돌아",
-     "url": "https://www.yna.co.kr/view/AKR20261224144700030",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXL6anowwJ1w7OFo1GMZ9cg7oTFQ5b5WwXQQ9DfwqSpg8tawzAfkhL1oblAb4"
-    },
-    {
-     "title": "2026년 벤처기업·소셜벤처 실태조사 결과 발표('25년 기준), 혁신으로 도약하는 벤처생태계 조명",
-     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=464251",
-     "source": "서울Pn",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
-    },
-    {
-     "title": "국내 벤처기업 매출 251조 ‘재계 3위’ 수준",
-     "url": "https://www.donga.com/news/Economy/article/all/20261227/135272766/2",
-     "source": "동아일보",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLEpVSK-aqUia0zP0zrgDR-v_fqHynsLf0W7GFm0mQR4Z2gxdlCf_3JZ5NrJw"
-    }
-   ]
-  },
-  {
-   "keyword": "권상우",
-   "traffic": "1000+",
-   "pubDate": "Sun, 27 Dec 2026 15:00:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCOtzM6pDTTqXOc5q5fkGZofxIvN_WxBZpweViCyeMdiOf_1FnVOoQhLLmWS4",
-   "news": [
-    {
-     "title": "권상우, 430억 성수동 건물 유기견 위해 무료로 내줬다",
-     "url": "https://www.donga.com/news/Culture/article/all/20261228/135273553/1",
-     "source": "동아일보",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCOtzM6pDTTqXOc5q5fkGZofxIvN_WxBZpweViCyeMdiOf_1FnVOoQhLLmWS4"
-    },
-    {
-     "title": "권상우, 아내 손태영 부탁에…430억 성수동 건물 공짜로 빌려줬다",
-     "url": "https://www.mk.co.kr/news/society/12243881",
-     "source": "매일경제",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQd-YP08EDVzthzHhyuW-dkdqVpHx8R6Ss8RgznypveiUJN27v7yENL4YAxu2s"
-    },
-    {
-     "title": "권상우, 430억 성수동 건물 직접 공개..\"80억 세차장→팝업 빌딩 탈바꿈\" [핫피플]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/GU2DEYLEGJQWIMBWGJTGIZJSGA/",
-     "source": "Chosunbiz",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUZVFYd__ttzZveC0V6cp84VesTfvFISF7VdJa0ESF9SUvFtuXie8beH7GWxs"
-    }
-   ]
-  },
-  {
-   "keyword": "유학생",
-   "traffic": "500+",
-   "pubDate": "Sun, 27 Dec 2026 15:10:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIQzjO16gl2R86Ak9UZFhJCFsZZFLeQjDq2lP-8i171et0Z2qROOitSbS-LVg",
-   "news": [
-    {
-     "title": "베트남 유학생 7명 가르쳤는데…속 타는 지방대의 현실",
-     "url": "https://www.hankyung.com/article/2026122741691",
-     "source": "한국경제",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIQzjO16gl2R86Ak9UZFhJCFsZZFLeQjDq2lP-8i171et0Z2qROOitSbS-LVg"
-    },
-    {
-     "title": "이틀 걸릴 일을 반나절에…베트남 유학생 인턴의 힘",
-     "url": "https://www.gbnews.kr/news/articleView.html?idxno=89119",
-     "source": "글로벌 비즈 뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSF1ngbL6aaFED8c8I6C6MFS9jK40KzDCQ7Nd6V8q3985906UeF7Lt5E0mtgA"
-    },
-    {
-     "title": "국적 다르지만 영락없는 ‘부산 사람’…지역에 뿌리내린 그들 [유학생 36만, 그들의 ‘코리안 드림’]",
-     "url": "https://biz.heraldcorp.com/article/10978441",
-     "source": "헤럴드경제",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZtw47L-6EiuI7NbSRXa9fTVbPoE6-N7TwGEziKL7T0Yo7t2uFcBAu_BihFgc"
-    }
-   ]
-  },
-  {
-   "keyword": "갑질",
-   "traffic": "200+",
-   "pubDate": "Sun, 27 Dec 2026 15:20:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5im3k1qN5FPE1gPhWEurTNjOuICMHt3F9HP5BieuBoMGm59WEewaIPe6EEC0",
-   "news": [
-    {
-     "title": "\"회사 허락 없이 집 나가지 마\"…괴롭힘 신고에 돌아온 공문",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910200",
-     "source": "SBS 뉴스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5im3k1qN5FPE1gPhWEurTNjOuICMHt3F9HP5BieuBoMGm59WEewaIPe6EEC0"
-    },
-    {
-     "title": "DL이앤씨 '아킬레스건' 된 플랜트사업…대표가 직접 챙긴다",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451338",
-     "source": "연합인포맥스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjQAJz-U6taUtK_alAx99aGekVrmI3vs_BnADfn3NudxXBwdFY0V85FIUDk4A"
-    },
-    {
-     "title": "'갑질' 이해욱 DL 회장, 이사회서 사과‥노조, 경찰 고소 예정",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10003140_36918.html",
-     "source": "MBC 뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNPD3D7DYtLCUKpPe6bisbyn5NpmlBIu-HsRZtUrhfOY_9A6j8fvVlKYv4EbU"
-    }
-   ]
-  },
-  {
-   "keyword": "대구날씨",
-   "traffic": "200+",
-   "pubDate": "Sun, 27 Dec 2026 15:10:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKAaCqL_Cymox5YBRzesmJX05SHlziByn-OweVxfX_clepl2-FYF96p6tfaSQ",
-   "news": [
-    {
-     "title": "대구·경북 출근길 눈…곳곳 '거북이 운행'에 시민들 불편",
-     "url": "https://www.yna.co.kr/view/AKR20261228026100053",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKAaCqL_Cymox5YBRzesmJX05SHlziByn-OweVxfX_clepl2-FYF96p6tfaSQ"
-    },
-    {
-     "title": "미끄러울라, 골목 눈 치우는 주민",
-     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261228_0021580802&provider_id=&cID=&type=Main&catg=&idx=2",
-     "source": "뉴시스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTq1fV2t6sEOIZfVjLvPgRgH6UF0gZoG1JqRF8erB6Y_VWI87tcPe0-dMMlYKg"
-    },
-    {
-     "title": "소복이 쌓인 눈",
-     "url": "https://www.news1.kr/photos/8283119",
-     "source": "뉴스1",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIRjGn_N_1ysqJcsR9kKKHTPMHbA85QSjHul8q96G9fciFa6RDqURBEB3oDYM"
-    }
-   ]
-  },
-  {
-   "keyword": "관광객",
-   "traffic": "100+",
-   "pubDate": "Sun, 27 Dec 2026 15:40:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtA4CPZltokSSfC-YTq-fNFdta7AF4_yEdsQi2uSMw_ZdfSmv3M1Y6Q2dDWrA",
-   "news": [
-    {
-     "title": "LF 헤지스 명동 매장, 올해 외국인 매출 80% 증가",
-     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318632",
-     "source": "스트레이트뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtA4CPZltokSSfC-YTq-fNFdta7AF4_yEdsQi2uSMw_ZdfSmv3M1Y6Q2dDWrA"
-    },
-    {
-     "title": "\"짐 맡기고 한글 이름 짓고\"…LF 헤지스, 외국인 관광객 여행 동선 잡는다",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02141846645683112&mediaCodeNo=257",
-     "source": "이데일리",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9pHlvbbGLEFKX05WaYdoehYN9IjwI-MIjCfOAG156l8r3OyFRBxnVbaXBxDs"
-    },
-    {
-     "title": "짐 맡기고 한글 이름 짓고…LF 헤지스의 외국인 공략법",
-     "url": "https://www.newsis.com/view/NISX20261228_0003925171",
-     "source": "뉴시스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGdouxea3PqatRwEdEIF2YcW937Bfo39up-bzaHUaw9E2GWWDGcDmxJ5kXEC4"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성증권",
-   "traffic": "100+",
-   "pubDate": "Sun, 27 Dec 2026 15:30:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTykvYdJa3de9_TEEaW6ZuSPT5aQI8ICfADFTOcKSD1Kb0FBgPv_JXuKww6Sm0",
-   "news": [
-    {
-     "title": "삼성증권, 홈페이지 28일부터 내년 1월 3일 운영 중단",
-     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308995",
-     "source": "파이낸셜포스트",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTykvYdJa3de9_TEEaW6ZuSPT5aQI8ICfADFTOcKSD1Kb0FBgPv_JXuKww6Sm0"
-    },
-    {
-     "title": "불장 끝난 삼성증권, 이젠 성장보다 배당주로 주목[종목e슈]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01095526645682456&mediaCodeNo=257",
-     "source": "이데일리",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzb2FzqgmG9i3_PiybyR8EX6m-pteIe9HjK6dR5LY_eMgrNhnd1PGH2npXmxc"
-    },
-    {
-     "title": "연말 치킨값 벌어볼까…배당 막차 노릴 투자처는",
-     "url": "https://www.dailian.co.kr/news/view/1731580/%EC%97%B0%EB%A7%90-%EC%B9%98%ED%82%A8%EA%B0%92-%EB%B2%8C%EC%96%B4%EB%B3%BC%EA%B9%8C%EB%B0%B0%EB%8B%B9-%EB%A7%89%EC%B0%A8-%EB%85%B8%EB%A6%B4-2026",
-     "source": "데일리안",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlDIB3OfELXEfCqk8_bGhBCPh4NLw7wx9CvfFFAwByM0eyDfTrx_GNyK4HsaQ"
-    }
-   ]
-  },
-  {
-   "keyword": "주민등록증",
-   "traffic": "100+",
-   "pubDate": "Sun, 27 Dec 2026 15:00:00 -0800",
-   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFo3bsmOhrWsTeUfbdfCW9S7_ZEnENdfNCjf_5aWb-loPjzf9HPyhm_Xr7rVg",
-   "news": [
-    {
-     "title": "유효기간 없는 '평생 신분증'…도용·위조 막을 근본 해법은 [주민등록증도 유효기간 생기나]",
-     "url": "https://www.fnnews.com/news/202612270200071488",
-     "source": "파이낸셜뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFo3bsmOhrWsTeUfbdfCW9S7_ZEnENdfNCjf_5aWb-loPjzf9HPyhm_Xr7rVg"
-    },
-    {
-     "title": "타인 신분증으로 진료·경찰 조사까지… 신원인증 개선 시급",
-     "url": "https://www.fnnews.com/news/202612271827365315",
-     "source": "파이낸셜뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFo3bsmOhrWsTeUfbdfCW9S7_ZEnENdfNCjf_5aWb-loPjzf9HPyhm_Xr7rVg"
-    },
-    {
-     "title": "[단독] 정부, 실물 주민등록증 유효기간 도입 검토…단계별 추진전략 마련 [주민등록증도 유효기간 생기나]",
-     "url": "https://www.fnnews.com/news/202612270119032864",
-     "source": "파이낸셜뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXG-s5yEo9pjXQCb5U9EW0fLTs5M9a-XbwgmB2uM9_foekygepe29iMT4nPXQ"
-    }
-   ]
-  },
-  {
-   "keyword": "도로시 갓 데스",
-   "traffic": "100+",
-   "pubDate": "Sun, 27 Dec 2026 15:00:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMBAm0_CUXM1LM0bGHn6Bfe-OtHp_f_DY2C9kgPC9W6udMoFHf7kUQf58CehM",
-   "news": [
-    {
-     "title": "승리의 여신: 니케, 2027년 신년 업데이트 내용 발표",
-     "url": "https://www.thisisgame.com/articles/434782",
-     "source": "디스이즈게임",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMBAm0_CUXM1LM0bGHn6Bfe-OtHp_f_DY2C9kgPC9W6udMoFHf7kUQf58CehM"
-    },
-    {
-     "title": "니케, 27일 신년 방송 연다…새해 첫날 글로벌 일매출 313% 뛴 흥행 공식 이어갈까",
-     "url": "https://www.wikitree.co.kr/articles/1186706",
-     "source": "위키트리",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRMqEiJDyR5Ugz41AE4ODfP3F2tz9_kLzmlwygIgMGwXunRRg4vClnGqwtBL4"
-    },
-    {
-     "title": "'승리의 여신: 니케' 홍련: 신살·라푼젤: 생츄어리, 특별한 겨울 패션으로 새해 방송 진행 확정",
-     "url": "https://gall.dcinside.com/board/view/?id=gamechosun&no=3739",
-     "source": "갤러리",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjkWO4_ZJiyPlijR8O-nxlEKpDp8OmCZKL22mGpNkQiKsd-hBCZmrtSYdA-do"
-    }
-   ]
+   "news": [],
+   "carried": true
   }
  ]
 }
