@@ -1,237 +1,224 @@
 {
- "updated": "2026-12-31 19:34",
+ "updated": "2027-01-01 03:36",
  "items": [
+  {
+   "keyword": "새해 첫날",
+   "traffic": "200000+",
+   "pubDate": "Thu, 31 Dec 2026 07:50:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzmada2fW1I8nfmWpKzvWUQTyBsXpf--1Y5WLmRuWQ4XUkhMeLLHrZiT0UKE",
+   "news": [
+    {
+     "title": "새해 연휴 꽁꽁… 서울 오늘 체감 영하 23도",
+     "url": "https://www.donga.com/news/Society/article/all/20261231/135300750/2",
+     "source": "동아일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzmada2fW1I8nfmWpKzvWUQTyBsXpf--1Y5WLmRuWQ4XUkhMeLLHrZiT0UKE"
+    },
+    {
+     "title": "[날씨] 새해 첫날부터 한파 기승…강추위 속 서쪽 폭설",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101015321A3y",
+     "source": "연합뉴스TV",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTorWvsMi5-DN1mweLrkisakHaMNe4wR4hJsULo35pdEJL590NMnG-VAYPJpGo"
+    },
+    {
+     "title": "경기도, 연말연시 강설·강추위에 '비상 1단계' 가동",
+     "url": "https://www.yna.co.kr/view/AKR20261231096700061",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI"
+    }
+   ]
+  },
+  {
+   "keyword": "주가",
+   "traffic": "2000+",
+   "pubDate": "Thu, 31 Dec 2026 07:30:00 -0800",
+   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvU3RtFvobKiAUJKime8k9sFoDvwwMTRV_t8g32RvmfIgrGFccA_fr5aO1yt8",
+   "news": [
+    {
+     "title": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvU3RtFvobKiAUJKime8k9sFoDvwwMTRV_t8g32RvmfIgrGFccA_fr5aO1yt8"
+    },
+    {
+     "title": "스페이스X, 램리서치, 크라우드스트라이크 外",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01823686645684096",
+     "source": "마켓인",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
+    },
+    {
+     "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958",
+     "source": "YTN 사이언스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4"
+    }
+   ]
+  },
+  {
+   "keyword": "황정음",
+   "traffic": "2000+",
+   "pubDate": "Thu, 31 Dec 2026 07:00:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDa7C-GewEMxqeFN9-rnU_TTbpUU-d0haRoi4dSZwptWrxfwYiqr792JMzR0M",
+   "news": [
+    {
+     "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
+     "url": "https://www.sedaily.com/article/20133108",
+     "source": "서울경제",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDa7C-GewEMxqeFN9-rnU_TTbpUU-d0haRoi4dSZwptWrxfwYiqr792JMzR0M"
+    },
+    {
+     "title": "황정음, '예쁜 후배들' 속출에 위기감 \"내가 제일 예쁜줄..연기로 승부해야\"",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/HFSGEMZZGQ3WIY3GHA4TANJVMQ/",
+     "source": "Chosunbiz",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUdiS7FYOJ8ZqN2N0WjzUkfVkhiK8zXNZ_01LcffONrVzLmgMUctoFBLm0Xdg"
+    },
+    {
+     "title": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
+     "url": "https://www.mk.co.kr/news/entertain/12246625",
+     "source": "매일경제",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9GVYBmc3TKgShqdOnl8HOtjknlpHFMboJLQixPwPZnGJBGpSGTpjaCvXc8vY"
+    }
+   ]
+  },
+  {
+   "keyword": "이상미",
+   "traffic": "1000+",
+   "pubDate": "Thu, 31 Dec 2026 07:20:00 -0800",
+   "img": "",
+   "news": []
+  },
+  {
+   "keyword": "디스패치",
+   "traffic": "1000+",
+   "pubDate": "Thu, 31 Dec 2026 07:10:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk",
+   "news": [
+    {
+     "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
+     "url": "https://www.mk.co.kr/news/entertain/12246832",
+     "source": "매일경제",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk"
+    },
+    {
+     "title": "2027년 1월 1일 디스패치 첫 열애설 주인공은? 역대 커플·보도 시간 보니",
+     "url": "https://www.ajunews.com/view/20261229151851100",
+     "source": "아주경제",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSV5KjxYjYluJGupwhNE_ryfgACXBC92feWvPyq-dW9kpvtn_7sLs-I45vH78"
+    },
+    {
+     "title": "디스패치 2027년 신년 열애 보도, 공식 예고 없어",
+     "url": "https://www.jejutwn.com/news/article.html?no=466252",
+     "source": "제주교통복지신문",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHTNWQvBJIm4KFLwdvyzFkmDJmNVuJv4xsIWKSbDQ8itvsCPX0mZPzy2nyPis"
+    }
+   ]
+  },
+  {
+   "keyword": "오늘",
+   "traffic": "500+",
+   "pubDate": "Thu, 31 Dec 2026 07:10:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc",
+   "news": [
+    {
+     "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
+     "url": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
+    },
+    {
+     "title": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
+     "url": "https://www.namdonews.com/news/articleView.html?idxno=933500",
+     "source": "남도일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkWMAtwakspQG8PythbBa35ea0OFzGMUkyTwpp971nmNt8-Y3nAuxw3Yd2Ipg"
+    },
+    {
+     "title": "[부산일보 오늘의 운세]2027년 1월 2일(음 11월 25일)",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026123113313135957",
+     "source": "부산일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrIGKNxklQpaN37jpzMiRi6HXtrJkmiO-hcPP3E8Cf2CrNXL9M1-8fZ96D-XE"
+    }
+   ]
+  },
+  {
+   "keyword": "멜론",
+   "traffic": "200+",
+   "pubDate": "Thu, 31 Dec 2026 07:30:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfV24L4ikwM-GcD4uRdbLG9tjU-BAzGLCBCcgZuRkSlTWSY0mYTj5J4MtpeQA",
+   "news": [
+    {
+     "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
+     "url": "https://www.mk.co.kr/news/hot-issues/12246671",
+     "source": "매일경제",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfV24L4ikwM-GcD4uRdbLG9tjU-BAzGLCBCcgZuRkSlTWSY0mYTj5J4MtpeQA"
+    },
+    {
+     "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856149",
+     "source": "제민일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRP0wwlk_I-GJYC6Cixr2yz8Cb23uafstpOUyqxGawiPNiPc8nGkx4pnYpMcA"
+    },
+    {
+     "title": "김설현 \"아직도 민희에서 벗어나지 못해\"..명장면은 '군부대 공연신'",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MYYDGYJZGUZWMYJRMJTGGMLBME/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK7MRx39BAo36xVPhGEvJayUIfBATunscFfS3x4YxTlfvjA1f5Py7h0Gl9Wd4"
+    }
+   ]
+  },
+  {
+   "keyword": "이찬원",
+   "traffic": "200+",
+   "pubDate": "Thu, 31 Dec 2026 07:20:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628",
+   "news": [
+    {
+     "title": "마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628"
+    },
+    {
+     "title": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
+     "url": "https://www.etoday.co.kr/news/view/2667350",
+     "source": "이투데이",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6t6YGJ_KHwLAvJpIR9J7FQXbRPRs6ScPPHWWmA5Lr-aLyUo-OY0f9j0Rcg"
+    },
+    {
+     "title": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
+     "url": "https://www.mk.co.kr/news/entertain/12247555",
+     "source": "매일경제",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
+    }
+   ]
+  },
+  {
+   "keyword": "이도현",
+   "traffic": "100+",
+   "pubDate": "Thu, 31 Dec 2026 07:10:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU",
+   "news": [
+    {
+     "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
+     "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
+     "source": "YTN",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU"
+    },
+    {
+     "title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
+     "url": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQudsjvs-DirILQfc3396Ty25uT_-EBTPYPIUsAN6gB3jHjbC4CmOtZevNKSsM"
+    },
+    {
+     "title": "고우진, 영화 ‘남벌’ 합류… 조승연과 형제 호흡",
+     "url": "https://sports.donga.com/ent/article/all/20261229/135287503/1",
+     "source": "스포츠동아",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb4IbycTwVLcyPIKOkHtK7_-GkZ7_yRwy3joQjAWvtKK8urpnG_irOJPhQorc"
+    }
+   ]
+  },
   {
    "keyword": "승리",
    "traffic": "2000+",
-   "pubDate": "Thu, 31 Dec 2026 00:30:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGpoB5k5Ss2s1odVPQsT4tyV30aP3pPUW0mPw0OCMpPsVV_lyybsUfVz6EXAA",
-   "news": [
-    {
-     "title": "아내 만삭인데…\"승리, 매주 유흥업소 다녔다\" 버닝썬 추가 폭로",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150",
-     "source": "머니투데이",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGpoB5k5Ss2s1odVPQsT4tyV30aP3pPUW0mPw0OCMpPsVV_lyybsUfVz6EXAA"
-    },
-    {
-     "title": "승리 새 증언 나왔다…6억 파티에 모인 사람들, 버닝썬 연결고리?",
-     "url": "https://news.jtbc.co.kr/article/NB12335705",
-     "source": "JTBC",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_dUbMHJdf5KTGaafIyREN8Jr-X-ry3XMWJM6TkYKIdLimOScbvV-crduizf4"
-    },
-    {
-     "title": "승리, 만삭 아내 출산 앞두고..\"유흥업소 주3회 방문·생일파티 6억\" 폭로 등장 [스타이슈]",
-     "url": "https://www.starnewskorea.com/star/2026/12/31/2026123113543560412",
-     "source": "스타뉴스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSi54n8b7vrrSX6DqCG_VpNKT6OBNWjgDNKU2Up1hB2f4hAvxnjS76a_kUFGNA"
-    }
-   ]
-  },
-  {
-   "keyword": "초과근무",
-   "traffic": "2000+",
-   "pubDate": "Wed, 30 Dec 2026 23:40:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgBa4HQP1nWtuHmdoXxOqbP-mT4pU7gmzzrywTjcJu4AukdT5myVis1YeSGRc",
-   "news": [
-    {
-     "title": "[단독]공무원 초과근무 인증, 1시간→2시간 완화...\"현장 불만 반영\"",
-     "url": "https://www.mt.co.kr/policy/2026/12/30/2026123015402031950",
-     "source": "머니투데이",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgBa4HQP1nWtuHmdoXxOqbP-mT4pU7gmzzrywTjcJu4AukdT5myVis1YeSGRc"
-    },
-    {
-     "title": "초과근무 1일 4시간 상한 폐지…월 57시간은 유지",
-     "url": "https://news.jkn.co.kr/post/1199853",
-     "source": "재경일보",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbdhXdhFN72ZG394MlZ9Yur7csIfAYKS8GAKGJuK3Qe2Ec8wQjUReC2xQOrnI"
-    }
-   ]
-  },
-  {
-   "keyword": "김흥국",
-   "traffic": "1000+",
-   "pubDate": "Thu, 31 Dec 2026 01:20:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4XYnofINvnvuWR_SVY6kcn8uDaLW0Mb3fdFt8WjqvfIokS7LN54H2k83FPvw",
-   "news": [
-    {
-     "title": "몰라보게 달라진 김흥국…남궁옥분 “자기 자리 잃어 안타까워” 싸늘한 여론",
-     "url": "https://www.mk.co.kr/news/culture/12247017",
-     "source": "매일경제",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4XYnofINvnvuWR_SVY6kcn8uDaLW0Mb3fdFt8WjqvfIokS7LN54H2k83FPvw"
-    },
-    {
-     "title": "'내란나비 오명' 김흥국, 극심한 탈모에 부은 얼굴 안타까운 근황..\"일자리 잃어\" [핫피플]",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GBQTIYJYGYZGINRUMZSTOMJQMI/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR27aOZaueSJ7FCcGMlHr-28hyWj2in9Y7q498K9gzCYom_9IUvM7I_Ep9RcI0"
-    },
-    {
-     "title": "'정치 활동 중단 선언' 김흥국, 얼굴 부쩍 달라져…\"안타까워\"",
-     "url": "https://www.newsis.com/view/NISX20261231_0003931465",
-     "source": "뉴시스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyKbs0hPNVQaexoDpIxSiSxMBtqXDjaMxP3O3mubvxPjDWF-vipJv8pUouLAM"
-    }
-   ]
-  },
-  {
-   "keyword": "홍수",
-   "traffic": "1000+",
-   "pubDate": "Thu, 31 Dec 2026 01:00:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUyiX_hxDa0xeWsvCCMYN_UGJZ7XGUYyn874UiKG1quNPrTYfBWRPJ5vYqj0Q",
-   "news": [
-    {
-     "title": "[단독] 네팔 대홍수 실종 한국인 9명 중 2명 시신 확인…넉 달 만 수습",
-     "url": "https://news.jtbc.co.kr/article/NB12335690",
-     "source": "JTBC",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUyiX_hxDa0xeWsvCCMYN_UGJZ7XGUYyn874UiKG1quNPrTYfBWRPJ5vYqj0Q"
-    },
-    {
-     "title": "외교부 \"네팔 홍수 실종 한국인 9명 중 2명 시신 신원 확인\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10004495_36911.html",
-     "source": "MBC 뉴스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBAy84b4_4qgZaRiCpArtSOu2D4PQsMTnTcy5krH4iSLBDiFUEy8gMNHCDWwo"
-    },
-    {
-     "title": "‘네팔홍수 실종자’ 한국인 2명 시신 찾았다…넉달만에 가족 품으로",
-     "url": "https://www.mk.co.kr/news/world/12246964",
-     "source": "매일경제",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiDDRu-HmespbmlXx81cqZbBPlks2MhsIHJPmXmw8ZNG_Pu9eHpBnJDguGmjU"
-    }
-   ]
-  },
-  {
-   "keyword": "배스킨라빈스",
-   "traffic": "500+",
-   "pubDate": "Thu, 31 Dec 2026 00:20:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR75p2XrGXds3t2S2l8XPHLqaaSOFdnqjHpJAUFQUzFx1E-hU72Q5P7U_P3Aco",
-   "news": [
-    {
-     "title": "배스킨라빈스, 1월 신제품에 초콜릿·츄러스 조합 적용",
-     "url": "https://www.lawissue.co.kr/view.php?ud=202612310954084228204ead0791_12",
-     "source": "로이슈",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR75p2XrGXds3t2S2l8XPHLqaaSOFdnqjHpJAUFQUzFx1E-hU72Q5P7U_P3Aco"
-    },
-    {
-     "title": "배스킨라빈스, 새해 첫 이달의 맛 '초코 빠삭 츄러스' 출시",
-     "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256508",
-     "source": "넥스트데일리",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcoSfdiIjyYCpXS0iZnJC97nF7xh2c4hFJ7kIa57ai00JcmienQPHogfMTkz8"
-    },
-    {
-     "title": "배스킨라빈스, '초코 빠삭 츄러스'→삼립, 옥천 단호박 디저트 출시",
-     "url": "https://www.slist.kr/news/articleView.html?idxno=793872",
-     "source": "싱글리스트",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1jTqXCU4EG-Ra48cfIJzmaGXa2yh12DOSqovME3CAAjcsj-popQCwQpl8lQA"
-    }
-   ]
-  },
-  {
-   "keyword": "경기일보",
-   "traffic": "200+",
-   "pubDate": "Thu, 31 Dec 2026 00:20:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR06jYs5MkUFRbyOfyDuH-mBvo17uXhewwrsE_M3SSDGX0SGsl6Dquc2W_8nPA",
-   "news": [
-    {
-     "title": "[오늘의 운세/12월 31일]",
-     "url": "https://www.donga.com/news/Culture/article/all/20261231/135294600/2",
-     "source": "동아일보",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR06jYs5MkUFRbyOfyDuH-mBvo17uXhewwrsE_M3SSDGX0SGsl6Dquc2W_8nPA"
-    },
-    {
-     "title": "2026년 12월 30일, 오늘의 띠별 운세 [인포그래픽]",
-     "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251687",
-     "source": "시선뉴스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvENydFjMzs24nWbYs-NeZMCEZIpZnGpNKoDxGYzdABlDPsvL0MljZ06iKIDQ"
-    },
-    {
-     "title": "[오늘의 운세] 2026년 12월 31일 별자리 운세",
-     "url": "https://www.ytn.co.kr/_ln/0121_202612310000000002",
-     "source": "YTN",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF8fVZ52FRFPFRB-04zOc0QnhEYA9SlXykVi9VR2mYrF6XuXDzG79fI52vLAI"
-    }
-   ]
-  },
-  {
-   "keyword": "가요대제전 2026",
-   "traffic": "200+",
-   "pubDate": "Thu, 31 Dec 2026 00:00:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRuwmJBuwwl52ZGHsjUmS5QQf1DRNRi0y2XCvypd-myrheyohPuXgpMRZbMMs",
-   "news": [
-    {
-     "title": "카리나부터 아이쇼스피드까지…'2026 MBC 가요대제전' 오늘(31일) 개최",
-     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/530090",
-     "source": "iMBC 연예",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRuwmJBuwwl52ZGHsjUmS5QQf1DRNRi0y2XCvypd-myrheyohPuXgpMRZbMMs"
-    },
-    {
-     "title": "[공지] 261230 (수) aespa 2026 MBC 가요대제전 사전녹",
-     "url": "https://weverse.io/aespa/notice/42178?hl=ko",
-     "source": "Weverse",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkCO3qzb7qGj146ZuhpV9gSr6DOW0reT01UJy4O_GowXr8HO5UidMSN_YInUA"
-    },
-    {
-     "title": "‘MBC 가요대제전' 화려한 라인업, 아이쇼스피드 스페셜 무대",
-     "url": "https://enter.etoday.co.kr/news/view/307429",
-     "source": "비즈엔터",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8lwreykmV2Fmn6OwUQv1ftm5VT5yKEZoSI3daUfWs4ph0EpDvCCDRM44AdBc"
-    }
-   ]
-  },
-  {
-   "keyword": "sbs 연기대상",
-   "traffic": "100+",
-   "pubDate": "Thu, 31 Dec 2026 01:20:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbQH9IbZ59EaMDEq9KjoH-y3T3i_DYqWIrTKOL9BX7tbG2DcInyy8daVpaFco",
-   "news": [
-    {
-     "title": "[사진]김민석,'훈훈한 인사'",
-     "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/31/GJSDCZRUMNSTQOBTGYYDSYZVMQ/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbQH9IbZ59EaMDEq9KjoH-y3T3i_DYqWIrTKOL9BX7tbG2DcInyy8daVpaFco"
-    },
-    {
-     "title": "[포토] 손나은, 복고 매력 물씬",
-     "url": "https://www.mk.co.kr/news/photos/12247362",
-     "source": "매일경제",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl4E8WBZ1sa6RiQQAes63JY2prA7GmPq9eKt2WKnkmxFpJEO1aoiJwceNUOYY"
-    },
-    {
-     "title": "SBS 연기대상 대상 주인공 오늘 밤 가려진다",
-     "url": "https://www.jejutwn.com/news/article.html?no=466297",
-     "source": "제주교통복지신문",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZuspitKt3GL6IYFU_3kJSGhceWDBRCWiKKgaPgXiRfsWEh6Cz5gf7O3r-ZI0"
-    }
-   ]
-  },
-  {
-   "keyword": "보신각",
-   "traffic": "100+",
-   "pubDate": "Thu, 31 Dec 2026 00:20:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJnBtulr4XlCwMxZ9eEEohu1BogDU2_dhVZ0dZfslNaGy2wHZx0UjxwRngOk0",
-   "news": [
-    {
-     "title": "타종 행사에 인파 몰리는 보신각…정부, 안전대책 점검",
-     "url": "https://www.yna.co.kr/view/AKR20261231130300530",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJnBtulr4XlCwMxZ9eEEohu1BogDU2_dhVZ0dZfslNaGy2wHZx0UjxwRngOk0"
-    },
-    {
-     "title": "종로·명동·잠실 교통통제‥보신각 일대 6시부터",
-     "url": "https://imnews.imbc.com/replay/2026/nw1400/article/10004483_36974.html",
-     "source": "MBC 뉴스",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSymwM7ILyRZPJXHd9MaB8ufVQ3tVWnx7DsjeyPTcTPyT8OvIcDAarSdRPs0Oc"
-    },
-    {
-     "title": "‘제야의 종’ 보신각 일대 내일 오후 6시부터 13시간 ‘차량 통제’",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752262",
-     "source": "KBS 뉴스",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5UpWomoOay-SBiouoYl-vcS1nPLYPXxvUT7RP5QrJ-RGqRkENvU7r3aF4B7g"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너",
-   "traffic": "5000+",
    "news": [],
    "carried": true
   }
