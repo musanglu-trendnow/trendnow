@@ -1,224 +1,243 @@
 {
- "updated": "2027-01-01 03:36",
+ "updated": "2027-01-01 09:17",
  "items": [
+  {
+   "keyword": "장나라",
+   "traffic": "2000+",
+   "pubDate": "Thu, 31 Dec 2026 15:00:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR09KQRhpJ-cBcSlbpZwmEAfpJUxYm0vB31OjdXL24gGGIMIlVAij9XTYfMU3Q",
+   "news": [
+    {
+     "title": "‘굿파트너2’ 장나라, 최우수상…“희생 감수한 지승현에 감사” [2026 SBS 연기대상]",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12247551",
+     "source": "매일경제",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR09KQRhpJ-cBcSlbpZwmEAfpJUxYm0vB31OjdXL24gGGIMIlVAij9XTYfMU3Q"
+    },
+    {
+     "title": "‘굿파트너2’ 장나라, 미니시리즈 휴먼/판타지 여자부문 최우수연기상 수상!",
+     "url": "https://programs.sbs.co.kr/drama/2026drama/clip/91200/OC485467017",
+     "source": "programs.sbs.co.kr",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRutTgpMrzMS0pLonQp7w4KLm4LTJrKj1CLWb2nqA1CKyVB5BUx-niIG7VLDpw"
+    },
+    {
+     "title": "[ET포토] 장승조, '캐릭터에 몰입 시키는 연기'",
+     "url": "https://www.etnews.com/20261231000221",
+     "source": "전자신문",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmcrXljN7AQt9t8For10TMaRYJUG8HPQ65pXwn0KvDTtYtg2YtD7HNYSUooNQ"
+    }
+   ]
+  },
+  {
+   "keyword": "공연",
+   "traffic": "2000+",
+   "pubDate": "Thu, 31 Dec 2026 14:50:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU2LZ6qz_C2bSV67yvnNXm92HtdyWWxYYCxrWLB9S7VdjSc4mp6wmeJHtK_J4",
+   "news": [
+    {
+     "title": "“비 미얀마 공연 취소하라”…논란 속 새해맞이 공연 진행",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753449",
+     "source": "KBS 뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU2LZ6qz_C2bSV67yvnNXm92HtdyWWxYYCxrWLB9S7VdjSc4mp6wmeJHtK_J4"
+    },
+    {
+     "title": "가수 비, ‘군부 미화’ 공연 출연 강행… 유엔 보고관 “피 묻은 돈 받았다”",
+     "url": "https://www.chosun.com/international/us/2027/01/01/B2GAD4CVOBDVXH2DYMTW5RKIHI/",
+     "source": "조선일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKXFOXTwjPsYrg9P7U9T0ImNCXQ6wOknE6m67cbNaTW2MEmDZ2wRo_Dv5DjL8"
+    },
+    {
+     "title": "비, '공연취소' 항의에도 미얀마行..소속사 '연락두절'[Oh!쎈 이슈]",
+     "url": "https://www.koreadaily.com/article/20261230175853152",
+     "source": "미주중앙일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRagIh9BeOmGFsUDLMvQWYdjztNgXY9l7IEGeJ8VWFdLPF0Ei0m816_g_OiqNI"
+    }
+   ]
+  },
+  {
+   "keyword": "버스",
+   "traffic": "500+",
+   "pubDate": "Thu, 31 Dec 2026 15:10:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0jdV9iZjWUaEXm-4He7b2nr1E645cWPQN9opKnOTIrqgBnB4uwB8lPNvCskk",
+   "news": [
+    {
+     "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
+     "url": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200",
+     "source": "NBC News",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0jdV9iZjWUaEXm-4He7b2nr1E645cWPQN9opKnOTIrqgBnB4uwB8lPNvCskk"
+    },
+    {
+     "title": "Bus crash in eastern Turkey kills 23, injures 26, state media reports",
+     "url": "https://abc7.com/bus-crash-in-eastern-turkey-kills-23-injures-26-state-media-reports/20214709/",
+     "source": "ABC7 Los Angeles",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEaYRi-4qmwsFa67XnsPtr_1K_8poi7FA_jlDhsOtjY9xUttuYjZyMXqIl5tA"
+    },
+    {
+     "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+     "url": "https://www.bbc.com/news/articles/cxg55q0zp831o",
+     "source": "BBC",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGpeL9QQg6pNI7tgkFZgLviio1nOTZ7lKVD4yRwGtbGuFrOHdkNzSXRUdoyI8"
+    }
+   ]
+  },
+  {
+   "keyword": "유현조",
+   "traffic": "500+",
+   "pubDate": "Thu, 31 Dec 2026 14:30:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfJ30x0KMSk21SEDCJ3iICQ_bB0-yBEAP8stgBN0MnGOz3GBG2hBFKM9zL_zY",
+   "news": [
+    {
+     "title": "\"일단 부딪혀볼래요\" 닥공여왕의 LPGA 출사표",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01118486648593456&mediaCodeNo=257",
+     "source": "이데일리",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfJ30x0KMSk21SEDCJ3iICQ_bB0-yBEAP8stgBN0MnGOz3GBG2hBFKM9zL_zY"
+    },
+    {
+     "title": "[오늘의 운세/1월 1일]",
+     "url": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
+     "source": "동아일보",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQyDA-mIiUXY7xBprED0l0dJ_fE9tfm4TmQaRXjxXDIlbVuiciAibge2Gyz0"
+    },
+    {
+     "title": "[오늘의 운세] 2027년 1월 1일 띠별 운세",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01538326648593456&mediaCodeNo=257",
+     "source": "이데일리",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A"
+    }
+   ]
+  },
+  {
+   "keyword": "강성형",
+   "traffic": "200+",
+   "pubDate": "Thu, 31 Dec 2026 15:00:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7aKLAvWmHJUy1_3Wx5avgPC6Hku3MYtqduyYwuGuvUTL7E0nd_Nwe9Cm1rFY",
+   "news": [
+    {
+     "title": "‘서브 1위·통산 5868득점’ 황연주 은퇴식…도로공사, 현대건설 꺾고 5연승",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856601",
+     "source": "제민일보",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7aKLAvWmHJUy1_3Wx5avgPC6Hku3MYtqduyYwuGuvUTL7E0nd_Nwe9Cm1rFY"
+    },
+    {
+     "title": "[사진]문정원, '승리가 보인다'",
+     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/31/GVSDEMJYMU4GIOBQHA3TMZTDHE/",
+     "source": "Chosunbiz",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQK3coPEhiFseNr7ISza9xdTRr_o85BaCZ5g705znIBVkuAtmbbuzwQcZSMtuw"
+    },
+    {
+     "title": "'2027년을 향해'",
+     "url": "https://nwww.newsis.com/view/NISI20261231_0002339038",
+     "source": "뉴시스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwc6tVmx7Oe03W_AjwoWEmSDWDW3Us-ilypZiIYudhQPSegiLlSWm5zWf9LU8"
+    }
+   ]
+  },
+  {
+   "keyword": "새해 첫날 인사",
+   "traffic": "200+",
+   "pubDate": "Thu, 31 Dec 2026 15:00:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrmEXHUPtWAS_8k81eUoULeCK19RbndtBptb9rC8KmfMjRPhoT_QrhcJHLaLc",
+   "news": [
+    {
+     "title": "[영상구성] 정미년 새해가 밝았습니다…새해 인사",
+     "url": "https://www.yna.co.kr/view/MYH20270101003900038",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrmEXHUPtWAS_8k81eUoULeCK19RbndtBptb9rC8KmfMjRPhoT_QrhcJHLaLc"
+    },
+    {
+     "title": "2027년 희망찬 새출발...스타들의 신년인사",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0106_202701010715481270_005.html",
+     "source": "YTN",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDc-xeM9lvl---AYAOaNh2blBF7SML0BppT_w-9DzHSB_qRjn-cTGSCFv9SxY"
+    },
+    {
+     "title": "\"새해 카톡 뭐라고 보내지?\"…부모님부터 직장 상사·친구까지 대상별 인사말",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798034",
+     "source": "국제뉴스",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9ZPf4ery66BbenUd0EKXz1RHExrDKNHZcg5u0J3HiLdgA6HJT9qc2vnCy_U8"
+    }
+   ]
+  },
+  {
+   "keyword": "딘딘",
+   "traffic": "100+",
+   "pubDate": "Thu, 31 Dec 2026 15:10:00 -0800",
+   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVAse3LfEupB3eqVM79YQfEK3ZzP-NJRZg8r3ghGpq6eRnytb1gRnFwMFQlVw",
+   "news": [
+    {
+     "title": "딘딘, 누나 한마디에…위기가정 위해 3000만원 기부",
+     "url": "https://www.mk.co.kr/news/hot-issues/12247002",
+     "source": "매일경제",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVAse3LfEupB3eqVM79YQfEK3ZzP-NJRZg8r3ghGpq6eRnytb1gRnFwMFQlVw"
+    },
+    {
+     "title": "딘딘, 예능 최우수상 이어 3000만 원 기부…선행으로 새해맞이",
+     "url": "https://sports.donga.com/ent/article/all/20270101/135301247/1",
+     "source": "스포츠동아",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGa2QRrvuf4XRNK5GdZZmGPS8ssNUjH91UAZnWbWqKJnz5mOydJ_yFmDBytK8"
+    },
+    {
+     "title": "최우수상 받은 딘딘, 연말에 3000만원 썼다···쓴 곳 위기가정",
+     "url": "https://sports.khan.co.kr/article/202701010809003",
+     "source": "스포츠경향",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdE53e_iQTPp9SHv37SV7oD6ggzyhRqMrdM-sUSVjEa-F_mcVRy4MpABqum38"
+    }
+   ]
+  },
+  {
+   "keyword": "화재",
+   "traffic": "100+",
+   "pubDate": "Thu, 31 Dec 2026 15:10:00 -0800",
+   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5qQ5itvZPlCTprDxtoxOYZmZsXB6kYxJgg72fqhjICDgoY0GMK1m7Ytj33Ug",
+   "news": [
+    {
+     "title": "세밑 홍성 냉동창고 화재…4억원대 재산피해",
+     "url": "https://www.yna.co.kr/view/AKR20270101014100063",
+     "source": "연합뉴스",
+     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5qQ5itvZPlCTprDxtoxOYZmZsXB6kYxJgg72fqhjICDgoY0GMK1m7Ytj33Ug"
+    },
+    {
+     "title": "충남 홍성 냉동창고서 불…3시간 만에 꺼져",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753046",
+     "source": "KBS 뉴스",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsaIKqjVim8iwX8tG-YcKtLncT18lMleZ2iyEEHJJ57ZCmq_du5ZU5mr4AV-A"
+    },
+    {
+     "title": "[속보] 충남 홍성 갈산면 냉동창고 화재 발생",
+     "url": "https://www.etoday.co.kr/news/view/2667410",
+     "source": "이투데이",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IolJxWcNBOVdcYya1aLdHU8rXwRgGPBimrzU5faWRwR5zyK4BMTwo8hWVQQ"
+    }
+   ]
+  },
+  {
+   "keyword": "오산시",
+   "traffic": "100+",
+   "pubDate": "Thu, 31 Dec 2026 14:50:00 -0800",
+   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPWqnnEPcN8FsYuClJMCHnoop0YUK0vooNCbbCoWclB6Q_BqlvA3qwQ_JcjjM",
+   "news": [
+    {
+     "title": "오산시, 세외수입 담당자 27명 실무교육…부과·징수 역량 강화",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=727368",
+     "source": "뉴스타운",
+     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPWqnnEPcN8FsYuClJMCHnoop0YUK0vooNCbbCoWclB6Q_BqlvA3qwQ_JcjjM"
+    },
+    {
+     "title": "삼척시 민원처리 우수부서·공무원 포상",
+     "url": "https://www.kado.net/news/articleView.html?idxno=2093944",
+     "source": "강원도민일보",
+     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF8V_4qoboyBo3Q0GlFWM0JH35ClfcGUps2kkLPjJ9rzqigNj44a2Y6xukd6M"
+    },
+    {
+     "title": "오산시, 세외수입 업무 담당자 27명 실무교육…부과·징수 오류 줄인다",
+     "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436219",
+     "source": "웹이코노미",
+     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDlVKuMRZoiC5hAEmy4I-HdRIoKOGNTNPxxbTXFni_imdz_bhernCh7maW1s"
+    }
+   ]
+  },
   {
    "keyword": "새해 첫날",
    "traffic": "200000+",
-   "pubDate": "Thu, 31 Dec 2026 07:50:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzmada2fW1I8nfmWpKzvWUQTyBsXpf--1Y5WLmRuWQ4XUkhMeLLHrZiT0UKE",
-   "news": [
-    {
-     "title": "새해 연휴 꽁꽁… 서울 오늘 체감 영하 23도",
-     "url": "https://www.donga.com/news/Society/article/all/20261231/135300750/2",
-     "source": "동아일보",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzmada2fW1I8nfmWpKzvWUQTyBsXpf--1Y5WLmRuWQ4XUkhMeLLHrZiT0UKE"
-    },
-    {
-     "title": "[날씨] 새해 첫날부터 한파 기승…강추위 속 서쪽 폭설",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101015321A3y",
-     "source": "연합뉴스TV",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTorWvsMi5-DN1mweLrkisakHaMNe4wR4hJsULo35pdEJL590NMnG-VAYPJpGo"
-    },
-    {
-     "title": "경기도, 연말연시 강설·강추위에 '비상 1단계' 가동",
-     "url": "https://www.yna.co.kr/view/AKR20261231096700061",
-     "source": "연합뉴스",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI"
-    }
-   ]
-  },
-  {
-   "keyword": "주가",
-   "traffic": "2000+",
-   "pubDate": "Thu, 31 Dec 2026 07:30:00 -0800",
-   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvU3RtFvobKiAUJKime8k9sFoDvwwMTRV_t8g32RvmfIgrGFccA_fr5aO1yt8",
-   "news": [
-    {
-     "title": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
-     "url": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvU3RtFvobKiAUJKime8k9sFoDvwwMTRV_t8g32RvmfIgrGFccA_fr5aO1yt8"
-    },
-    {
-     "title": "스페이스X, 램리서치, 크라우드스트라이크 外",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01823686645684096",
-     "source": "마켓인",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
-    },
-    {
-     "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
-     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958",
-     "source": "YTN 사이언스",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4"
-    }
-   ]
-  },
-  {
-   "keyword": "황정음",
-   "traffic": "2000+",
-   "pubDate": "Thu, 31 Dec 2026 07:00:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDa7C-GewEMxqeFN9-rnU_TTbpUU-d0haRoi4dSZwptWrxfwYiqr792JMzR0M",
-   "news": [
-    {
-     "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
-     "url": "https://www.sedaily.com/article/20133108",
-     "source": "서울경제",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDa7C-GewEMxqeFN9-rnU_TTbpUU-d0haRoi4dSZwptWrxfwYiqr792JMzR0M"
-    },
-    {
-     "title": "황정음, '예쁜 후배들' 속출에 위기감 \"내가 제일 예쁜줄..연기로 승부해야\"",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/HFSGEMZZGQ3WIY3GHA4TANJVMQ/",
-     "source": "Chosunbiz",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUdiS7FYOJ8ZqN2N0WjzUkfVkhiK8zXNZ_01LcffONrVzLmgMUctoFBLm0Xdg"
-    },
-    {
-     "title": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
-     "url": "https://www.mk.co.kr/news/entertain/12246625",
-     "source": "매일경제",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9GVYBmc3TKgShqdOnl8HOtjknlpHFMboJLQixPwPZnGJBGpSGTpjaCvXc8vY"
-    }
-   ]
-  },
-  {
-   "keyword": "이상미",
-   "traffic": "1000+",
-   "pubDate": "Thu, 31 Dec 2026 07:20:00 -0800",
-   "img": "",
-   "news": []
-  },
-  {
-   "keyword": "디스패치",
-   "traffic": "1000+",
-   "pubDate": "Thu, 31 Dec 2026 07:10:00 -0800",
-   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk",
-   "news": [
-    {
-     "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
-     "url": "https://www.mk.co.kr/news/entertain/12246832",
-     "source": "매일경제",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk"
-    },
-    {
-     "title": "2027년 1월 1일 디스패치 첫 열애설 주인공은? 역대 커플·보도 시간 보니",
-     "url": "https://www.ajunews.com/view/20261229151851100",
-     "source": "아주경제",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSV5KjxYjYluJGupwhNE_ryfgACXBC92feWvPyq-dW9kpvtn_7sLs-I45vH78"
-    },
-    {
-     "title": "디스패치 2027년 신년 열애 보도, 공식 예고 없어",
-     "url": "https://www.jejutwn.com/news/article.html?no=466252",
-     "source": "제주교통복지신문",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHTNWQvBJIm4KFLwdvyzFkmDJmNVuJv4xsIWKSbDQ8itvsCPX0mZPzy2nyPis"
-    }
-   ]
-  },
-  {
-   "keyword": "오늘",
-   "traffic": "500+",
-   "pubDate": "Thu, 31 Dec 2026 07:10:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc",
-   "news": [
-    {
-     "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
-     "url": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
-    },
-    {
-     "title": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
-     "url": "https://www.namdonews.com/news/articleView.html?idxno=933500",
-     "source": "남도일보",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkWMAtwakspQG8PythbBa35ea0OFzGMUkyTwpp971nmNt8-Y3nAuxw3Yd2Ipg"
-    },
-    {
-     "title": "[부산일보 오늘의 운세]2027년 1월 2일(음 11월 25일)",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026123113313135957",
-     "source": "부산일보",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrIGKNxklQpaN37jpzMiRi6HXtrJkmiO-hcPP3E8Cf2CrNXL9M1-8fZ96D-XE"
-    }
-   ]
-  },
-  {
-   "keyword": "멜론",
-   "traffic": "200+",
-   "pubDate": "Thu, 31 Dec 2026 07:30:00 -0800",
-   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfV24L4ikwM-GcD4uRdbLG9tjU-BAzGLCBCcgZuRkSlTWSY0mYTj5J4MtpeQA",
-   "news": [
-    {
-     "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
-     "url": "https://www.mk.co.kr/news/hot-issues/12246671",
-     "source": "매일경제",
-     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfV24L4ikwM-GcD4uRdbLG9tjU-BAzGLCBCcgZuRkSlTWSY0mYTj5J4MtpeQA"
-    },
-    {
-     "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856149",
-     "source": "제민일보",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRP0wwlk_I-GJYC6Cixr2yz8Cb23uafstpOUyqxGawiPNiPc8nGkx4pnYpMcA"
-    },
-    {
-     "title": "김설현 \"아직도 민희에서 벗어나지 못해\"..명장면은 '군부대 공연신'",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MYYDGYJZGUZWMYJRMJTGGMLBME/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK7MRx39BAo36xVPhGEvJayUIfBATunscFfS3x4YxTlfvjA1f5Py7h0Gl9Wd4"
-    }
-   ]
-  },
-  {
-   "keyword": "이찬원",
-   "traffic": "200+",
-   "pubDate": "Thu, 31 Dec 2026 07:20:00 -0800",
-   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628",
-   "news": [
-    {
-     "title": "마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628"
-    },
-    {
-     "title": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
-     "url": "https://www.etoday.co.kr/news/view/2667350",
-     "source": "이투데이",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6t6YGJ_KHwLAvJpIR9J7FQXbRPRs6ScPPHWWmA5Lr-aLyUo-OY0f9j0Rcg"
-    },
-    {
-     "title": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
-     "url": "https://www.mk.co.kr/news/entertain/12247555",
-     "source": "매일경제",
-     "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
-    }
-   ]
-  },
-  {
-   "keyword": "이도현",
-   "traffic": "100+",
-   "pubDate": "Thu, 31 Dec 2026 07:10:00 -0800",
-   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU",
-   "news": [
-    {
-     "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
-     "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
-     "source": "YTN",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU"
-    },
-    {
-     "title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
-     "url": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/",
-     "source": "조선일보",
-     "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQudsjvs-DirILQfc3396Ty25uT_-EBTPYPIUsAN6gB3jHjbC4CmOtZevNKSsM"
-    },
-    {
-     "title": "고우진, 영화 ‘남벌’ 합류… 조승연과 형제 호흡",
-     "url": "https://sports.donga.com/ent/article/all/20261229/135287503/1",
-     "source": "스포츠동아",
-     "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb4IbycTwVLcyPIKOkHtK7_-GkZ7_yRwy3joQjAWvtKK8urpnG_irOJPhQorc"
-    }
-   ]
-  },
-  {
-   "keyword": "승리",
-   "traffic": "2000+",
    "news": [],
    "carried": true
   }
